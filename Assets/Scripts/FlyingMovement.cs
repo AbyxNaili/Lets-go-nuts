@@ -13,7 +13,7 @@ public class FlyingMovement : AbstractMovement
     [SerializeField]
     float glideSpeedDown;
     [SerializeField]
-    float matchGlideAcceleration;
+    float matchGlidespeedRatio;
 
     public bool IsGliding
     {
@@ -31,6 +31,7 @@ public class FlyingMovement : AbstractMovement
         playerController.CharacterController.enabled = false;
 
         IsGliding = false;
+        playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
     }
 
     public void Shoot(Vector3 impulse)
@@ -55,17 +56,29 @@ public class FlyingMovement : AbstractMovement
 
     void Fly(Vector2 moveInput)
     {
-        transform.forward = playerController.Rigidbody.velocity;
+
     }
 
     void Glide(Vector2 moveInput)
     {
-        playerController.Rigidbody.useGravity = false;
+        float verticalSpeedTarget = Mathf.Lerp(playerController.Rigidbody.velocity.y, -glideSpeedDown, matchGlidespeedRatio);
+        float verticalSpeedDelta = verticalSpeedTarget - playerController.Rigidbody.velocity.y;
+
+        Vector3 horizontalVelocity = playerController.Rigidbody.velocity;
+        horizontalVelocity.y = 0;
+        float horizontalSpeed = horizontalVelocity.magnitude;
+        float horizontalSpeedTarget = Mathf.Lerp(horizontalSpeed, glideSpeedForward, matchGlidespeedRatio);
+        float horizontalSpeedDelta = horizontalSpeedTarget - horizontalSpeed;
+
+        horizontalVelocity.Normalize();
+        Vector3 acceleration = new Vector3(horizontalVelocity.x, verticalSpeedDelta, horizontalVelocity.z) * Time.fixedDeltaTime;
+        playerController.Rigidbody.AddForce(acceleration, ForceMode.VelocityChange);
     }
 
     public override void Look(Vector2 lookInput)
     {
-
+        transform.forward = playerController.Rigidbody.velocity;
+        transform.Rotate(90, 0, 0);
     }
 
     public override void Interact()
