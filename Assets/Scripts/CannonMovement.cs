@@ -25,6 +25,8 @@ public class CannonMovement : AbstractMovement
         playerController.Rigidbody.detectCollisions = false;
         playerController.CharacterController.enabled = false;
 
+        print(cannon.cylinder.eulerAngles.x-270);
+        transform.eulerAngles = new Vector3(cannon.cylinder.eulerAngles.x-270,cannon.stand.eulerAngles.y,0);
         transform.position = cannon.cylinder.transform.position;
         playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
     }
@@ -44,7 +46,6 @@ public class CannonMovement : AbstractMovement
         // up-down
         var xDelta = -lookInput.y * Time.deltaTime;
         var newXRot = transform.localRotation.eulerAngles.x + xDelta;
-        print("\nx " + newXRot + " | z " + transform.localRotation.eulerAngles.z);
         if (newXRot > DownAngleLimit)
         {
             newXRot = DownAngleLimit;
@@ -78,7 +79,6 @@ public class CannonMovement : AbstractMovement
         // up-down
         var xDelta = -moveInput.y * Time.deltaTime;
         var newXRot = transform.localRotation.eulerAngles.x + xDelta;
-        print("\nx " + newXRot + " | z " + transform.localRotation.eulerAngles.z);
         if (newXRot > DownAngleLimit)
         {
             newXRot = DownAngleLimit;
