@@ -20,6 +20,10 @@ public class PlayerController : MonoBehaviour
 
     [SerializeField]
     private GroundMovement groundMovement;
+    [SerializeField] private CannonMovement cannonMovement;
+
+    [SerializeField]
+    private AbstractMovement movement;
 
     public Vector3 LookVector => Camera.forward;
     public Vector2 MoveInput { get; private set; } = Vector2.zero;
@@ -30,6 +34,11 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         lookingAtCannon = IsLookingAt("Cannon");
+    }
+
+    private void Start()
+    {
+        movement = groundMovement;
     }
 
     bool IsLookingAt(string tagname)
@@ -54,8 +63,27 @@ public class PlayerController : MonoBehaviour
 
     public void FixedUpdate()
     {
-        groundMovement.Move(MoveInput, JumpPressed);
+        movement.Move(MoveInput, JumpPressed);
         JumpPressed = false;
+
+        if (InteractPressed && lookingAtCannon)
+        {
+            InteractPressed = false;
+            BeACannon();
+        }
+    }
+
+    void BeACannon()
+    {
+        CharacterController.enabled = false;
+        movement = cannonMovement;
+        movement.Init();
+    }
+    void DontBeACannon()
+    {
+        CharacterController.enabled = true;
+        movement = groundMovement;
+        groundMovement.Init();
     }
 
     public void MoveAction(InputAction.CallbackContext context)
@@ -74,7 +102,7 @@ public class PlayerController : MonoBehaviour
     {
         if (context.performed)
         {
-            groundMovement.Look(context.ReadValue<Vector2>());
+            movement.Look(context.ReadValue<Vector2>());
         }
     }
 

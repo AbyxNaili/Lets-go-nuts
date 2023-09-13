@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Runtime.InteropServices.WindowsRuntime;
 using UnityEngine;
 
 public class GroundMovement : AbstractMovement
@@ -57,5 +58,10 @@ public class GroundMovement : AbstractMovement
                 newXRot = UpAngleLimit;
         }
         playerController.Camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
+    }
+
+    public override void Init()
+    {
+        return;
     }
 }

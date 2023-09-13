@@ -265,6 +265,7 @@ GameObject:
   - component: {fileID: 6720769552351224567}
   - component: {fileID: 5005412071120203487}
   - component: {fileID: 4347608668454714339}
+  - component: {fileID: 8146551302543629106}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -471,6 +472,8 @@ MonoBehaviour:
   <MouseSensitivity>k__BackingField: 15
   <ControllerSensitivity>k__BackingField: 0
   groundMovement: {fileID: 4347608668454714339}
+  cannonMovement: {fileID: 8146551302543629106}
+  movement: {fileID: 0}
   lookingAtCannon: 0
 --- !u!114 &4347608668454714339
 MonoBehaviour:
@@ -489,4 +492,20 @@ MonoBehaviour:
   <JumpForce>k__BackingField: 5
   <GravityAcceleration>k__BackingField: 10
   <DownAngleLimit>k__BackingField: 90
+  <UpAngleLimit>k__BackingField: 90
+--- !u!114 &8146551302543629106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9172551483423056777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff8a58658701a2746b70b6c59ff6bf4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cannon: {fileID: 0}
+  playerController: {fileID: 5005412071120203487}
+  <DownAngleLimit>k__BackingField: 0
   <UpAngleLimit>k__BackingField: 90
