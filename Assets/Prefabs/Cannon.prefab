@@ -289,6 +289,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8568784139169221985}
+  - component: {fileID: 7694914359208530941}
   m_Layer: 0
   m_Name: Cannon
   m_TagString: Cannon
@@ -312,3 +313,19 @@ Transform:
   - {fileID: 6968427729945573500}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7694914359208530941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9052727191982217179}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc3a8f4948228a2469f62d783c298dce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cylinder: {fileID: 6887979564361468693}
+  cylinderCollider: {fileID: 6433819138748542390}
+  stand: {fileID: 6968427729945573500}
+  power: 10

@@ -33,9 +33,9 @@ public class PlayerController : MonoBehaviour
 
 
     [SerializeField]
-    private GroundMovement groundMovement;
+    public GroundMovement groundMovement;
     [SerializeField]
-    private CannonMovement cannonMovement;
+    public CannonMovement cannonMovement;
     [SerializeField]
     public FlyingMovement flyingMovement;
 

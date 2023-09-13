@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class CannonMovement : AbstractMovement
 {
-    [SerializeField] CannonControl cannon;
 
     [SerializeField]
     private PlayerController playerController;
@@ -13,6 +12,7 @@ public class CannonMovement : AbstractMovement
     public float DownAngleLimit { get; set; } = 90;
     [field: SerializeField]
     public float UpAngleLimit { get; set; } = 90;
+    [field: SerializeField] public CannonControl cannon { get; set; }
 
 
     [field: SerializeField]

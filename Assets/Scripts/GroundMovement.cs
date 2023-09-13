@@ -76,14 +76,15 @@ public class GroundMovement : AbstractMovement
 
     public override void Interact(bool interactInput)
     {
-        if (playerController.IsLookingAt("Cannon"))
+        if (playerController.IsLookingAt("Cannon", out RaycastHit hit))
         {
             if (!popUp.activeSelf) InteractPopUp();
 
-
             if (interactInput)
             {
+                CannonControl cannon = hit.collider.gameObject.GetComponentInParent<CannonControl>();
                 playerController.SwitchMode(PlayerController.Mode.Cannon);
+                playerController.cannonMovement.cannon = cannon;
             }
         }
         else
