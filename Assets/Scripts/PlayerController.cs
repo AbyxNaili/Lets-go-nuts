@@ -8,8 +8,17 @@ using static UnityEngine.UI.Image;
 
 public class PlayerController : MonoBehaviour
 {
+    public enum Mode
+    {
+        Ground,
+        Cannon,
+        Flying,
+    }
+
     [field: SerializeField]
     public CharacterController CharacterController { get; private set; }
+    [field: SerializeField]
+    public Rigidbody Rigidbody { get; private set; }
     [field: SerializeField]
     public Transform Camera { get; private set; }
     [field: SerializeField]
@@ -19,12 +28,17 @@ public class PlayerController : MonoBehaviour
     public float MouseSensitivity { get; private set; }
     [field: SerializeField]
     public float ControllerSensitivity { get; private set; }
+    [field: SerializeField]
+    public float GravityAcceleration { get; private set; }
+
 
     [SerializeField]
     private GroundMovement groundMovement;
-    [SerializeField] private CannonMovement cannonMovement;
-
     [SerializeField]
+    private CannonMovement cannonMovement;
+    [SerializeField]
+    private FlyingMovement flyingMovement;
+
     private AbstractMovement movement;
 
     public Vector3 LookVector => Camera.forward;
@@ -34,16 +48,18 @@ public class PlayerController : MonoBehaviour
     public bool InteractPressed { get; private set; }
 
     [SerializeField] private bool lookingAtCannon = false;
+
+    private void Awake()
+    {
+        SwitchMode(Mode.Ground);
+    }
+
+
     private void Update()
     {
         movement.Look(LookInput);
 
         lookingAtCannon = IsLookingAt("Cannon");
-    }
-
-    private void Start()
-    {
-        movement = groundMovement;
     }
 
     bool IsLookingAt(string tagname)
@@ -73,22 +89,27 @@ public class PlayerController : MonoBehaviour
 
         if (InteractPressed && lookingAtCannon)
         {
-            InteractPressed = false;
-            BeACannon();
+            SwitchMode(Mode.Cannon);
         }
+        InteractPressed = false;
     }
 
-    void BeACannon()
+    public void SwitchMode(Mode mode)
     {
-        CharacterController.enabled = false;
-        movement = cannonMovement;
-        movement.Init();
-    }
-    void DontBeACannon()
-    {
-        CharacterController.enabled = true;
-        movement = groundMovement;
-        groundMovement.Init();
+        switch (mode)
+        {
+            case Mode.Ground:
+                movement = groundMovement;
+                break;
+            case Mode.Cannon:
+                movement = cannonMovement;
+                break;
+            case Mode.Flying:
+                movement = flyingMovement;
+                break;
+        }
+
+        movement.Initialize();
     }
 
     public void MoveAction(InputAction.CallbackContext context)

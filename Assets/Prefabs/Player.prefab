@@ -263,9 +263,12 @@ GameObject:
   - component: {fileID: 3247442836535943765}
   - component: {fileID: 1956007705156822582}
   - component: {fileID: 6720769552351224567}
+  - component: {fileID: 3609122781653015358}
+  - component: {fileID: 3296783146583261607}
   - component: {fileID: 5005412071120203487}
   - component: {fileID: 4347608668454714339}
   - component: {fileID: 8146551302543629106}
+  - component: {fileID: 176249340179429836}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -446,7 +449,7 @@ CharacterController:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Height: 1.8
   m_Radius: 0.5
@@ -454,6 +457,56 @@ CharacterController:
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0.9, z: 0}
+--- !u!54 &3609122781653015358
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9172551483423056777}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!136 &3296783146583261607
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9172551483423056777}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 1.8
+  m_Direction: 1
   m_Center: {x: 0, y: 0.9, z: 0}
 --- !u!114 &5005412071120203487
 MonoBehaviour:
@@ -468,13 +521,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   <CharacterController>k__BackingField: {fileID: 6720769552351224567}
+  <Rigidbody>k__BackingField: {fileID: 3609122781653015358}
   <Camera>k__BackingField: {fileID: 2923997020205952190}
   <PlayerInput>k__BackingField: {fileID: 1956007705156822582}
   <MouseSensitivity>k__BackingField: 10000
   <ControllerSensitivity>k__BackingField: 70
+  <GravityAcceleration>k__BackingField: 10
   groundMovement: {fileID: 4347608668454714339}
   cannonMovement: {fileID: 8146551302543629106}
-  movement: {fileID: 0}
+  flyingMovement: {fileID: 176249340179429836}
   lookingAtCannon: 0
 --- !u!114 &4347608668454714339
 MonoBehaviour:
@@ -491,7 +546,6 @@ MonoBehaviour:
   playerController: {fileID: 5005412071120203487}
   <WalkingSpeed>k__BackingField: 5
   <JumpForce>k__BackingField: 5
-  <GravityAcceleration>k__BackingField: 10
   <DownAngleLimit>k__BackingField: 90
   <UpAngleLimit>k__BackingField: 90
 --- !u!114 &8146551302543629106
@@ -508,5 +562,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   cannon: {fileID: 0}
   playerController: {fileID: 5005412071120203487}
-  <DownAngleLimit>k__BackingField: 89
-  <UpAngleLimit>k__BackingField: 20
+  <DownAngleLimit>k__BackingField: 0
+  <UpAngleLimit>k__BackingField: 90
+--- !u!114 &176249340179429836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9172551483423056777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a6326ecc16049949b9dc19aa08e6f3c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerController: {fileID: 0}
+  rotationMultiplier: 0
+  glideSpeedForward: 0
+  glideSpeedDown: 0
+  matchGlideAcceleration: 0

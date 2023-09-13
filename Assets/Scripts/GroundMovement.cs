@@ -13,13 +13,18 @@ public class GroundMovement : AbstractMovement
     [field: SerializeField]
     public float JumpForce { get; private set; }
     [field: SerializeField]
-    public float GravityAcceleration { get; private set; }
-    [field: SerializeField]
     public float DownAngleLimit { get; set; } = 90;
     [field: SerializeField]
     public float UpAngleLimit { get; set; } = 90;
 
     Vector3 fallingVelocity;
+
+    public override void Initialize()
+    {
+        playerController.Rigidbody.isKinematic = true;
+        playerController.Rigidbody.detectCollisions = false;
+        playerController.CharacterController.enabled = true;
+    }
 
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
@@ -34,7 +39,7 @@ public class GroundMovement : AbstractMovement
         }
 
         // gravity
-        fallingVelocity.y += -GravityAcceleration * Time.fixedDeltaTime;
+        fallingVelocity.y += -playerController.GravityAcceleration * Time.fixedDeltaTime;
         playerController.CharacterController.Move(fallingVelocity * Time.fixedDeltaTime);
         if (fallingVelocity.y < 0 && playerController.CharacterController.collisionFlags == CollisionFlags.Below) // sometimes false when standing on ground!
         {
@@ -58,10 +63,5 @@ public class GroundMovement : AbstractMovement
                 newXRot = UpAngleLimit;
         }
         playerController.Camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
-    }
-
-    public override void Init()
-    {
-        return;
     }
 }
