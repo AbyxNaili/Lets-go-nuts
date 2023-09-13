@@ -5,6 +5,7 @@ using UnityEngine;
 public class CannonControl : MonoBehaviour
 {
     [SerializeField] public Transform cylinder;
+    [SerializeField] private Collider cylinderCollider;
     [SerializeField] public Transform stand;
     [SerializeField] public float power;
 
@@ -20,7 +21,15 @@ public class CannonControl : MonoBehaviour
     {
         print("Fire");
         projectile.SwitchMode(PlayerController.Mode.Flying);
-        projectile.flyingMovement.SetVelocity(cylinder.transform.forward * power);
+        projectile.flyingMovement.Shoot(cylinder.transform.forward * power);
+        StartCoroutine(SwitchColliderCoroutine());
+    }
+
+    IEnumerator SwitchColliderCoroutine()
+    {
+        cylinderCollider.enabled = false;
+        yield return new WaitForSeconds(10f);
+        cylinderCollider.enabled = true;
     }
 
 }

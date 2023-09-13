@@ -948,7 +948,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   cylinder: {fileID: 221840832}
   stand: {fileID: 8179546691562467136}
-  power: 0
+  power: 100
 --- !u!1 &1688816819 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5574517949321780933, guid: f410d9264b7d0444cb75d32012530971,

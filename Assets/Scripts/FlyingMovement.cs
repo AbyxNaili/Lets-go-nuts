@@ -15,44 +15,60 @@ public class FlyingMovement : AbstractMovement
     [SerializeField]
     float matchGlideAcceleration;
 
-    bool IsGliding = false;
-
-    private Vector3 velocity;
+    public bool IsGliding
+    {
+        get => !playerController.Rigidbody.useGravity;
+        set
+        {
+            playerController.Rigidbody.useGravity = !value;
+        }
+    }
 
     public override void Initialize()
     {
         playerController.Rigidbody.isKinematic = false;
         playerController.Rigidbody.detectCollisions = true;
         playerController.CharacterController.enabled = false;
+
+        IsGliding = false;
     }
 
-    public void SetVelocity(Vector3 velocity)
+    public void Shoot(Vector3 impulse)
     {
         if (!IsGliding)
-            this.velocity = velocity;
+        {
+            playerController.Rigidbody.AddForce(impulse, ForceMode.Impulse);
+            Debug.Log(impulse);
+        }
     }
 
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
-        Fly();
+        if (jumpInput)
+            IsGliding = !IsGliding;
+
+        if (IsGliding)
+            Glide(moveInput);
+        else
+            Fly(moveInput);
     }
 
-    void Fly()
+    void Fly(Vector2 moveInput)
     {
-        // gravity
-        velocity.y += -playerController.GravityAcceleration * Time.fixedDeltaTime;
-        playerController.CharacterController.Move(velocity * Time.fixedDeltaTime);
+        transform.forward = playerController.Rigidbody.velocity;
     }
 
-    void Glide()
+    void Glide(Vector2 moveInput)
     {
-        float verticalVelocity = velocity.y;
-        Vector3 horizontalVelocity = new Vector3(velocity.x, 0, velocity.z);
-        // transform.
+        playerController.Rigidbody.useGravity = false;
     }
 
     public override void Look(Vector2 lookInput)
     {
 
+    }
+
+    public override void Interact(bool interactInput)
+    {
     }
 }
