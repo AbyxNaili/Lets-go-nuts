@@ -34,7 +34,7 @@ public class FlyingMovement : AbstractMovement
 
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
-
+        Fly();
     }
 
     void Fly()

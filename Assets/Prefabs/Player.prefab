@@ -576,7 +576,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a6326ecc16049949b9dc19aa08e6f3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerController: {fileID: 0}
+  playerController: {fileID: 5005412071120203487}
   rotationMultiplier: 0
   glideSpeedForward: 0
   glideSpeedDown: 0

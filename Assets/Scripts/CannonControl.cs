@@ -6,6 +6,7 @@ public class CannonControl : MonoBehaviour
 {
     [SerializeField] public Transform cylinder;
     [SerializeField] public Transform stand;
+    [SerializeField] public float power;
 
 
 
@@ -15,10 +16,11 @@ public class CannonControl : MonoBehaviour
         stand.transform.forward = new Vector3(lookVector.x, 0, lookVector.z);
     }
 
-    public void Fire(Transform projectile)
+    public void Fire(PlayerController projectile)
     {
         print("Fire");
-        //projectile.gameObject.GetComponent<Rigidbody>().AddForce(Vector3.forward * 10);
+        projectile.SwitchMode(PlayerController.Mode.Flying);
+        projectile.flyingMovement.SetVelocity(cylinder.transform.forward * power);
     }
 
 }

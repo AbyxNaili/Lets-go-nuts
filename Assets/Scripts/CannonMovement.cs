@@ -56,7 +56,7 @@ public class CannonMovement : AbstractMovement
     {
         if (jumpInput)
         {
-            cannon.Fire(transform);
+            cannon.Fire(playerController);
         }
         return;
     }
