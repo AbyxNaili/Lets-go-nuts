@@ -45,6 +45,9 @@ public class PlayerController : MonoBehaviour
     [field: SerializeField]
     public float GravityAcceleration { get; private set; }
 
+    [field: SerializeField]
+    public bool InteractPressed { get; private set; }
+
     // [field: SerializeField, Header("Gliding")]
 
     private Vector2 moveInput = Vector2.zero;
@@ -61,10 +64,14 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        RaycastHit hitdata;
-        lookingAtCannon = isLookingAt("Cannon", out hitdata);
+        lookingAtCannon = isLookingAt("Cannon");
     }
 
+    bool isLookingAt(string tagname)
+    {
+        RaycastHit hitdata;
+        return isLookingAt(tagname, out hitdata);
+    }
     bool isLookingAt(string tagname, out RaycastHit hitdata)
     {
         Ray ray = new Ray(camera.transform.position, camera.forward);
@@ -158,6 +165,10 @@ public class PlayerController : MonoBehaviour
 
     public void InteractAction(InputAction.CallbackContext context)
     {
-        // Interacts with objects
+        if (context.performed)
+        {
+            Debug.Log("Interact performed");
+            InteractPressed = true; 
+        }
     }
 }
