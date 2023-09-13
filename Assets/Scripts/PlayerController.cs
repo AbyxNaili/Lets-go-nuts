@@ -59,7 +59,10 @@ public class PlayerController : MonoBehaviour
         movement.Look(LookInput);
 
         RaycastHit hit;
-        movement.Interact(InteractPressed);
+        if (InteractPressed)
+        {
+            movement.Interact();
+        }
         InteractPressed = false;
     }
 

@@ -74,22 +74,25 @@ public class GroundMovement : AbstractMovement
         playerController.Camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
     }
 
-    public override void Interact(bool interactInput)
+    public void Update()
     {
-        if (playerController.IsLookingAt("Cannon", out RaycastHit hit))
+        if (playerController.IsLookingAt("Cannon"))
         {
             if (!popUp.activeSelf) InteractPopUp();
-
-            if (interactInput)
-            {
-                CannonControl cannon = hit.collider.gameObject.GetComponentInParent<CannonControl>();
-                playerController.cannonMovement.cannon = cannon;
-                playerController.SwitchMode(PlayerController.Mode.Cannon);
-            }
+            
         }
         else
         {
             if (popUp.activeSelf) popUp.SetActive(false);
+        }
+    }
+
+    public override void Interact()
+    {
+        if(playerController.IsLookingAt("Cannon", out RaycastHit hit)){
+            CannonControl cannon = hit.collider.gameObject.GetComponentInParent<CannonControl>();
+            playerController.cannonMovement.cannon = cannon;
+            playerController.SwitchMode(PlayerController.Mode.Cannon);
         }
     }
 

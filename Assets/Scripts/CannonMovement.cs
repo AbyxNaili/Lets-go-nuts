@@ -29,13 +29,11 @@ public class CannonMovement : AbstractMovement
         playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
     }
 
-    public override void Interact(bool interactInput)
+    public override void Interact()
     {
-        if(interactInput )
-        {
-            transform.position += Vector3.left * 2;
-            playerController.SwitchMode(PlayerController.Mode.Ground);
-        }
+         transform.position += Vector3.left * 2;
+         playerController.SwitchMode(PlayerController.Mode.Ground);
+        
     }
 
     public override void Look(Vector2 lookInput)
