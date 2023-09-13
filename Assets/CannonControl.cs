@@ -6,6 +6,7 @@ public class CannonControl : MonoBehaviour
 {
     [SerializeField] float rotationX;
     [SerializeField] float rotationY;
+    [SerializeField] Vector3 lookVector;
     [SerializeField] Transform cylinder;
 
 
@@ -18,8 +19,9 @@ public class CannonControl : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        RotateX(rotationX);
-        RotateY(rotationY);
+        //RotateX(rotationX);
+       // RotateY(rotationY);
+       RotateVec(lookVector);
     }
 
     void RotateX(float rotationX)
@@ -31,6 +33,12 @@ public class CannonControl : MonoBehaviour
     {
         print(rotationY);
         cylinder.Rotate(rotationY, 0, 0);
+    }
+
+    void RotateVec(Vector3 lookVector)
+    {
+        print(lookVector);
+        cylinder.transform.LookAt(lookVector);
     }
 
 }
