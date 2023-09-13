@@ -182,5 +182,14 @@ public class PlayerController : MonoBehaviour
             AddNut();
             other.gameObject.SetActive(false);
         }
+        else if (other.gameObject.CompareTag("Deadly"))
+        {
+            print("Deadly");
+            CharacterController.enabled = false;    
+            transform.position = groundMovement.lastSavePosition + Vector3.up * 3;
+            SwitchMode(Mode.Ground);
+            print(groundMovement.   lastSavePosition);
+        }
     }
+
 }

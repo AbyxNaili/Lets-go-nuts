@@ -24,6 +24,7 @@ public class GroundMovement : AbstractMovement
     [SerializeField] private GameObject GamepadPopUp;
 
     Vector3 fallingVelocity;
+    public Vector3 lastSavePosition;
 
     public override void Initialize()
     {
@@ -50,9 +51,13 @@ public class GroundMovement : AbstractMovement
         // gravity
         fallingVelocity.y += -playerController.GravityAcceleration * Time.fixedDeltaTime;
         playerController.CharacterController.Move(fallingVelocity * Time.fixedDeltaTime);
-        if (fallingVelocity.y < 0 && playerController.CharacterController.collisionFlags == CollisionFlags.Below) // sometimes false when standing on ground!
+        if (playerController.CharacterController.collisionFlags == CollisionFlags.Below)
         {
-            fallingVelocity.y = 0;
+            if (fallingVelocity.y < 0) // sometimes false when standing on ground!
+            {
+                fallingVelocity.y = 0;
+            }
+            lastSavePosition = transform.position;
         }
     }
 
