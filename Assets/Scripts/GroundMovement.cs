@@ -83,8 +83,8 @@ public class GroundMovement : AbstractMovement
             if (interactInput)
             {
                 CannonControl cannon = hit.collider.gameObject.GetComponentInParent<CannonControl>();
-                playerController.SwitchMode(PlayerController.Mode.Cannon);
                 playerController.cannonMovement.cannon = cannon;
+                playerController.SwitchMode(PlayerController.Mode.Cannon);
             }
         }
         else
