@@ -637,8 +637,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55
-  m_fontSizeBase: 55
+  m_fontSize: 36
+  m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1060,7 +1060,7 @@ GameObject:
   - component: {fileID: 9017767631616372909}
   - component: {fileID: 9034969749031648257}
   m_Layer: 5
-  m_Name: Text (TMP) Nadpisy (1)
+  m_Name: Text (TMP) Nadpis
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1346,8 +1346,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1392238276112354098}
-  - {fileID: 2169706001702280705}
   - {fileID: 3176601953691900951}
+  - {fileID: 2169706001702280705}
   - {fileID: 6372300595228574937}
   m_Father: {fileID: 2555360090493109660}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
