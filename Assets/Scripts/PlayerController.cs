@@ -12,6 +12,8 @@ public class PlayerController : MonoBehaviour
     public CharacterController CharacterController { get; private set; }
     [field: SerializeField]
     public Transform Camera { get; private set; }
+    [field: SerializeField]
+    public PlayerInput PlayerInput { get; private set; }
 
     [field: SerializeField]
     public float MouseSensitivity { get; private set; }
@@ -22,13 +24,16 @@ public class PlayerController : MonoBehaviour
     private GroundMovement groundMovement;
 
     public Vector3 LookVector => Camera.forward;
-    public Vector2 MoveInput { get; private set; } = Vector2.zero;
+    public Vector2 MoveInput { get; private set; }
+    public Vector2 LookInput { get; private set; }
     public bool JumpPressed { get; private set; }
     public bool InteractPressed { get; private set; }
 
     [SerializeField] private bool lookingAtCannon = false;
     private void Update()
     {
+        groundMovement.Look(LookInput);
+
         lookingAtCannon = IsLookingAt("Cannon");
     }
 
@@ -74,7 +79,25 @@ public class PlayerController : MonoBehaviour
     {
         if (context.performed)
         {
-            groundMovement.Look(context.ReadValue<Vector2>());
+            LookInput = context.ReadValue<Vector2>();
+
+            if (PlayerInput.currentControlScheme == "Keyboard&Mouse")
+            {
+                LookInput *= new Vector2(1f / Screen.currentResolution.width, 1f / Screen.currentResolution.height);
+                LookInput *= MouseSensitivity;
+            }
+            else if (PlayerInput.currentControlScheme == "Gamepad")
+            {
+                LookInput *= ControllerSensitivity;
+            }
+            else
+            {
+                Debug.LogError("Unrecognized controll scheme: " + PlayerInput.currentControlScheme);
+            }
+        }
+        else if (context.canceled)
+        {
+            LookInput = Vector2.zero;
         }
     }
 

@@ -468,8 +468,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <CharacterController>k__BackingField: {fileID: 6720769552351224567}
   <Camera>k__BackingField: {fileID: 2923997020205952190}
-  <MouseSensitivity>k__BackingField: 15
-  <ControllerSensitivity>k__BackingField: 0
+  <PlayerInput>k__BackingField: {fileID: 1956007705156822582}
+  <MouseSensitivity>k__BackingField: 10000
+  <ControllerSensitivity>k__BackingField: 70
   groundMovement: {fileID: 4347608668454714339}
   lookingAtCannon: 0
 --- !u!114 &4347608668454714339
