@@ -61,23 +61,23 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        RaycastHit hitdata;
+        lookingAtCannon = isLookingAt("Cannon", out hitdata);
+    }
 
-
+    bool isLookingAt(string tagname, out RaycastHit hitdata)
+    {
         Ray ray = new Ray(camera.transform.position, camera.forward);
         Debug.DrawRay(ray.origin, ray.direction * 10);
-        RaycastHit hitdata;
-        if(Physics.Raycast(ray, out hitdata, 3))
+        if (Physics.Raycast(ray, out hitdata, 3))
         {
-            if(hitdata.transform.CompareTag("Cannon"))
+            if (hitdata.transform.CompareTag(tagname))
             {
-                CannonControl cannon = hitdata.transform.gameObject.GetComponent<CannonControl>();
-                lookingAtCannon = true;
-            }            
+                return true;
+            }
         }
-        else
-        {
-            lookingAtCannon = false;
-        }
+        return false;
+        
     }
 
 
