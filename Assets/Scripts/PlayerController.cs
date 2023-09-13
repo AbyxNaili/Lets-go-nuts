@@ -29,16 +29,16 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private bool lookingAtCannon = false;
     private void Update()
     {
-        lookingAtCannon = isLookingAt("Cannon");
+        lookingAtCannon = IsLookingAt("Cannon");
     }
 
-    bool isLookingAt(string tagname)
+    bool IsLookingAt(string tagname)
     {
         RaycastHit hitdata;
-        return isLookingAt(tagname, out hitdata);
+        return IsLookingAt(tagname, out hitdata);
     }
 
-    bool isLookingAt(string tagname, out RaycastHit hitdata)
+    bool IsLookingAt(string tagname, out RaycastHit hitdata)
     {
         Ray ray = new Ray(Camera.position, Camera.forward);
         Debug.DrawRay(ray.origin, ray.direction * 10);
@@ -55,6 +55,7 @@ public class PlayerController : MonoBehaviour
     public void FixedUpdate()
     {
         groundMovement.Move(MoveInput, JumpPressed);
+        JumpPressed = false;
     }
 
     public void MoveAction(InputAction.CallbackContext context)

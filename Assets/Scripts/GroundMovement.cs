@@ -2,11 +2,12 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class GroundMovement : MonoBehaviour
+public class GroundMovement : AbstractMovement
 {
     [SerializeField]
     private PlayerController playerController;
 
+    [field: SerializeField]
     public float WalkingSpeed { get; private set; }
     [field: SerializeField]
     public float JumpForce { get; private set; }
@@ -19,7 +20,7 @@ public class GroundMovement : MonoBehaviour
 
     Vector3 fallingVelocity;
 
-    public void Move(Vector2 moveInput, bool jumpInput)
+    public override void Move(Vector2 moveInput, bool jumpInput)
     {
         // move
         Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
@@ -40,7 +41,7 @@ public class GroundMovement : MonoBehaviour
         }
     }
 
-    public void Look(Vector2 lookInput)
+    public override void Look(Vector2 lookInput)
     {
         // right-left
         transform.Rotate(Vector3.up * (lookInput.x * playerController.MouseSensitivity * Time.deltaTime), Space.Self);

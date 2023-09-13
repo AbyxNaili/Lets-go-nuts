@@ -485,7 +485,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerController: {fileID: 5005412071120203487}
-  <JumpForce>k__BackingField: 1
+  <WalkingSpeed>k__BackingField: 5
+  <JumpForce>k__BackingField: 5
   <GravityAcceleration>k__BackingField: 10
   <DownAngleLimit>k__BackingField: 90
   <UpAngleLimit>k__BackingField: 90
