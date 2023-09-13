@@ -47,6 +47,8 @@ public class PlayerController : MonoBehaviour
     public bool JumpPressed { get; private set; }
     public bool InteractPressed { get; private set; }
 
+    public int nuts { get; private set; }
+
 
     private void Awake()
     {
@@ -161,6 +163,24 @@ public class PlayerController : MonoBehaviour
         if (context.performed)
         {
             InteractPressed = true;
+        }
+    }
+
+    private void AddNut()
+    {
+        AddNuts(1);
+    }
+    private void AddNuts(int i)
+    {
+        nuts += i;
+        print("Ammount of Nuts: " + nuts);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.CompareTag("Nut")){
+            AddNut();
+            other.gameObject.SetActive(false);
         }
     }
 }
