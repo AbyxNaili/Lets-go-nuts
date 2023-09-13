@@ -13,26 +13,51 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private new Transform camera;
 
-    [field: SerializeField]
+    [field: SerializeField, Header("Camera rotation")]
     public float MouseSensityvity { get; private set; }
+    [field: SerializeField]
+    public float ControllerSensityvity { get; private set; }
+    [field: SerializeField]
+    public float DefaultDownAngleLimit { get; private set; } = 90;
+    public float DownAngleLimit { get; set; }
+    [field: SerializeField]
+    public float DefaultUpAngleLimit { get; private set; } = 90;
+    public float UpAngleLimit { get; set; }
 
+    public void SetDefaultLookLimits()
+    {
+        SetLookLimits(DefaultDownAngleLimit, DefaultUpAngleLimit);
+    }
+    public void SetLookLimits(float downAngle, float upAngle)
+    {
+        DownAngleLimit = downAngle;
+        UpAngleLimit = upAngle;
+    }
+    public Vector3 LookVector
+    {
+        get => camera.forward;
+    }
 
     [field: SerializeField, Header("Ground Movement")]
     public float WalkingSpeed { get; private set; }
-
     [field: SerializeField]
     public float JumpForce { get; private set; }
-
     [field: SerializeField]
     public float GravityAcceleration { get; private set; }
 
-    // [field: SerializeField, Header("Ground Movement")]
+    // [field: SerializeField, Header("Gliding")]
 
     private Vector2 moveInput = Vector2.zero;
     private bool jump;
     Vector3 fallingVelocity; // For gravity
 
     [SerializeField] private bool lookingAtCannon = false;
+
+
+    private void Awake()
+    {
+        SetDefaultLookLimits();
+    }
 
     private void Update()
     {
@@ -55,7 +80,13 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void FixedUpdate()
+
+    public void FixedUpdate()
+    {
+        Move();
+    }
+
+    void Move()
     {
         // move
         Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
@@ -105,12 +136,12 @@ public class PlayerController : MonoBehaviour
             // up-down
             var xDelta = -value.y * MouseSensityvity * Time.deltaTime;
             var newXRot = camera.transform.localRotation.eulerAngles.x + xDelta;
-            if (newXRot > 90 && newXRot < 270) // clamping (valid values are in range [0;90] || [270;360])
+            if (newXRot > UpAngleLimit && newXRot < 360 - DownAngleLimit) // clamping
             {
-                if (newXRot - 90 > 270 - newXRot) // clamp to up
-                    newXRot = 270;
+                if (newXRot - UpAngleLimit > 360 - DownAngleLimit - newXRot) // clamp up
+                    newXRot = 360 - DownAngleLimit;
                 else // clamp down
-                    newXRot = 90;
+                    newXRot = UpAngleLimit;
             }
             camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
         }
@@ -123,5 +154,10 @@ public class PlayerController : MonoBehaviour
             Debug.Log("Jump performed");
             jump = true;
         }
+    }
+
+    public void InteractAction(InputAction.CallbackContext context)
+    {
+        // Interacts with objects
     }
 }
