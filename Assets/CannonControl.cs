@@ -35,7 +35,7 @@ public class CannonControl : MonoBehaviour
         cylinder.Rotate(rotationY, 0, 0);
     }
 
-    void RotateVec(Vector3 lookVector)
+    public void RotateVec(Vector3 lookVector)
     {
         print(lookVector);
         cylinder.transform.LookAt(lookVector);

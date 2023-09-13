@@ -1,8 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Properties;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Scripting.APIUpdating;
+using static UnityEngine.UI.Image;
 
 public class PlayerController : MonoBehaviour
 {
@@ -30,7 +32,30 @@ public class PlayerController : MonoBehaviour
     private bool jump;
     Vector3 fallingVelocity; // For gravity
 
-    public void FixedUpdate()
+    [SerializeField] private bool lookingAtCannon = false;
+
+    private void Update()
+    {
+
+
+        Ray ray = new Ray(camera.transform.position, camera.forward);
+        Debug.DrawRay(ray.origin, ray.direction * 10);
+        RaycastHit hitdata;
+        if(Physics.Raycast(ray, out hitdata, 3))
+        {
+            if(hitdata.transform.CompareTag("Cannon"))
+            {
+                CannonControl cannon = hitdata.transform.gameObject.GetComponent<CannonControl>();
+                lookingAtCannon = true;
+            }            
+        }
+        else
+        {
+            lookingAtCannon = false;
+        }
+    }
+
+    private void FixedUpdate()
     {
         // move
         Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
