@@ -47,15 +47,10 @@ public class PlayerController : MonoBehaviour
     public bool JumpPressed { get; private set; }
     public bool InteractPressed { get; private set; }
 
-    [SerializeField] private bool lookingAtCannon = false;
-    [SerializeField] private GameObject KeyboardPopUp;
-    [SerializeField] private GameObject GamepadPopUp;
-    private GameObject popUp;
 
     private void Awake()
     {
         SwitchMode(Mode.Ground);
-        popUp = KeyboardPopUp;
     }
 
 
@@ -63,24 +58,18 @@ public class PlayerController : MonoBehaviour
     {
         movement.Look(LookInput);
 
-        lookingAtCannon = IsLookingAt("Cannon");
-        if (lookingAtCannon)
-        {
-            if(!popUp.activeSelf) InteractPopUp();
-        }
-        else
-        {
-            if(popUp.activeSelf) popUp.SetActive(false);
-        }
+        RaycastHit hit;
+        movement.Interact(InteractPressed);
+        InteractPressed = false;
     }
 
-    bool IsLookingAt(string tagname)
+    public bool IsLookingAt(string tagname)
     {
         RaycastHit hitdata;
         return IsLookingAt(tagname, out hitdata);
     }
 
-    bool IsLookingAt(string tagname, out RaycastHit hitdata)
+    public bool IsLookingAt(string tagname, out RaycastHit hitdata)
     {
         Ray ray = new Ray(Camera.position, Camera.forward);
         Debug.DrawRay(ray.origin, ray.direction * 10);
@@ -98,12 +87,6 @@ public class PlayerController : MonoBehaviour
     {
         movement.Move(MoveInput, JumpPressed);
         JumpPressed = false;
-
-        if (InteractPressed && lookingAtCannon)
-        {
-            SwitchMode(Mode.Cannon);
-        }
-        InteractPressed = false;
     }
 
     public void SwitchMode(Mode mode)
@@ -176,22 +159,5 @@ public class PlayerController : MonoBehaviour
         {
             InteractPressed = true;
         }
-    }
-    
-    private void InteractPopUp()
-    {
-        if (PlayerInput.currentControlScheme == "Keyboard&Mouse")
-        {
-            popUp = KeyboardPopUp;
-        }
-        else if (PlayerInput.currentControlScheme == "Gamepad")
-        {
-            popUp = GamepadPopUp;
-        }
-        else
-        {
-            Debug.LogError("Unrecognized controll scheme: " + PlayerInput.currentControlScheme);
-        }
-        popUp.SetActive(true);
     }
 }

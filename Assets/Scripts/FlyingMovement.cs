@@ -55,4 +55,8 @@ public class FlyingMovement : AbstractMovement
     {
 
     }
+
+    public override void Interact(bool interactInput)
+    {
+    }
 }
