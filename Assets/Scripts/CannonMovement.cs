@@ -14,6 +14,15 @@ public class CannonMovement : AbstractMovement
     [field: SerializeField]
     public float UpAngleLimit { get; set; } = 0;
 
+    public override void Initialize()
+    {
+        playerController.Rigidbody.isKinematic = true;
+        playerController.Rigidbody.detectCollisions = false;
+        playerController.CharacterController.enabled = false;
+
+        transform.position = cannon.transform.position;
+        playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
+    }
 
     public override void Look(Vector2 lookInput)
     {
@@ -36,7 +45,7 @@ public class CannonMovement : AbstractMovement
         //if(transform.rotation.eulerAngles.x > UpAngleLimit) {
         //    transform.rotation
         //}
-        
+
         cannon.RotateVec(playerController.Camera.forward);
     }
 
@@ -48,13 +57,4 @@ public class CannonMovement : AbstractMovement
         }
         return;
     }
-
-
-    public override void Init()
-    {
-        transform.position = cannon.transform.position;
-        playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
-        return;
-    }
-
 }
