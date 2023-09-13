@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class CannonMovement : AbstractMovement
 {
-    [SerializeField] CannonControl cannon;
 
     [SerializeField]
     private PlayerController playerController;
@@ -13,6 +12,7 @@ public class CannonMovement : AbstractMovement
     public float DownAngleLimit { get; set; } = 90;
     [field: SerializeField]
     public float UpAngleLimit { get; set; } = 90;
+    [field: SerializeField] public CannonControl cannon { get; set; }
 
 
     [field: SerializeField]
@@ -27,6 +27,15 @@ public class CannonMovement : AbstractMovement
 
         transform.position = cannon.cylinder.transform.position;
         playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
+    }
+
+    public override void Interact(bool interactInput)
+    {
+        if(interactInput )
+        {
+            transform.position += Vector3.left * 2;
+            playerController.SwitchMode(PlayerController.Mode.Ground);
+        }
     }
 
     public override void Look(Vector2 lookInput)

@@ -191,12 +191,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &221840832 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6887979564361468693, guid: 7a91f30c89d915b4badedcac80652e51,
-    type: 3}
-  m_PrefabInstance: {fileID: 8179546691562467135}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -671,7 +665,7 @@ PrefabInstance:
         type: 3}
       propertyPath: cannon
       value: 
-      objectReference: {fileID: 1518966771}
+      objectReference: {fileID: 8179546691562467136}
     - target: {fileID: 9172551483423056777, guid: d29fce1ccb5042a4c9aefea14915efff,
         type: 3}
       propertyPath: m_Name
@@ -895,60 +889,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &1433062072 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8568784139169221985, guid: 7a91f30c89d915b4badedcac80652e51,
-    type: 3}
-  m_PrefabInstance: {fileID: 8179546691562467135}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1518966769
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1518966770}
-  - component: {fileID: 1518966771}
-  m_Layer: 0
-  m_Name: Cannon
-  m_TagString: Cannon
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1518966770
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1518966769}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1433062072}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1518966771
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1518966769}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fc3a8f4948228a2469f62d783c298dce, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  cylinder: {fileID: 221840832}
-  stand: {fileID: 8179546691562467136}
-  power: 0
 --- !u!1 &1688816819 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5574517949321780933, guid: f410d9264b7d0444cb75d32012530971,
@@ -967,7 +907,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1518966770}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 8568784139169221985, guid: 7a91f30c89d915b4badedcac80652e51,
         type: 3}
@@ -1022,19 +962,25 @@ PrefabInstance:
     - target: {fileID: 9052727191982217179, guid: 7a91f30c89d915b4badedcac80652e51,
         type: 3}
       propertyPath: m_Name
-      value: Cannon (1)
+      value: Cannon
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7a91f30c89d915b4badedcac80652e51, type: 3}
---- !u!4 &8179546691562467136 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6968427729945573500, guid: 7a91f30c89d915b4badedcac80652e51,
+--- !u!114 &8179546691562467136 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7694914359208530941, guid: 7a91f30c89d915b4badedcac80652e51,
     type: 3}
   m_PrefabInstance: {fileID: 8179546691562467135}
   m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc3a8f4948228a2469f62d783c298dce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1043,7 +989,7 @@ SceneRoots:
   - {fileID: 410087041}
   - {fileID: 832575519}
   - {fileID: 1178617106}
-  - {fileID: 1518966770}
+  - {fileID: 8179546691562467135}
   - {fileID: 719341406}
   - {fileID: 1186153522}
   - {fileID: 26111925}

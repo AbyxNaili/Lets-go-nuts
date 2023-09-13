@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.InteropServices.WindowsRuntime;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class GroundMovement : AbstractMovement
 {
@@ -17,6 +18,11 @@ public class GroundMovement : AbstractMovement
     [field: SerializeField]
     public float UpAngleLimit { get; set; } = 90;
 
+    private GameObject popUp;
+
+    [SerializeField] private GameObject KeyboardPopUp;
+    [SerializeField] private GameObject GamepadPopUp;
+
     Vector3 fallingVelocity;
 
     public override void Initialize()
@@ -24,6 +30,9 @@ public class GroundMovement : AbstractMovement
         playerController.Rigidbody.isKinematic = true;
         playerController.Rigidbody.detectCollisions = false;
         playerController.CharacterController.enabled = true;
+        popUp = KeyboardPopUp;
+        playerController.Camera.localRotation = Quaternion.Euler(0, 0, 0);
+        transform.localRotation = Quaternion.Euler(0, 0, 0);
     }
 
     public override void Move(Vector2 moveInput, bool jumpInput)
@@ -63,5 +72,42 @@ public class GroundMovement : AbstractMovement
                 newXRot = UpAngleLimit;
         }
         playerController.Camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
+    }
+
+    public override void Interact(bool interactInput)
+    {
+        if (playerController.IsLookingAt("Cannon", out RaycastHit hit))
+        {
+            if (!popUp.activeSelf) InteractPopUp();
+
+            if (interactInput)
+            {
+                CannonControl cannon = hit.collider.gameObject.GetComponentInParent<CannonControl>();
+                playerController.SwitchMode(PlayerController.Mode.Cannon);
+                playerController.cannonMovement.cannon = cannon;
+            }
+        }
+        else
+        {
+            if (popUp.activeSelf) popUp.SetActive(false);
+        }
+    }
+
+
+    private void InteractPopUp()
+    {
+        if (playerController.PlayerInput.currentControlScheme == "Keyboard&Mouse")
+        {
+            popUp = KeyboardPopUp;
+        }
+        else if (playerController.PlayerInput.currentControlScheme == "Gamepad")
+        {
+            popUp = GamepadPopUp;
+        }
+        else
+        {
+            Debug.LogError("Unrecognized controll scheme: " + playerController.PlayerInput.currentControlScheme);
+        }
+        popUp.SetActive(true);
     }
 }
