@@ -531,6 +531,8 @@ MonoBehaviour:
   cannonMovement: {fileID: 8146551302543629106}
   flyingMovement: {fileID: 176249340179429836}
   lookingAtCannon: 0
+  KeyboardPopUp: {fileID: 0}
+  GamepadPopUp: {fileID: 0}
 --- !u!114 &4347608668454714339
 MonoBehaviour:
   m_ObjectHideFlags: 0

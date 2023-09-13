@@ -55,6 +55,7 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         SwitchMode(Mode.Ground);
+        popUp = KeyboardPopUp;
     }
 
 
