@@ -48,6 +48,9 @@ public class PlayerController : MonoBehaviour
     public bool InteractPressed { get; private set; }
 
     [SerializeField] private bool lookingAtCannon = false;
+    [SerializeField] private GameObject KeyboardPopUp;
+    [SerializeField] private GameObject GamepadPopUp;
+    private GameObject popUp;
 
     private void Awake()
     {
@@ -60,6 +63,14 @@ public class PlayerController : MonoBehaviour
         movement.Look(LookInput);
 
         lookingAtCannon = IsLookingAt("Cannon");
+        if (lookingAtCannon)
+        {
+            if(!popUp.activeSelf) InteractPopUp();
+        }
+        else
+        {
+            if(popUp.activeSelf) popUp.SetActive(false);
+        }
     }
 
     bool IsLookingAt(string tagname)
@@ -164,5 +175,22 @@ public class PlayerController : MonoBehaviour
         {
             InteractPressed = true;
         }
+    }
+    
+    private void InteractPopUp()
+    {
+        if (PlayerInput.currentControlScheme == "Keyboard&Mouse")
+        {
+            popUp = KeyboardPopUp;
+        }
+        else if (PlayerInput.currentControlScheme == "Gamepad")
+        {
+            popUp = GamepadPopUp;
+        }
+        else
+        {
+            Debug.LogError("Unrecognized controll scheme: " + PlayerInput.currentControlScheme);
+        }
+        popUp.SetActive(true);
     }
 }
