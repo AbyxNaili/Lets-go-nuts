@@ -8,60 +8,25 @@ using static UnityEngine.UI.Image;
 
 public class PlayerController : MonoBehaviour
 {
+    [field: SerializeField]
+    public CharacterController CharacterController { get; private set; }
+    [field: SerializeField]
+    public Transform Camera { get; private set; }
+
+    [field: SerializeField]
+    public float MouseSensitivity { get; private set; }
+    [field: SerializeField]
+    public float ControllerSensitivity { get; private set; }
+
     [SerializeField]
-    private CharacterController characterController;
-    [SerializeField]
-    private new Transform camera;
+    private GroundMovement groundMovement;
 
-    [field: SerializeField, Header("Camera rotation")]
-    public float MouseSensityvity { get; private set; }
-    [field: SerializeField]
-    public float ControllerSensityvity { get; private set; }
-    [field: SerializeField]
-    public float DefaultDownAngleLimit { get; private set; } = 90;
-    public float DownAngleLimit { get; set; }
-    [field: SerializeField]
-    public float DefaultUpAngleLimit { get; private set; } = 90;
-    public float UpAngleLimit { get; set; }
-
-    public void SetDefaultLookLimits()
-    {
-        SetLookLimits(DefaultDownAngleLimit, DefaultUpAngleLimit);
-    }
-    public void SetLookLimits(float downAngle, float upAngle)
-    {
-        DownAngleLimit = downAngle;
-        UpAngleLimit = upAngle;
-    }
-    public Vector3 LookVector
-    {
-        get => camera.forward;
-    }
-
-    [field: SerializeField, Header("Ground Movement")]
-    public float WalkingSpeed { get; private set; }
-    [field: SerializeField]
-    public float JumpForce { get; private set; }
-    [field: SerializeField]
-    public float GravityAcceleration { get; private set; }
-
-    [field: SerializeField]
+    public Vector3 LookVector => Camera.forward;
+    public Vector2 MoveInput { get; private set; } = Vector2.zero;
+    public bool JumpPressed { get; private set; }
     public bool InteractPressed { get; private set; }
 
-    // [field: SerializeField, Header("Gliding")]
-
-    private Vector2 moveInput = Vector2.zero;
-    private bool jump;
-    Vector3 fallingVelocity; // For gravity
-
     [SerializeField] private bool lookingAtCannon = false;
-
-
-    private void Awake()
-    {
-        SetDefaultLookLimits();
-    }
-
     private void Update()
     {
         lookingAtCannon = isLookingAt("Cannon");
@@ -72,9 +37,10 @@ public class PlayerController : MonoBehaviour
         RaycastHit hitdata;
         return isLookingAt(tagname, out hitdata);
     }
+
     bool isLookingAt(string tagname, out RaycastHit hitdata)
     {
-        Ray ray = new Ray(camera.transform.position, camera.forward);
+        Ray ray = new Ray(Camera.position, Camera.forward);
         Debug.DrawRay(ray.origin, ray.direction * 10);
         if (Physics.Raycast(ray, out hitdata, 3))
         {
@@ -84,50 +50,22 @@ public class PlayerController : MonoBehaviour
             }
         }
         return false;
-        
     }
-
 
     public void FixedUpdate()
     {
-        Move();
-    }
-
-    void Move()
-    {
-        // move
-        Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
-        characterController.Move(transform.forward * moveVector.y + transform.right * moveVector.x);
-
-        // jump
-        if (jump)
-        {
-            jump = false;
-            fallingVelocity.y += JumpForce;
-            Debug.Log("jump");
-        }
-
-        // gravity
-        fallingVelocity.y += -GravityAcceleration * Time.fixedDeltaTime;
-        characterController.Move(fallingVelocity * Time.fixedDeltaTime);
-        if (fallingVelocity.y < 0 && characterController.collisionFlags == CollisionFlags.Below) // sometimes false when standing on ground!
-        {
-            // Debug.Log("Gravity cancel");
-            fallingVelocity.y = 0;
-            // lastGroundedTime = Time.time;
-        }
+        groundMovement.Move(MoveInput, JumpPressed);
     }
 
     public void MoveAction(InputAction.CallbackContext context)
     {
         if (context.performed)
         {
-            moveInput = context.ReadValue<Vector2>();
+            MoveInput = context.ReadValue<Vector2>();
         }
-        else if (context.canceled
-        )
+        else if (context.canceled)
         {
-            moveInput = Vector2.zero;
+            MoveInput = Vector2.zero;
         }
     }
 
@@ -135,22 +73,7 @@ public class PlayerController : MonoBehaviour
     {
         if (context.performed)
         {
-            Vector2 value = context.ReadValue<Vector2>();
-
-            // right-left
-            transform.Rotate(Vector3.up * (value.x * MouseSensityvity * Time.deltaTime), Space.Self);
-
-            // up-down
-            var xDelta = -value.y * MouseSensityvity * Time.deltaTime;
-            var newXRot = camera.transform.localRotation.eulerAngles.x + xDelta;
-            if (newXRot > UpAngleLimit && newXRot < 360 - DownAngleLimit) // clamping
-            {
-                if (newXRot - UpAngleLimit > 360 - DownAngleLimit - newXRot) // clamp up
-                    newXRot = 360 - DownAngleLimit;
-                else // clamp down
-                    newXRot = UpAngleLimit;
-            }
-            camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
+            groundMovement.Look(context.ReadValue<Vector2>());
         }
     }
 
@@ -158,8 +81,7 @@ public class PlayerController : MonoBehaviour
     {
         if (context.performed)
         {
-            Debug.Log("Jump performed");
-            jump = true;
+            JumpPressed = true;
         }
     }
 
@@ -167,8 +89,7 @@ public class PlayerController : MonoBehaviour
     {
         if (context.performed)
         {
-            Debug.Log("Interact performed");
-            InteractPressed = true; 
+            InteractPressed = true;
         }
     }
 }

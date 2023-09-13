@@ -1,0 +1,60 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GroundMovement : MonoBehaviour
+{
+    [SerializeField]
+    private PlayerController playerController;
+
+    public float WalkingSpeed { get; private set; }
+    [field: SerializeField]
+    public float JumpForce { get; private set; }
+    [field: SerializeField]
+    public float GravityAcceleration { get; private set; }
+    [field: SerializeField]
+    public float DownAngleLimit { get; set; } = 90;
+    [field: SerializeField]
+    public float UpAngleLimit { get; set; } = 90;
+
+    Vector3 fallingVelocity;
+
+    public void Move(Vector2 moveInput, bool jumpInput)
+    {
+        // move
+        Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
+        playerController.CharacterController.Move(transform.forward * moveVector.y + transform.right * moveVector.x);
+
+        // jump
+        if (jumpInput)
+        {
+            fallingVelocity.y += JumpForce;
+        }
+
+        // gravity
+        fallingVelocity.y += -GravityAcceleration * Time.fixedDeltaTime;
+        playerController.CharacterController.Move(fallingVelocity * Time.fixedDeltaTime);
+        if (fallingVelocity.y < 0 && playerController.CharacterController.collisionFlags == CollisionFlags.Below) // sometimes false when standing on ground!
+        {
+            fallingVelocity.y = 0;
+        }
+    }
+
+    public void Look(Vector2 lookInput)
+    {
+        // right-left
+        transform.Rotate(Vector3.up * (lookInput.x * playerController.MouseSensitivity * Time.deltaTime), Space.Self);
+
+        // up-down
+        var xDelta = -lookInput.y * playerController.MouseSensitivity * Time.deltaTime;
+        var newXRot = playerController.Camera.localRotation.eulerAngles.x + xDelta;
+        if (newXRot > UpAngleLimit && newXRot < 360 - DownAngleLimit) // clamping
+        {
+            if (newXRot - UpAngleLimit > 360 - DownAngleLimit - newXRot) // clamp up
+                newXRot = 360 - DownAngleLimit;
+            else // clamp down
+                newXRot = UpAngleLimit;
+        }
+        playerController.Camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
+    }
+}
