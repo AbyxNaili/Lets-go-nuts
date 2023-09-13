@@ -17,12 +17,11 @@ public class CannonMovement : AbstractMovement
 
     public override void Look(Vector2 lookInput)
     {
-
         // right-left
-        transform.Rotate(Vector3.up * (lookInput.x * playerController.MouseSensitivity * Time.deltaTime), Space.World);
+        transform.Rotate(Vector3.up * (lookInput.x * Time.deltaTime), Space.World);
 
         // up-down
-        var xDelta = -lookInput.y * playerController.MouseSensitivity * Time.deltaTime;
+        var xDelta = -lookInput.y * Time.deltaTime;
         var newXRot = transform.localRotation.eulerAngles.x + xDelta;
         if (newXRot > UpAngleLimit && newXRot < 360 - DownAngleLimit) // clamping
         {
