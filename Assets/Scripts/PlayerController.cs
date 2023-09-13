@@ -24,6 +24,7 @@ public class PlayerController : MonoBehaviour
     [field: SerializeField]
     public float GravityAcceleration { get; private set; }
 
+    // [field: SerializeField, Header("Ground Movement")]
 
     private Vector2 moveInput = Vector2.zero;
     private bool jump;
@@ -48,7 +49,7 @@ public class PlayerController : MonoBehaviour
         characterController.Move(fallingVelocity * Time.fixedDeltaTime);
         if (fallingVelocity.y < 0 && characterController.collisionFlags == CollisionFlags.Below) // sometimes false when standing on ground!
         {
-            Debug.Log("Gravity cancel");
+            // Debug.Log("Gravity cancel");
             fallingVelocity.y = 0;
             // lastGroundedTime = Time.time;
         }

@@ -35,7 +35,7 @@
                 {
                     "name": "Jump",
                     "type": "Button",
-                    "id": "3b78bed2-c75f-42d2-9643-d0b4d1fa9b99",
+                    "id": "c4e3a40e-6811-42e1-909b-cdb237b3efbd",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
@@ -265,8 +265,8 @@
                 },
                 {
                     "name": "",
-                    "id": "746cb0f5-b3ea-41de-8668-01e30a579a83",
-                    "path": "space",
+                    "id": "6b06efaa-b39f-40b2-8999-384de7ef21f9",
+                    "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -276,7 +276,7 @@
                 },
                 {
                     "name": "",
-                    "id": "cdfb3293-204f-462d-b54d-781049f5ef90",
+                    "id": "2ed0b888-4dfd-4959-a553-a26bea36d232",
                     "path": "<Gamepad>/buttonSouth",
                     "interactions": "",
                     "processors": "",
