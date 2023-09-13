@@ -15,7 +15,11 @@ public class CannonMovement : AbstractMovement
     public float UpAngleLimit { get; set; } = 90;
 
 
-	public override void Initialize()
+    [field: SerializeField]
+    public float MoveSensitivity { get; private set; }
+
+
+    public override void Initialize()
     {
         playerController.Rigidbody.isKinematic = true;
         playerController.Rigidbody.detectCollisions = false;
@@ -54,10 +58,37 @@ public class CannonMovement : AbstractMovement
 
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
+        moveInput *= MoveSensitivity;
+
         if (jumpInput)
         {
             cannon.Fire(playerController);
         }
+
+        // right-left
+        transform.Rotate(Vector3.up * (moveInput.x * Time.deltaTime), Space.World);
+
+        // up-down
+        var xDelta = -moveInput.y * Time.deltaTime;
+        var newXRot = transform.localRotation.eulerAngles.x + xDelta;
+        print("\nx " + newXRot + " | z " + transform.localRotation.eulerAngles.z);
+        if (newXRot > DownAngleLimit)
+        {
+            newXRot = DownAngleLimit;
+        }
+        else if (newXRot < UpAngleLimit)
+        {
+            newXRot = UpAngleLimit;
+        }
+        transform.localRotation = Quaternion.Euler(newXRot, transform.localRotation.eulerAngles.y, 0);
+
+        //transform.Rotate(Vector3.right * xDelta);// Quaternion.Euler(newXRot, 0, 0);
+        //if(transform.rotation.eulerAngles.x > UpAngleLimit) {
+        //    transform.rotation
+        //}
+
+        cannon.RotateVec(playerController.Camera.forward);
+
         return;
     }
 

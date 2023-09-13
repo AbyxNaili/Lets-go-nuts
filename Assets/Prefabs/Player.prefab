@@ -566,6 +566,7 @@ MonoBehaviour:
   playerController: {fileID: 5005412071120203487}
   <DownAngleLimit>k__BackingField: 89
   <UpAngleLimit>k__BackingField: 20
+  <MoveSensitivity>k__BackingField: 100
 --- !u!114 &176249340179429836
 MonoBehaviour:
   m_ObjectHideFlags: 0
