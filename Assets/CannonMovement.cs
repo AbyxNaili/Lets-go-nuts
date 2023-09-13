@@ -17,8 +17,9 @@ public class CannonMovement : AbstractMovement
 
     public override void Look(Vector2 lookInput)
     {
+
         // right-left
-        transform.Rotate(Vector3.up * (lookInput.x * playerController.MouseSensitivity * Time.deltaTime), Space.Self);
+        transform.Rotate(Vector3.up * (lookInput.x * playerController.MouseSensitivity * Time.deltaTime), Space.World);
 
         // up-down
         var xDelta = -lookInput.y * playerController.MouseSensitivity * Time.deltaTime;
@@ -30,9 +31,13 @@ public class CannonMovement : AbstractMovement
             else // clamp down
                 newXRot = UpAngleLimit;
         }
-        //playerController.Camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
+        transform.localRotation = Quaternion.Euler(newXRot, transform.localRotation.eulerAngles.y, transform.localRotation.eulerAngles.z);
+
+        //transform.Rotate(Vector3.right * xDelta);// Quaternion.Euler(newXRot, 0, 0);
+        //if(transform.rotation.eulerAngles.x > UpAngleLimit) {
+        //    transform.rotation
+        //}
         
-        transform.localRotation = Quaternion.Euler(newXRot, 0, 0);
         cannon.RotateVec(playerController.Camera.forward);
     }
 
