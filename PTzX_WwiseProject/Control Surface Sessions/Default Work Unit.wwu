@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{A9E8B46F-7E5E-4F06-BEF6-EC0C4C8C5FB0}" SchemaVersion="110">
+	<ControlSurfaceSessions>
+		<WorkUnit Name="Default Work Unit" ID="{A9E8B46F-7E5E-4F06-BEF6-EC0C4C8C5FB0}" PersistMode="Standalone"/>
+	</ControlSurfaceSessions>
+</WwiseDocument>
