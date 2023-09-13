@@ -7,13 +7,13 @@ public class FlyingMovement : AbstractMovement
     [SerializeField]
     PlayerController playerController;
     [SerializeField]
-    float rotationMultiplier;
-    [SerializeField]
     float glideSpeedForward;
     [SerializeField]
     float glideSpeedDown;
     [SerializeField]
-    float matchGlidespeedRatio;
+    float speedBlend;
+    [SerializeField]
+    float turnForce;
 
     public bool IsGliding
     {
@@ -61,18 +61,21 @@ public class FlyingMovement : AbstractMovement
 
     void Glide(Vector2 moveInput)
     {
-        float verticalSpeedTarget = Mathf.Lerp(playerController.Rigidbody.velocity.y, -glideSpeedDown, matchGlidespeedRatio);
-        float verticalSpeedDelta = verticalSpeedTarget - playerController.Rigidbody.velocity.y;
+        float verticalSpeedDelta = -glideSpeedDown - playerController.Rigidbody.velocity.y;
+        verticalSpeedDelta *= speedBlend;
 
         Vector3 horizontalVelocity = playerController.Rigidbody.velocity;
         horizontalVelocity.y = 0;
         float horizontalSpeed = horizontalVelocity.magnitude;
-        float horizontalSpeedTarget = Mathf.Lerp(horizontalSpeed, glideSpeedForward, matchGlidespeedRatio);
-        float horizontalSpeedDelta = horizontalSpeedTarget - horizontalSpeed;
+        float horizontalSpeedDelta = glideSpeedForward - horizontalSpeed;
+        horizontalSpeedDelta *= speedBlend;
 
         horizontalVelocity.Normalize();
-        Vector3 acceleration = new Vector3(horizontalVelocity.x, verticalSpeedDelta, horizontalVelocity.z) * Time.fixedDeltaTime;
+        Vector3 acceleration = new Vector3(horizontalVelocity.x * horizontalSpeedDelta, verticalSpeedDelta, horizontalVelocity.z * horizontalSpeedDelta) * Time.fixedDeltaTime;
         playerController.Rigidbody.AddForce(acceleration, ForceMode.VelocityChange);
+
+        float turn = moveInput.x * turnForce * Time.fixedDeltaTime;
+        playerController.Rigidbody.AddForce(transform.right * turn, ForceMode.Acceleration);
     }
 
     public override void Look(Vector2 lookInput)

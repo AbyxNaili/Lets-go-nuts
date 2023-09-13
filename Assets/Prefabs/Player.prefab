@@ -531,7 +531,6 @@ MonoBehaviour:
   groundMovement: {fileID: 4347608668454714339}
   cannonMovement: {fileID: 8146551302543629106}
   flyingMovement: {fileID: 176249340179429836}
-  lookingAtCannon: 0
 --- !u!114 &4347608668454714339
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -551,6 +550,7 @@ MonoBehaviour:
   <UpAngleLimit>k__BackingField: 90
   KeyboardPopUp: {fileID: 8312205641576108033}
   GamepadPopUp: {fileID: 772056371664531817}
+  lastSavePosition: {x: 0, y: 0, z: 0}
 --- !u!114 &8146551302543629106
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -563,10 +563,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff8a58658701a2746b70b6c59ff6bf4d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cannon: {fileID: 0}
   playerController: {fileID: 5005412071120203487}
   <DownAngleLimit>k__BackingField: 89
   <UpAngleLimit>k__BackingField: 20
+  <cannon>k__BackingField: {fileID: 0}
   <MoveSensitivity>k__BackingField: 100
 --- !u!114 &176249340179429836
 MonoBehaviour:
@@ -581,10 +581,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerController: {fileID: 5005412071120203487}
-  rotationMultiplier: 0
-  glideSpeedForward: 0
-  glideSpeedDown: 0
-  matchGlideAcceleration: 0
+  glideSpeedForward: 5
+  glideSpeedDown: 1
+  matchGlidespeedRatio: 2
+  turnForce: 150
 --- !u!1001 &5182041903158865836
 PrefabInstance:
   m_ObjectHideFlags: 0
