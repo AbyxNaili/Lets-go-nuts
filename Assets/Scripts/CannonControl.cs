@@ -13,9 +13,10 @@ public class CannonControl : MonoBehaviour
         cylinder.transform.LookAt(lookVector);
     }
 
-    public void Fire()
+    public void Fire(Transform projectile)
     {
         print("Fire");
+        projectile.gameObject.GetComponent<Rigidbody>().AddForce(Vector3.forward * 10);
     }
 
 }

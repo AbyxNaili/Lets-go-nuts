@@ -36,7 +36,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private bool lookingAtCannon = false;
     private void Update()
     {
-        groundMovement.Look(LookInput);
+        movement.Look(LookInput);
 
         lookingAtCannon = IsLookingAt("Cannon");
     }
