@@ -12,7 +12,7 @@ public class CannonMovement : AbstractMovement
     [field: SerializeField]
     public float DownAngleLimit { get; set; } = 90;
     [field: SerializeField]
-    public float UpAngleLimit { get; set; } = 0;
+    public float UpAngleLimit { get; set; } = 90;
 
 
     public override void Look(Vector2 lookInput)
@@ -23,14 +23,16 @@ public class CannonMovement : AbstractMovement
         // up-down
         var xDelta = -lookInput.y * Time.deltaTime;
         var newXRot = transform.localRotation.eulerAngles.x + xDelta;
-        if (newXRot > UpAngleLimit && newXRot < 360 - DownAngleLimit) // clamping
+        print("\nx " + newXRot + " | z " + transform.localRotation.eulerAngles.z);
+        if (newXRot > DownAngleLimit)
         {
-            if (newXRot - UpAngleLimit > 360 - DownAngleLimit - newXRot) // clamp up
-                newXRot = 360 - DownAngleLimit;
-            else // clamp down
-                newXRot = UpAngleLimit;
+            newXRot = DownAngleLimit;
         }
-        transform.localRotation = Quaternion.Euler(newXRot, transform.localRotation.eulerAngles.y, transform.localRotation.eulerAngles.z);
+        else if (newXRot < UpAngleLimit)
+        {
+            newXRot = UpAngleLimit;
+        }
+        transform.localRotation = Quaternion.Euler(newXRot, transform.localRotation.eulerAngles.y, 0);
 
         //transform.Rotate(Vector3.right * xDelta);// Quaternion.Euler(newXRot, 0, 0);
         //if(transform.rotation.eulerAngles.x > UpAngleLimit) {
@@ -52,7 +54,7 @@ public class CannonMovement : AbstractMovement
 
     public override void Init()
     {
-        transform.position = cannon.transform.position;
+        transform.position = cannon.cylinder.transform.position;
         playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
         return;
     }

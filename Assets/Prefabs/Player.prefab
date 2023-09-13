@@ -508,5 +508,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   cannon: {fileID: 0}
   playerController: {fileID: 5005412071120203487}
-  <DownAngleLimit>k__BackingField: 0
-  <UpAngleLimit>k__BackingField: 90
+  <DownAngleLimit>k__BackingField: 89
+  <UpAngleLimit>k__BackingField: 20
