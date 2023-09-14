@@ -9,7 +9,7 @@ public class MainMenuUI : MonoBehaviour
     [SerializeField] private int boundary;
     [SerializeField] private float speed;
     [SerializeField] private PostWwiseEvent postWwiseEvent;
-    
+
     private void Update()
     {
         if (creditsUI.activeInHierarchy)
@@ -24,26 +24,26 @@ public class MainMenuUI : MonoBehaviour
                 menuButtons.SetActive(true);
             }
         }
-            
+
     }
 
     public void StartGame()
     {
-        SceneManager.LoadScene("IslandTest");
+        SceneManager.LoadScene("MainScene");
         postWwiseEvent.PlayOverride("Play_countdown");
     }
-    
+
 
     public void ExitGame()
     {
         Application.Quit();
     }
-    
+
     public void Credits()
     {
         menuButtons.SetActive(false);
         creditsUI.SetActive(true);
         textTransform.transform.localPosition = new Vector3(0, -450, 0);
     }
-    
+
 }

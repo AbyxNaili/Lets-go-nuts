@@ -63,6 +63,8 @@ public class PlayerController : MonoBehaviour
     public bool JumpPressed { get; private set; }
     public bool InteractPressed { get; private set; }
 
+    int mouseInputCounter = 0;
+
     [SerializeField]
     public PopUpController popUpController;
 
@@ -154,6 +156,11 @@ public class PlayerController : MonoBehaviour
     {
         if (context.performed)
         {
+            if (++mouseInputCounter < 10)
+            {
+                return;
+            }
+
             LookInput = context.ReadValue<Vector2>();
 
             if (ControlSchemeIsKeyboard)
