@@ -13,7 +13,7 @@ namespace AK
 {
     namespace EVENTS
     {
-        static const AkUniqueID PLAY_COUNTDOWN = 2175797879U;
+        static const AkUniqueID PLAY_CANNONSHOT = 2836814373U;
         static const AkUniqueID PLAY_EAT = 2489068396U;
         static const AkUniqueID PLAY_LAND = 4285282925U;
         static const AkUniqueID PLAY_SING = 4010112739U;

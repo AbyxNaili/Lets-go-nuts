@@ -93,6 +93,7 @@ public class CannonMovement : AbstractMovement
         if (jumpInput)
         {
             playerController.postWwiseEvent.Stop("Play_turn");
+            playerController.postWwiseEvent.PlayOverride("Play_cannonShot");
             cannon.Fire(playerController);
         }
 
