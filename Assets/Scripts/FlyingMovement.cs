@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Mathematics;
 using UnityEngine;
 
 public class FlyingMovement : AbstractMovement
@@ -16,6 +17,14 @@ public class FlyingMovement : AbstractMovement
     float turnForce;
     [SerializeField]
     float cameraSpeed;
+    [SerializeField]
+    float cameraLookMultiplierMouse;
+    [SerializeField]
+    float cameraLookMultiplierController;
+    [SerializeField]
+    float maxCameraRotation;
+
+    Vector2 mouseCameraOffset;
 
     public bool IsGliding
     {
@@ -33,6 +42,7 @@ public class FlyingMovement : AbstractMovement
         playerController.CharacterController.enabled = false;
 
         IsGliding = false;
+        mouseCameraOffset = Vector2.zero;
         playerController.postWwiseEvent.PlayOverride("Play_wind");
     }
 
@@ -99,7 +109,18 @@ public class FlyingMovement : AbstractMovement
 
     public override void Look(Vector2 lookInput)
     {
-        var targetCameraLocalRotation = Quaternion.LookRotation(Vector3.up);
+        if (playerController.ControlSchemeIsKeyboard)
+        {
+            mouseCameraOffset += lookInput * cameraLookMultiplierMouse;
+        }
+        else
+        {
+            mouseCameraOffset = lookInput * cameraLookMultiplierController;
+        }
+        mouseCameraOffset.x = Mathf.Clamp(mouseCameraOffset.x, -maxCameraRotation, maxCameraRotation);
+        mouseCameraOffset.y = Mathf.Clamp(mouseCameraOffset.y, -maxCameraRotation, maxCameraRotation);
+
+        var targetCameraLocalRotation = Quaternion.LookRotation(Vector3.up + new Vector3(mouseCameraOffset.x, 0, -mouseCameraOffset.y), Vector3.back);
         playerController.Camera.localRotation = Quaternion.SlerpUnclamped(playerController.Camera.localRotation, targetCameraLocalRotation, cameraSpeed * Time.deltaTime);
 
         var targetBodyRotation = Quaternion.LookRotation(playerController.Rigidbody.velocity, Vector3.up) * Quaternion.Euler(90, 0, 0);
