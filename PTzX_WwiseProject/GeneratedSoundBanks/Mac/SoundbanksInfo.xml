@@ -22,7 +22,7 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{2C02B2B0-28E8-EEC9-440C-B2ABB61E54F4}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{431E0A4F-3833-7317-3778-2121B2694757}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -52,7 +52,7 @@
 				</File>
 				<File Id="773354806" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\422752__kierankeegan__landing_forest_2.wav</ShortName>
-					<CachePath>SFX/audio/422752__kierankeegan__landing_forest_2_C014D3EA.wem</CachePath>
+					<CachePath>SFX/audio/422752__kierankeegan__landing_forest_2_5C29843F.wem</CachePath>
 				</File>
 				<File Id="796586419" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\683433__sholecoltis__wave_wind_1.wav</ShortName>
@@ -61,6 +61,10 @@
 				<File Id="806671755" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_B1E9210C.wem</CachePath>
+				</File>
+				<File Id="863874646" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\511318__onehugeeye__landing-on-grass.wav</ShortName>
+					<CachePath>SFX/audio/511318__onehugeeye__landing-on-grass_9E530823.wem</CachePath>
 				</File>
 				<File Id="894463547" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
@@ -80,9 +84,10 @@
 				</File>
 			</Media>
 			<Events>
-				<Event Id="4285282925" Name="Play_land" DurationType="OneShot" DurationMin="0.2989577" DurationMax="0.39447707">
+				<Event Id="4285282925" Name="Play_land" DurationType="OneShot" DurationMin="0.13216637" DurationMax="0.34765673">
 					<MediaRefs>
 						<MediaRef Id="773354806"/>
+						<MediaRef Id="863874646"/>
 					</MediaRefs>
 				</Event>
 				<Event Id="2600469463" Name="Play_steps" DurationType="OneShot" DurationMin="0.2871505" DurationMax="0.5473071">
@@ -108,5 +113,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{FB5CD970-F082-412B-0D5C-CA688FB1AC8F}</FileHash>
+	<FileHash>{725FB737-ECF1-64A1-6902-F4258693AFF9}</FileHash>
 </SoundBanksInfo>
