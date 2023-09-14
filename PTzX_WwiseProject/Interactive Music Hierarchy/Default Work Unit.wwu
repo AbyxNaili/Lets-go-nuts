@@ -3,7 +3,771 @@
 	<InteractiveMusic>
 		<WorkUnit Name="Default Work Unit" ID="{63847617-0CB3-4C1A-BEB1-068B45E960FE}" PersistMode="Standalone">
 			<ChildrenList>
-				<Folder Name="music" ID="{A6E99323-6085-475F-BB15-5C0CEDAC3479}" ShortID="463492382"/>
+				<Folder Name="music" ID="{A6E99323-6085-475F-BB15-5C0CEDAC3479}" ShortID="463492382">
+					<ChildrenList>
+						<MusicSegment Name="685431__logicogonist__death-metal-guitar-8" ID="{E3102790-C9E3-416D-8B2A-8FD9561416FD}" ShortID="289501809">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="14675.0113378685"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="685431__logicogonist__death-metal-guitar-8" ID="{5AFA4A82-1F2C-4879-AEE2-E48454420D2D}" ShortID="44221970">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="685431__logicogonist__death-metal-guitar-8" ID="{005C6BB0-EB7A-43AE-A71E-DF28625D2FF0}">
+											<Language>SFX</Language>
+											<AudioFile>audio\685431__logicogonist__death-metal-guitar-8.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="301529827"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{038F4C13-A244-4A42-9286-0586B1E1C33F}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{CA5A664B-0D0F-43B6-BEBC-E1EDB2C3B4BB}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="685431__logicogonist__death-metal-guitar-8" ID="{53DA6192-AD24-4DCF-BC59-52CBF3EBE222}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="14675.0113378685"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="685431__logicogonist__death-metal-guitar-8" ID="{005C6BB0-EB7A-43AE-A71E-DF28625D2FF0}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{6BFA23DA-459F-4748-8FA7-C67439FC8CB4}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{94CF26AE-183B-4D6A-9CDA-366464E5081D}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="14675.0113378685"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="cinematic-time-lapse-115672" ID="{C0920E57-B483-4BFA-B846-6F480B3271B3}" ShortID="1011464198">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="121521.632653061"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="cinematic-time-lapse-115672" ID="{303B3685-E26E-408E-BF60-473CEB39F9B9}" ShortID="751813754">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="cinematic-time-lapse-115672" ID="{12393D2E-055E-4F56-987F-A5AF55217D7A}">
+											<Language>SFX</Language>
+											<AudioFile>cinematic-time-lapse-115672.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="255666017"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{DB2F0253-B775-4C47-B19A-B74325DBF244}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{7B318153-A0AB-4D38-B79C-594CE87B9C6C}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="cinematic-time-lapse-115672" ID="{15E232A9-84FD-4481-A2DE-60E919355B83}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="121521.632653061"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="cinematic-time-lapse-115672" ID="{12393D2E-055E-4F56-987F-A5AF55217D7A}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{76A6906E-C21F-41EF-AA55-7D569A01C499}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{D3B0264B-1D81-42C4-8F02-2F8072FD287E}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="121521.632653061"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="floating-abstract-142819" ID="{4D90B2A3-15CB-48F4-A485-E6C259513094}" ShortID="735808764">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="97436.7346938776"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="floating-abstract-142819" ID="{38BC17F9-DC63-4AE2-B49C-8C2A71AA04B6}" ShortID="779496850">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="floating-abstract-142819" ID="{9AEF22FA-01FB-40CE-8F0E-8B4EF831FC0C}">
+											<Language>SFX</Language>
+											<AudioFile>floating-abstract-142819.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="242928958"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{26C75C12-8B73-40DF-93BB-4EB93CC8F995}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{F2F09866-AD99-42E7-B00B-FA816EC4B0CA}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="floating-abstract-142819" ID="{51D34D43-FC58-410F-9FD7-35C1C4687DB7}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="97436.7346938776"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="floating-abstract-142819" ID="{9AEF22FA-01FB-40CE-8F0E-8B4EF831FC0C}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{B1C36C7A-B936-4552-AB10-2C839DF7E245}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{31EFC420-372A-46DB-A83C-28468A3C5B20}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="97436.7346938776"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="inspiring-cinematic-ambient-116199" ID="{7162792C-DA78-4D13-82D7-99D71EE4F78A}" ShortID="481980758">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="189910.204081633"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="inspiring-cinematic-ambient-116199" ID="{5D3840E1-8320-432D-8F6D-74E4CD027F9A}" ShortID="874391904">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="inspiring-cinematic-ambient-116199" ID="{08CB7A33-438D-4BD2-B70A-0C71EB12D00A}">
+											<Language>SFX</Language>
+											<AudioFile>inspiring-cinematic-ambient-116199.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="127006673"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{11350EF2-723B-439E-9A4D-6BB3BBC89632}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{1AC89E17-FC3A-4901-969B-5C5FE9AD0EC4}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="inspiring-cinematic-ambient-116199" ID="{392D8697-1E1F-4924-A433-BFA0B32F18BB}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="189910.204081633"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="inspiring-cinematic-ambient-116199" ID="{08CB7A33-438D-4BD2-B70A-0C71EB12D00A}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{6498842F-293C-463F-BD4E-CCFF6968D6D6}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{19C58F19-66B9-4ECD-BECB-DCFB36788CB4}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="189910.204081633"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="mountain-path-125573" ID="{C3AB635A-C9A0-4324-94DE-0406280772DA}" ShortID="458045940">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="208901.224489796"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="mountain-path-125573" ID="{98A2EBA4-B3C6-4A42-B1C6-2884FBDCBB58}" ShortID="790765366">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="mountain-path-125573" ID="{DA398624-14B9-4A0B-93CB-618BE0825DF1}">
+											<Language>SFX</Language>
+											<AudioFile>mountain-path-125573.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="905711049"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{DE1B5F40-AA79-4980-B751-41FA11FBDB8B}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{BD9BF79F-0C72-4446-BAD2-87E93932D928}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="mountain-path-125573" ID="{782DFD27-E03B-45C2-923F-3C3E8C334000}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="208901.224489796"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="mountain-path-125573" ID="{DA398624-14B9-4A0B-93CB-618BE0825DF1}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{C5E1E8F9-0056-473D-8F3F-8FECC68CB209}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{9F0B5E31-1B06-4CA6-B8EA-591B30B93AC3}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="208901.224489796"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="price-of-freedom-33106" ID="{1D5F4AB9-0B94-4407-85CB-0B81769BBC27}" ShortID="229617109">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="307368"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="price-of-freedom-33106" ID="{27611D04-31EB-4E8B-9FF3-98413836EE94}" ShortID="181168350">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="price-of-freedom-33106" ID="{A8CB77A4-BF42-4121-ACF4-5A7A4F2021C4}">
+											<Language>SFX</Language>
+											<AudioFile>price-of-freedom-33106.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="286669736"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{E8FA0334-9F7E-4C09-88F5-1DC856D33A90}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{467A384E-5AE6-4C4C-B21B-C1A65F29342D}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="price-of-freedom-33106" ID="{6C3D7BD9-6324-4895-AB8A-340F39F0B8CD}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="307368"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="price-of-freedom-33106" ID="{A8CB77A4-BF42-4121-ACF4-5A7A4F2021C4}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{7DF4FDD9-7D73-4F27-844F-27592071E060}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{DAF51D5B-D763-4CF4-878B-AFC4FF7696F5}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="307368"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="sunshine-jaunt-163686" ID="{1CB31D05-22F7-485E-AB95-CBCA53803D4E}" ShortID="93041278">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="102635.102040816"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="sunshine-jaunt-163686" ID="{6C55E652-3478-4EAD-834C-BC39FDC42748}" ShortID="57181047">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="sunshine-jaunt-163686" ID="{85114106-571E-496E-A51C-5999E7857377}">
+											<Language>SFX</Language>
+											<AudioFile>sunshine-jaunt-163686.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="228775407"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{E15B5C58-6B64-454A-90F5-74DA8B0854E5}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{E87521BC-8AFD-408E-8980-E6203BC89C23}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="sunshine-jaunt-163686" ID="{AF333447-D58A-45AE-98F5-227C0D19C1A5}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="102635.102040816"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="sunshine-jaunt-163686" ID="{85114106-571E-496E-A51C-5999E7857377}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{75CFFE49-DA51-47FA-BACC-54154E46E795}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{9CE50E01-6A26-4C19-9C37-DB4386702FBB}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="102635.102040816"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="the-way-home-6674" ID="{CF2C209E-E10F-4F87-8CBB-CBB6D1B33DF3}" ShortID="50681696">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="226977.959183673"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="the-way-home-6674" ID="{4C0A218C-4F87-49B3-B638-CAF5D61D52C7}" ShortID="927263981">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="the-way-home-6674" ID="{BE5488B4-D3BA-4634-863F-51DD361A47CD}">
+											<Language>SFX</Language>
+											<AudioFile>the-way-home-6674.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="760747367"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{1B261E34-BDB5-4B49-BB4F-50A5F2070B2C}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{9AF23EC6-DFE8-4A2D-93BC-32C5865F298C}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="the-way-home-6674" ID="{33DBEAD6-9CE3-4EB5-9CBE-819D8A47209A}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="226977.959183673"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="the-way-home-6674" ID="{BE5488B4-D3BA-4634-863F-51DD361A47CD}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{A1DE6008-CC8F-4A00-9D67-EF2D857D7A18}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{BDACD70E-1548-42E5-AD75-A04D301E33D9}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="226977.959183673"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+						<MusicSegment Name="winning-elevation-111355" ID="{AD177FA8-C1FD-458C-8229-2BC21DC9931B}" ShortID="725231725">
+							<PropertyList>
+								<Property Name="EndPosition" Type="Real64" Value="121965.714285714"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="winning-elevation-111355" ID="{F8F5CC24-0414-449A-BF03-CEA34C2354A2}" ShortID="192907313">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="winning-elevation-111355" ID="{95EE688B-920A-455C-95A9-2C9F1C1ED6F2}">
+											<Language>SFX</Language>
+											<AudioFile>winning-elevation-111355.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="624607206"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<TransitionList>
+										<MusicTransition Name="Root" ID="{EEBE4238-AD4A-4708-B086-53EACB277F24}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</TransitionList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{3C76717B-72D5-4816-8452-596F9E5B7146}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="winning-elevation-111355" ID="{F6B23E6D-FF3B-493A-ABB8-2522D7C160F4}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="121965.714285714"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="winning-elevation-111355" ID="{95EE688B-920A-455C-95A9-2C9F1C1ED6F2}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{A33054B7-D068-4CAE-B0E6-C72617540C13}"/>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{3104276A-BB8B-48AB-BEDB-423881A7BD4C}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="121965.714285714"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</InteractiveMusic>

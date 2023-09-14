@@ -22,7 +22,7 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{7FDD2135-97D3-3A7C-BAEC-B6A74F9B7987}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{DF8BD4D4-DE84-6E4E-6944-8B01B891CFA6}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -41,6 +41,10 @@
 				<File Id="322442718" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem</CachePath>
+				</File>
+				<File Id="593709479" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\565995__milliistewart15__ddd-singing.wav</ShortName>
+					<CachePath>SFX/audio/565995__milliistewart15__ddd-singing_B4682E79.wem</CachePath>
 				</File>
 				<File Id="636627473" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
@@ -90,6 +94,11 @@
 						<MediaRef Id="863874646"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="4010112739" Name="Play_sing" DurationType="OneShot" DurationMin="15.412313" DurationMax="15.412313">
+					<MediaRefs>
+						<MediaRef Id="593709479"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="2600469463" Name="Play_steps" DurationType="OneShot" DurationMin="0.2871505" DurationMax="0.5473071">
 					<MediaRefs>
 						<MediaRef Id="152683896"/>
@@ -113,5 +122,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{63442BA1-6AEC-DC08-C75B-BDBD1B45E847}</FileHash>
+	<FileHash>{A3C52993-9CF8-48C6-6DD9-EAF14A7E9290}</FileHash>
 </SoundBanksInfo>
