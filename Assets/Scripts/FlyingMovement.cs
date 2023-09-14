@@ -14,6 +14,8 @@ public class FlyingMovement : AbstractMovement
     float speedBlend;
     [SerializeField]
     float turnForce;
+    [SerializeField]
+    float cameraSpeed;
 
     public bool IsGliding
     {
@@ -32,7 +34,6 @@ public class FlyingMovement : AbstractMovement
 
         IsGliding = false;
         playerController.postWwiseEvent.Play("Play_wind");
-        playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
     }
 
     public void Shoot(Vector3 impulse)
@@ -98,8 +99,11 @@ public class FlyingMovement : AbstractMovement
 
     public override void Look(Vector2 lookInput)
     {
-        transform.forward = playerController.Rigidbody.velocity;
-        transform.Rotate(90, 0, 0);
+        var targetCameraLocalRotation = Quaternion.LookRotation(Vector3.up);
+        playerController.Camera.localRotation = Quaternion.SlerpUnclamped(playerController.Camera.localRotation, targetCameraLocalRotation, cameraSpeed * Time.deltaTime);
+
+        var targetBodyRotation = Quaternion.LookRotation(playerController.Rigidbody.velocity, Vector3.up) * Quaternion.Euler(90, 0, 0);
+        transform.rotation = Quaternion.SlerpUnclamped(transform.rotation, targetBodyRotation, cameraSpeed * Time.deltaTime);
     }
 
     public override void Interact()
