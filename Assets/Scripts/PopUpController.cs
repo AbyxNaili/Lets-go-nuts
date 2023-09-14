@@ -67,7 +67,7 @@ public class PopUpController : MonoBehaviour
     private void DisplayPop1(Sprite image, string action)
     {
         pop1.text = "to " + action;
-        image0.sprite = image;
+        image1.sprite = image;
         pop1.enabled = true;
         image1.enabled = true;
     }

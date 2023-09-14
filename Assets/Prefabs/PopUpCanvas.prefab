@@ -34,8 +34,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -90, y: 95}
-  m_SizeDelta: {x: 40, y: 40}
+  m_AnchoredPosition: {x: -180, y: 160}
+  m_SizeDelta: {x: 70, y: 70}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2132676449009110563
 CanvasRenderer:
@@ -109,8 +109,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 50, y: 90}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 0, y: 175}
+  m_SizeDelta: {x: 255, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5408158871189817901
 CanvasRenderer:
@@ -243,8 +243,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -90, y: 45}
-  m_SizeDelta: {x: 40, y: 40}
+  m_AnchoredPosition: {x: -180, y: 85}
+  m_SizeDelta: {x: 70, y: 70}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8509326165400660218
 CanvasRenderer:
@@ -318,8 +318,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 50, y: 40}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 0, y: 100}
+  m_SizeDelta: {x: 255, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1843152698719120113
 CanvasRenderer:
@@ -496,10 +496,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -540,16 +540,17 @@ MonoBehaviour:
   pop1: {fileID: 8671025630677721120}
   image0: {fileID: 8463799451685512182}
   image1: {fileID: 4225481050161170933}
+  PlayerController: {fileID: 0}
   enterCannonKeyboard: {fileID: 21300000, guid: cd1b37fc5bd11a646a2b49dfa247384e,
     type: 3}
   enterCannonController: {fileID: 21300000, guid: 324f0360aeecb4c4abbf157943027a82,
     type: 3}
-  glideKeyboard: {fileID: 21300000, guid: cd1b37fc5bd11a646a2b49dfa247384e, type: 3}
-  glideController: {fileID: 21300000, guid: 324f0360aeecb4c4abbf157943027a82, type: 3}
-  shootKeyboard: {fileID: 21300000, guid: cd1b37fc5bd11a646a2b49dfa247384e, type: 3}
-  shootController: {fileID: 21300000, guid: 324f0360aeecb4c4abbf157943027a82, type: 3}
+  glideKeyboard: {fileID: 21300000, guid: 7f2318734bf6bb048ba52b3a28173661, type: 3}
+  glideController: {fileID: 21300000, guid: e3afda5c80115774abde1c4363d2902c, type: 3}
+  shootKeyboard: {fileID: 21300000, guid: 7f2318734bf6bb048ba52b3a28173661, type: 3}
+  shootController: {fileID: 21300000, guid: e3afda5c80115774abde1c4363d2902c, type: 3}
   exitCannonKeyboard: {fileID: 21300000, guid: cd1b37fc5bd11a646a2b49dfa247384e, type: 3}
   exitCannonController: {fileID: 21300000, guid: 324f0360aeecb4c4abbf157943027a82,
     type: 3}
-  fallKeyboard: {fileID: 0}
-  fallController: {fileID: 0}
+  fallKeyboard: {fileID: 21300000, guid: 7f2318734bf6bb048ba52b3a28173661, type: 3}
+  fallController: {fileID: 21300000, guid: e3afda5c80115774abde1c4363d2902c, type: 3}
