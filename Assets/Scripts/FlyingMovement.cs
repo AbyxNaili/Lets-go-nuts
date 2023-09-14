@@ -46,17 +46,26 @@ public class FlyingMovement : AbstractMovement
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
         if (jumpInput)
+        {
             IsGliding = !IsGliding;
+
+            if (IsGliding)
+            {
+                playerController.postWwiseEvent.Stop("Play_wind");
+            }
+            else
+            {
+                playerController.postWwiseEvent.Play("Play_wind");
+            }
+        }
 
         if (IsGliding)
         {
             Glide(moveInput);
-            playerController.postWwiseEvent.Stop("Play_wind");
         }
         else
         {
             Fly(moveInput);
-            playerController.postWwiseEvent.Play("Play_wind");
         }
     }
 
