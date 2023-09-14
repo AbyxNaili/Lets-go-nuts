@@ -87,4 +87,9 @@ public class FlyingMovement : AbstractMovement
     public override void Interact()
     {
     }
+
+    private void OnCollisionEnter(Collision collisino)
+    {
+        playerController.SwitchMode(PlayerController.Mode.Ground);
+    }
 }
