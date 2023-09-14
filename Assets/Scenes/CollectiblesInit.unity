@@ -264,18 +264,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8b0efc82c82f08042a21e5256d504dd8, type: 3}
---- !u!114 &147090435 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7842652988575928561, guid: d29fce1ccb5042a4c9aefea14915efff,
-    type: 3}
-  m_PrefabInstance: {fileID: 636847686}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0546cefd2680f2e439c5bdac0ea5b4a8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &193386021
 GameObject:
   m_ObjectHideFlags: 0
@@ -798,11 +786,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5005412071120203487, guid: d29fce1ccb5042a4c9aefea14915efff,
-        type: 3}
-      propertyPath: postWwiseEvent
-      value: 
-      objectReference: {fileID: 147090435}
     - target: {fileID: 5005412071120203487, guid: d29fce1ccb5042a4c9aefea14915efff,
         type: 3}
       propertyPath: <MouseSensitivity>k__BackingField
