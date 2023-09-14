@@ -9,14 +9,8 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 1ae3f37aa34893b479c907fe41f719a6
   - enabled: 1
-    path: Assets/Scenes/Main.unity
-    guid: 099aa65bc4f1e4ff091b751bf76d56ac
-  - enabled: 1
-    path: Assets/Scenes/IslandTest.unity
-    guid: 90af6bcd4264fc941935a90faf4b5f97
-  - enabled: 1
-    path: Assets/Scenes/CannonBuild.unity
-    guid: 409ec40d5bb0abc4a961b41be0bd37ab
+    path: Assets/Scenes/MainScene.unity
+    guid: 01352e4985ec22a44b806fede596153b
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 67c771853fcd7ea4e80f0bcbaf86692b,
       type: 2}
