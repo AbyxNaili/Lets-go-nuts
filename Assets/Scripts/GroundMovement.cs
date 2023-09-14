@@ -42,12 +42,27 @@ public class GroundMovement : AbstractMovement
     }
 
     bool inAir = false;
-
+    [SerializeField]
+    float steplength = 2;
+    [SerializeField]
+    float stepTimer = 0;
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
         // move
         Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
         playerController.CharacterController.Move(transform.forward * moveVector.y + transform.right * moveVector.x);
+
+        float speed = moveInput.magnitude;
+        if (speed > float.Epsilon)
+        {
+            stepTimer -= speed * Time.fixedDeltaTime;
+
+            if (stepTimer < 0)
+            {
+                playerController.postWwiseEvent.PlayAndForget("Play_steps");
+                stepTimer = steplength;
+            }
+        }
 
         // jump and air time
         float groundedDelta = Time.time - lastGroundedTime;

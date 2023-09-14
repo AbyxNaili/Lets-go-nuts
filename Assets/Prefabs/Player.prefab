@@ -528,7 +528,7 @@ MonoBehaviour:
   <Rigidbody>k__BackingField: {fileID: 3609122781653015358}
   <Camera>k__BackingField: {fileID: 2923997020205952190}
   <PlayerInput>k__BackingField: {fileID: 1956007705156822582}
-  <MouseSensitivity>k__BackingField: 10000
+  <MouseSensitivity>k__BackingField: 20000
   <ControllerSensitivity>k__BackingField: 70
   <GravityAcceleration>k__BackingField: 10
   postWwiseEvent: {fileID: 8640318109269870560}
@@ -557,6 +557,8 @@ MonoBehaviour:
   KeyboardPopUp: {fileID: 8312205641576108033}
   GamepadPopUp: {fileID: 772056371664531817}
   lastSavePosition: {x: 0, y: 0, z: 0}
+  steplength: 0.3
+  stepTimer: 0.1
 --- !u!114 &8146551302543629106
 MonoBehaviour:
   m_ObjectHideFlags: 0

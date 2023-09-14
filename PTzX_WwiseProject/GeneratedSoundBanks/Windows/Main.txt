@@ -1,5 +1,6 @@
 Event	ID	Name			Wwise Object Path	Notes
 	1020223172	Play_wind			\Default Work Unit\Play_wind	
+	2175797879	Play_countdown			\Default Work Unit\Play_countdown	
 	2489068396	Play_eat			\Default Work Unit\Play_eat	
 	2600469463	Play_steps			\Default Work Unit\Play_steps	
 	3206947759	Play_turn			\Default Work Unit\Play_turn	
@@ -7,12 +8,19 @@ Event	ID	Name			Wwise Object Path	Notes
 	4285282925	Play_land			\Default Work Unit\Play_land	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	126003871	0_434086__tedski__1234-german__121bpm_4-4	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\0_434086__tedski__1234-german__121bpm_4-4_94F46946.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\german\0_434086__tedski__1234-german__121bpm_4-4		92852
+	146905609	0_235106__reitanna__japanese-numbers-0-100_02	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\0_235106__reitanna__japanese-numbers-0-100_2231E5E9.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\jap\0_235106__reitanna__japanese-numbers-0-100_02		47844
 	152683896	step_08	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_9689E0A7.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_08		88020
 	236137648	step_02	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_DE9DA6B6.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_02		69708
+	237780613	0_235106__reitanna__japanese-numbers-0-100_01	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\0_235106__reitanna__japanese-numbers-0-100_A2CCD376.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\jap\0_235106__reitanna__japanese-numbers-0-100_01		40312
 	258202380	step_07	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_E934BE9A.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_07		88160
 	322442718	step_06	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_06		68724
+	342511265	0_434086__tedski__1234-german__121bpm_4-4_01	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\0_434086__tedski__1234-german__121bpm_4-4_226FC076.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\german\0_434086__tedski__1234-german__121bpm_4-4_01		89916
 	348439362	turn	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\429205__michaelgillighan__06-mecanismo-sube_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\turn		585300
-	593709479	sing	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\565995__milliistewart15__ddd-singing_B4682E79.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\sing		2072446
+	466555052	0_235106__reitanna__japanese-numbers-0-100	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\0_235106__reitanna__japanese-numbers-0-100_95811E14.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\jap\0_235106__reitanna__japanese-numbers-0-100		45862
+	470274487	0_627798__leonardmedianl__3-2-1-liftoff	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\0_627798__leonardmedianl__3-2-1-liftoff_545662DE.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\0_627798__leonardmedianl__3-2-1-liftoff		280398
+	517200318	0_434086__tedski__1234-german__121bpm_4-4_02	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\0_434086__tedski__1234-german__121bpm_4-4_9DED1FCC.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\german\0_434086__tedski__1234-german__121bpm_4-4_02		89916
+	593709479	sing	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\565995__milliistewart15__ddd-singing_B4682E79.wem		\Actor-Mixer Hierarchy\Default Work Unit\unused\sing		2072446
 	636627473	step_01	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_3B1B4ECF.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_01		76568
 	759249471	step_10	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_676991E1.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_10		73012
 	773354806	land	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\422752__kierankeegan__landing_forest_2_C3F9BCB4.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\land\land		31684
@@ -21,6 +29,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	808924269	eat	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\156215__asovang__squirrel_471ECDC2.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\eat\eat		157476
 	863874646	land2	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\511318__onehugeeye__landing-on-grass_93F8DBFE.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\land\land2		63980
 	894463547	step	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_4E34FBD2.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step		105180
+	898262837	three-two-one-fight-deep-voice-38382	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\three-two-one-fight-deep-voice-38382_99C0B11F.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown\three-two-one-fight-deep-voice-38382		272516
 	973953135	step_09	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_87DA7E9A.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_09		73012
 	1034181137	step_11	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_7337519B.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_11		68896
 	1047080245	step_05	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_A56CAD68.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_05		81588
