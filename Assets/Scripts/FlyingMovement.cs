@@ -31,6 +31,7 @@ public class FlyingMovement : AbstractMovement
         playerController.CharacterController.enabled = false;
 
         IsGliding = false;
+        playerController.postWwiseEvent.Play("Play_wind");
         playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
     }
 
