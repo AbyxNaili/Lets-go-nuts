@@ -28,14 +28,14 @@ public class PostWwiseEvent : MonoBehaviour
         Stop();
         PlayAndRemember();
     }
-    public void PlayAndForget(string eventName)
+    public uint PlayAndForget(string eventName)
     {
-        AkSoundEngine.PostEvent(eventName, gameObject);
+        return AkSoundEngine.PostEvent(eventName, gameObject);
     }
 
     private void PlayAndRemember()
     {
-        PlayAndForget(_eventName);
+        stopID = PlayAndForget(_eventName);
         playingSounds.Add(_eventName, stopID);
     }
 
@@ -43,12 +43,28 @@ public class PostWwiseEvent : MonoBehaviour
     {
         Stop(_eventName);
     }
+
+    public void ShouldPlay(string eventName, bool playOrPause)
+    {
+        if (playOrPause)
+        {
+            PlayIfNotPlaying(eventName);
+        }
+        else
+        {
+            Stop(eventName);
+        }
+    }
     public void Stop(string eventName)
     {
         playingSounds.TryGetValue(eventName, out stopID);
-        playingSounds.Remove(eventName);
-        try { AkSoundEngine.StopPlayingID(stopID); }
-        catch { }
+        try { 
+            AkSoundEngine.StopPlayingID(stopID); 
+            playingSounds.Remove(eventName);
+        }
+        catch {
+            print("Stop not possible");
+        }
     }
 
 

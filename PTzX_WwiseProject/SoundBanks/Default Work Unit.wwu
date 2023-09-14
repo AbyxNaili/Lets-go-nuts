@@ -11,6 +11,7 @@
 						<ObjectRef Name="Play_land" ID="{F285374D-2125-4635-8010-43B7E1CD71E7}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_turn" ID="{F6D65CE6-D08B-4830-A4FE-0BFA96CDC6E9}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_sing" ID="{BEDC4E38-6983-487A-BB08-A324A9650D4C}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_cannonShot" ID="{0CA32CA1-FF8F-4D4B-B59C-72DEDBB1958F}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

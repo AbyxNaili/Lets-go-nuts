@@ -431,6 +431,10 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 257f1c45-a2f5-42b9-af5c-4b0df46f76c1
     m_ActionName: Player/Interact[/Keyboard/e,/XInputControllerWindows/buttonEast]
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 8ea1a3a0-c2fe-4366-a54c-23441d863b34
+    m_ActionName: Player/Pause[/Keyboard/escape,/XInputControllerWindows/start]
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -530,7 +534,6 @@ MonoBehaviour:
   <PlayerInput>k__BackingField: {fileID: 1956007705156822582}
   <MouseSensitivity>k__BackingField: 20000
   <ControllerSensitivity>k__BackingField: 70
-  <ControllerSensitivity>k__BackingField: 90
   <GravityAcceleration>k__BackingField: 15
   postWwiseEvent: {fileID: 8640318109269870560}
   groundMovement: {fileID: 4347608668454714339}
@@ -926,7 +929,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 16cfed1aa95fed041a6ff028f5fc1ec1,
         type: 3}
       propertyPath: m_Name
-      value: squirrel
+      value: squirrelGlide
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 16cfed1aa95fed041a6ff028f5fc1ec1,
         type: 3}
