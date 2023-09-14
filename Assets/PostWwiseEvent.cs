@@ -43,6 +43,18 @@ public class PostWwiseEvent : MonoBehaviour
     {
         Stop(_eventName);
     }
+
+    public void ShouldPlay(string eventName, bool playOrPause)
+    {
+        if (playOrPause)
+        {
+            PlayIfNotPlaying(eventName);
+        }
+        else
+        {
+            Stop(eventName);
+        }
+    }
     public void Stop(string eventName)
     {
         playingSounds.TryGetValue(eventName, out stopID);

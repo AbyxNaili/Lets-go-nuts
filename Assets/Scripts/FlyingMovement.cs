@@ -32,6 +32,7 @@ public class FlyingMovement : AbstractMovement
         set
         {
             playerController.Rigidbody.useGravity = !value;
+            playerController.postWwiseEvent.ShouldPlay("Play_wind", !value);
         }
     }
 

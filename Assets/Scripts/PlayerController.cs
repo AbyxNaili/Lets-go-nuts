@@ -189,7 +189,7 @@ public class PlayerController : MonoBehaviour
             CharacterController.enabled = false;
             transform.position = groundMovement.lastSavePosition + Vector3.up * 3;
             SwitchMode(Mode.Ground);
-            print(groundMovement.lastSavePosition);
+            postWwiseEvent.Stop("Play_wind");
         }
     }
 
