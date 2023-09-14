@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{63847617-0CB3-4C1A-BEB1-068B45E960FE}" SchemaVersion="110">
 	<InteractiveMusic>
-		<WorkUnit Name="Default Work Unit" ID="{63847617-0CB3-4C1A-BEB1-068B45E960FE}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{63847617-0CB3-4C1A-BEB1-068B45E960FE}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="music" ID="{A6E99323-6085-475F-BB15-5C0CEDAC3479}" ShortID="463492382"/>
+			</ChildrenList>
+		</WorkUnit>
 	</InteractiveMusic>
 </WwiseDocument>

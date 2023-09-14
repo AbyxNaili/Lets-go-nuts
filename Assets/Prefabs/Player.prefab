@@ -271,6 +271,7 @@ GameObject:
   - component: {fileID: 4347608668454714339}
   - component: {fileID: 8146551302543629106}
   - component: {fileID: 176249340179429836}
+  - component: {fileID: 8640318109269870560}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -530,6 +531,7 @@ MonoBehaviour:
   <MouseSensitivity>k__BackingField: 10000
   <ControllerSensitivity>k__BackingField: 70
   <GravityAcceleration>k__BackingField: 10
+  postWwiseEvent: {fileID: 8640318109269870560}
   groundMovement: {fileID: 4347608668454714339}
   cannonMovement: {fileID: 8146551302543629106}
   flyingMovement: {fileID: 176249340179429836}
@@ -585,8 +587,20 @@ MonoBehaviour:
   playerController: {fileID: 5005412071120203487}
   glideSpeedForward: 5
   glideSpeedDown: 1
-  speedBlend: 0
+  speedBlend: 5
   turnForce: 150
+--- !u!114 &8640318109269870560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9172551483423056777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0546cefd2680f2e439c5bdac0ea5b4a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &3856482716737721430
 PrefabInstance:
   m_ObjectHideFlags: 0
