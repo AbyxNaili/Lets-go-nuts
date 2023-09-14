@@ -530,7 +530,8 @@ MonoBehaviour:
   <PlayerInput>k__BackingField: {fileID: 1956007705156822582}
   <MouseSensitivity>k__BackingField: 20000
   <ControllerSensitivity>k__BackingField: 70
-  <GravityAcceleration>k__BackingField: 10
+  <ControllerSensitivity>k__BackingField: 90
+  <GravityAcceleration>k__BackingField: 15
   postWwiseEvent: {fileID: 8640318109269870560}
   groundMovement: {fileID: 4347608668454714339}
   cannonMovement: {fileID: 8146551302543629106}
@@ -548,11 +549,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerController: {fileID: 5005412071120203487}
-  <WalkingSpeed>k__BackingField: 5
-  <JumpForce>k__BackingField: 5
+  <WalkingSpeed>k__BackingField: 7
+  <JumpForce>k__BackingField: 7
   <DownAngleLimit>k__BackingField: 90
   <UpAngleLimit>k__BackingField: 90
-  <JumpBuffer>k__BackingField: 0.2
+  <JumpBuffer>k__BackingField: 0.3
   <FallTimeToGlide>k__BackingField: 1
   KeyboardPopUp: {fileID: 8312205641576108033}
   GamepadPopUp: {fileID: 772056371664531817}
@@ -594,6 +595,9 @@ MonoBehaviour:
   speedBlend: 5
   turnForce: 150
   cameraSpeed: 2
+  cameraLookMultiplierMouse: 0.001
+  cameraLookMultiplierController: 0.05
+  maxCameraRotation: 2
 --- !u!114 &8640318109269870560
 MonoBehaviour:
   m_ObjectHideFlags: 0
