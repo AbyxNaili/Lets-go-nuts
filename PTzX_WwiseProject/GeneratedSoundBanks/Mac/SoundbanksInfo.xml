@@ -22,7 +22,7 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{40E38401-DD8A-0931-5D55-CE9C789CD5C7}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{772F3D42-2C1A-97FC-FD8D-BA2836A663DF}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -184,5 +184,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{91C61D8D-ED3F-F262-C6CF-832C55CEDCF1}</FileHash>
+	<FileHash>{6C8DB5E6-CFFA-47A2-ADD4-6B9624B697DD}</FileHash>
 </SoundBanksInfo>

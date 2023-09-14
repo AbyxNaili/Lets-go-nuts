@@ -52,17 +52,7 @@ public class GroundMovement : AbstractMovement
         Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
         playerController.CharacterController.Move(transform.forward * moveVector.y + transform.right * moveVector.x);
 
-        float speed = moveInput.magnitude;
-        if (speed > float.Epsilon)
-        {
-            stepTimer -= speed * Time.fixedDeltaTime;
-
-            if (stepTimer < 0)
-            {
-                playerController.postWwiseEvent.PlayAndForget("Play_steps");
-                stepTimer = steplength;
-            }
-        }
+        
 
         // jump and air time
         float groundedDelta = Time.time - lastGroundedTime;
@@ -82,6 +72,21 @@ public class GroundMovement : AbstractMovement
             {
                 playerController.SwitchMode(PlayerController.Mode.Flying);
                 playerController.flyingMovement.IsGliding = true;
+            }
+        }
+
+        if(!inAir)
+        {
+            float speed = moveInput.magnitude;
+            if (speed > float.Epsilon)
+            {
+                stepTimer -= speed * Time.fixedDeltaTime;
+
+                if (stepTimer < 0)
+                {
+                    playerController.postWwiseEvent.PlayAndForget("Play_steps");
+                    stepTimer = steplength;
+                }
             }
         }
 
