@@ -48,7 +48,7 @@ public class PlayerController : MonoBehaviour
     private AbstractMovement movement;
 
     [SerializeField]
-    private int requiredNuts = 5;
+    private int requiredNuts = 8;
 
     [SerializeField]
     private GameObject victoryUI;
