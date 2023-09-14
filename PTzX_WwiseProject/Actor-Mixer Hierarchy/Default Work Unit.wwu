@@ -799,7 +799,7 @@
 								<ActiveSource Name="249813__spookymodem__goblin-death" ID="{139633D1-F4F3-4C18-B1E2-3433CA7525D0}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="countdown" ID="{2E95A72E-EE1A-4C5F-A844-52C209EE41E4}" ShortID="208050821">
+						<Sound Name="Countdown" ID="{2E95A72E-EE1A-4C5F-A844-52C209EE41E4}" ShortID="208050821">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>

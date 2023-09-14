@@ -34,7 +34,6 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     public PostWwiseEvent postWwiseEvent;
 
-
     [SerializeField]
     public GroundMovement groundMovement;
     [SerializeField]
@@ -52,6 +51,7 @@ public class PlayerController : MonoBehaviour
 
     public int nuts { get; private set; }
 
+    public bool ControlSchemeIsKeyboard => PlayerInput.currentControlScheme == "Keyboard&Mouse";
 
     private void Awake()
     {
@@ -132,18 +132,14 @@ public class PlayerController : MonoBehaviour
         {
             LookInput = context.ReadValue<Vector2>();
 
-            if (PlayerInput.currentControlScheme == "Keyboard&Mouse")
+            if (ControlSchemeIsKeyboard)
             {
                 LookInput *= new Vector2(1f / Screen.currentResolution.width, 1f / Screen.currentResolution.height);
                 LookInput *= MouseSensitivity;
             }
-            else if (PlayerInput.currentControlScheme == "Gamepad")
-            {
-                LookInput *= ControllerSensitivity;
-            }
             else
             {
-                Debug.LogError("Unrecognized controll scheme: " + PlayerInput.currentControlScheme);
+                LookInput *= ControllerSensitivity;
             }
         }
         else if (context.canceled)
@@ -180,7 +176,8 @@ public class PlayerController : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Nut")){
+        if (other.gameObject.CompareTag("Nut"))
+        {
             AddNut();
             other.GetComponentInParent<Nut>().gameObject.SetActive(false);
 
@@ -189,10 +186,10 @@ public class PlayerController : MonoBehaviour
         else if (other.gameObject.CompareTag("Deadly"))
         {
             print("Deadly");
-            CharacterController.enabled = false;    
+            CharacterController.enabled = false;
             transform.position = groundMovement.lastSavePosition + Vector3.up * 3;
             SwitchMode(Mode.Ground);
-            print(groundMovement.   lastSavePosition);
+            print(groundMovement.lastSavePosition);
         }
     }
 

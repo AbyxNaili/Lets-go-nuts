@@ -8,7 +8,6 @@ public class MainMenuUI : MonoBehaviour
     [SerializeField] private GameObject textTransform;
     [SerializeField] private int boundary;
     [SerializeField] private float speed;
-    [SerializeField] private PostWwiseEvent postWwiseEvent;
 
     private void Update()
     {
@@ -30,7 +29,6 @@ public class MainMenuUI : MonoBehaviour
     public void StartGame()
     {
         SceneManager.LoadScene("IslandTest");
-        postWwiseEvent.Play("Play_countdown");
     }
     
 

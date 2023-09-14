@@ -22,17 +22,13 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{EA58B379-A682-92D9-F2FC-2C2D04EAC93F}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{24802302-DFF3-9E29-8FD4-3D36FCFCFEAF}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
 				<File Id="152683896" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_9689E0A7.wem</CachePath>
-				</File>
-				<File Id="180689792" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\412018__sorrentix__countdown-3-2-1-jump.wav</ShortName>
-					<CachePath>SFX/audio/412018__sorrentix__countdown-3-2-1-jump_E1379F47.wem</CachePath>
 				</File>
 				<File Id="236137648" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
@@ -96,11 +92,6 @@
 				</File>
 			</Media>
 			<Events>
-				<Event Id="2175797879" Name="Play_countdown" DurationType="OneShot" DurationMin="3.8398008" DurationMax="3.8398008">
-					<MediaRefs>
-						<MediaRef Id="180689792"/>
-					</MediaRefs>
-				</Event>
 				<Event Id="2489068396" Name="Play_eat" DurationType="OneShot" DurationMin="1.4080939" DurationMax="1.4080939">
 					<MediaRefs>
 						<MediaRef Id="808924269"/>
@@ -140,5 +131,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{625C3569-2F3B-784A-8C98-FDC68C2C4690}</FileHash>
+	<FileHash>{B3BEED88-D886-78FF-9877-229C822A7BF3}</FileHash>
 </SoundBanksInfo>

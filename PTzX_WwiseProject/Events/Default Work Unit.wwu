@@ -58,17 +58,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_countdown" ID="{C974BE53-ECFD-43A9-91D0-F4BF0DF02EA5}">
-					<ChildrenList>
-						<Action Name="" ID="{3B5E8607-104A-45DB-A946-A9A061A61007}" ShortID="904239883">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="countdown" ID="{2E95A72E-EE1A-4C5F-A844-52C209EE41E4}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
