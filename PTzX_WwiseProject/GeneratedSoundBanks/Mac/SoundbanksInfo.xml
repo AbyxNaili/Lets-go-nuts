@@ -22,17 +22,13 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{772F3D42-2C1A-97FC-FD8D-BA2836A663DF}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{552B5195-839C-C2B6-FD3D-3E03B9231D02}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
-				<File Id="126003871" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\0_434086__tedski__1234-german__121bpm_4-4.wav</ShortName>
-					<CachePath>SFX/audio/0_434086__tedski__1234-german__121bpm_4-4_94F46946.wem</CachePath>
-				</File>
-				<File Id="146905609" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\0_235106__reitanna__japanese-numbers-0-100.wav</ShortName>
-					<CachePath>SFX/audio/0_235106__reitanna__japanese-numbers-0-100_2231E5E9.wem</CachePath>
+				<File Id="113788538" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\clean-explosions-6124.wav</ShortName>
+					<CachePath>SFX/audio/clean-explosions-6124_11A21BD0.wem</CachePath>
 				</File>
 				<File Id="152683896" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
@@ -42,10 +38,6 @@
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_DE9DA6B6.wem</CachePath>
 				</File>
-				<File Id="237780613" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\0_235106__reitanna__japanese-numbers-0-100.wav</ShortName>
-					<CachePath>SFX/audio/0_235106__reitanna__japanese-numbers-0-100_A2CCD376.wem</CachePath>
-				</File>
 				<File Id="258202380" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_E934BE9A.wem</CachePath>
@@ -54,29 +46,13 @@
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem</CachePath>
 				</File>
-				<File Id="342511265" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\0_434086__tedski__1234-german__121bpm_4-4.wav</ShortName>
-					<CachePath>SFX/audio/0_434086__tedski__1234-german__121bpm_4-4_226FC076.wem</CachePath>
-				</File>
 				<File Id="348439362" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\429205__michaelgillighan__06-mecanismo-sube.wav</ShortName>
 					<CachePath>SFX/audio/429205__michaelgillighan__06-mecanismo-sube_10C4C929.wem</CachePath>
 				</File>
-				<File Id="466555052" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\0_235106__reitanna__japanese-numbers-0-100.wav</ShortName>
-					<CachePath>SFX/audio/0_235106__reitanna__japanese-numbers-0-100_95811E14.wem</CachePath>
-				</File>
-				<File Id="470274487" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\0_627798__leonardmedianl__3-2-1-liftoff.wav</ShortName>
-					<CachePath>SFX/audio/0_627798__leonardmedianl__3-2-1-liftoff_545662DE.wem</CachePath>
-				</File>
-				<File Id="517200318" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\0_434086__tedski__1234-german__121bpm_4-4.wav</ShortName>
-					<CachePath>SFX/audio/0_434086__tedski__1234-german__121bpm_4-4_9DED1FCC.wem</CachePath>
-				</File>
 				<File Id="593709479" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\565995__milliistewart15__ddd-singing.wav</ShortName>
-					<CachePath>SFX/audio/565995__milliistewart15__ddd-singing_B4682E79.wem</CachePath>
+					<CachePath>SFX/audio/565995__milliistewart15__ddd-singing_0840B58C.wem</CachePath>
 				</File>
 				<File Id="636627473" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
@@ -85,6 +61,10 @@
 				<File Id="759249471" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_676991E1.wem</CachePath>
+				</File>
+				<File Id="762255277" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\clean-explosions-6124.wav</ShortName>
+					<CachePath>SFX/audio/clean-explosions-6124_F4B376B5.wem</CachePath>
 				</File>
 				<File Id="773354806" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\422752__kierankeegan__landing_forest_2.wav</ShortName>
@@ -110,10 +90,6 @@
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_4E34FBD2.wem</CachePath>
 				</File>
-				<File Id="898262837" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>audio\three-two-one-fight-deep-voice-38382.wav</ShortName>
-					<CachePath>SFX/audio/three-two-one-fight-deep-voice-38382_99C0B11F.wem</CachePath>
-				</File>
 				<File Id="973953135" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_87DA7E9A.wem</CachePath>
@@ -128,16 +104,10 @@
 				</File>
 			</Media>
 			<Events>
-				<Event Id="2175797879" Name="Play_countdown" DurationType="OneShot" DurationMin="0.8468565" DurationMax="1.5798662">
+				<Event Id="2836814373" Name="Play_cannonShot" DurationType="OneShot" DurationMin="1.2901083" DurationMax="1.9707159">
 					<MediaRefs>
-						<MediaRef Id="126003871"/>
-						<MediaRef Id="146905609"/>
-						<MediaRef Id="237780613"/>
-						<MediaRef Id="342511265"/>
-						<MediaRef Id="466555052"/>
-						<MediaRef Id="470274487"/>
-						<MediaRef Id="517200318"/>
-						<MediaRef Id="898262837"/>
+						<MediaRef Id="113788538"/>
+						<MediaRef Id="762255277"/>
 					</MediaRefs>
 				</Event>
 				<Event Id="2489068396" Name="Play_eat" DurationType="OneShot" DurationMin="1.4080939" DurationMax="1.4080939">
@@ -184,5 +154,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{6C8DB5E6-CFFA-47A2-ADD4-6B9624B697DD}</FileHash>
+	<FileHash>{A75FDA0D-4BB0-9924-FA72-FD1363827655}</FileHash>
 </SoundBanksInfo>

@@ -949,6 +949,98 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="cannonShot" ID="{C8423E1D-E21F-40C3-BBA7-EAF44971BBAB}" ShortID="682235670">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>960</Value>
+									</ValueList>
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{457D0E02-D466-4396-BF11-0DBF0DA06078}"/>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{E6DEA9A6-BEAE-4821-B25C-04608997A245}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="6"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="clean-explosions-6124" ID="{E1624DAF-D2C7-40FD-B04A-514628E1D1DA}" ShortID="579783249">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="clean-explosions-6124" ID="{DE1F8790-FC6E-442C-B6EF-93F860220A58}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.292034144737868"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.62677571834478"/>
+												<Property Name="TrimEnd" Type="Real64" Value="5.05799142206393"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\clean-explosions-6124.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="113788538"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="clean-explosions-6124" ID="{DE1F8790-FC6E-442C-B6EF-93F860220A58}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="clean-explosions-6124_01" ID="{DBF33CEA-2C3F-430A-8035-41DD7B767DBA}" ShortID="901207497">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="clean-explosions-6124" ID="{41B1267A-9256-44F9-B657-23FF406615E4}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.292034144737868"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="17.0692218414951"/>
+												<Property Name="TrimEnd" Type="Real64" Value="19.3154310140703"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\clean-explosions-6124.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="762255277"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="clean-explosions-6124" ID="{41B1267A-9256-44F9-B657-23FF406615E4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="unused" ID="{45C5F459-64B3-4A51-BEC4-E485B4794739}" ShortID="1018115328">

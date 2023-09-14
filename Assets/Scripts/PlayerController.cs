@@ -47,6 +47,16 @@ public class PlayerController : MonoBehaviour
 
     private AbstractMovement movement;
 
+    [SerializeField]
+    private int requiredNuts = 5;
+
+    [SerializeField]
+    private GameObject victoryUI;
+
+    [SerializeField]
+    private GameObject[] victoryObjects;
+
+
     public Vector3 LookVector => Camera.forward;
     public Vector2 MoveInput { get; private set; }
     public Vector2 LookInput { get; private set; }
@@ -178,10 +188,30 @@ public class PlayerController : MonoBehaviour
     {
         AddNuts(1);
     }
+
+    private bool IsWon(int nuts)
+    {
+        return nuts >= requiredNuts;
+    }
+
     private void AddNuts(int i)
     {
         nuts += i;
-        print("Ammount of Nuts: " + nuts);
+        print("Amount of Nuts: " + nuts);
+
+        if (IsWon(nuts))
+        {
+            OnVictory();
+            print("Victory! You've collected " + nuts + " nuts.");
+        }
+    }
+
+    void OnVictory()
+    {
+        victoryUI.SetActive(true);
+        victoryObjects[Random.Range(0, victoryObjects.Length)].SetActive(true);
+        gameObject.SetActive(false);
+
     }
 
     private void OnTriggerEnter(Collider other)
