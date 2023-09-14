@@ -328,4 +328,4 @@ MonoBehaviour:
   cylinder: {fileID: 6887979564361468693}
   cylinderCollider: {fileID: 6433819138748542390}
   stand: {fileID: 6968427729945573500}
-  power: 10
+  power: 50
