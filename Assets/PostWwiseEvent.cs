@@ -6,15 +6,20 @@ using static ak;
 public class PostWwiseEvent : MonoBehaviour
 {
     // Start is called before the first frame update
-    [SerializeField] public string eventName { get; set; }
+    [SerializeField] public string _eventName { get; set; }
 
     private uint stopID;
 
 
-    // Update is called once per frame
+    public void Play(string eventName)
+    {
+        _eventName = eventName;
+        Play();
+    }
+
     public void Play()
     {
-        uint stopID = AkSoundEngine.PostEvent(eventName, gameObject);
+        uint stopID = AkSoundEngine.PostEvent(_eventName, gameObject);
     }
 
     public void Stop()

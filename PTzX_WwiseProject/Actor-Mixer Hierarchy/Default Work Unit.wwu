@@ -145,14 +145,7 @@
 								<ActiveSource Name="429215__michaelgillighan__14-polea" ID="{1071F805-C282-4E0E-8424-6B2E9197F2F5}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="511318__onehugeeye__landing-on-grass" ID="{3A9BBAE4-175C-4543-BA47-76BE1528B336}" ShortID="776923162">
-							<PropertyList>
-								<Property Name="Inclusion" Type="bool">
-									<ValueList>
-										<Value>False</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
+						<Sound Name="land2" ID="{3A9BBAE4-175C-4543-BA47-76BE1528B336}" ShortID="776923162">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
@@ -163,6 +156,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="511318__onehugeeye__landing-on-grass" ID="{CE3903DB-346B-414A-BDBF-E7C591C341C4}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.126462540064103"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.567165331196581"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>audio\511318__onehugeeye__landing-on-grass.wav</AudioFile>
 									<MediaIDList>
@@ -599,6 +597,77 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<Sound Name="Eat" ID="{98973319-AA5D-49B3-9E0B-E3AB5B06C066}" ShortID="910710283">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>27</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Lowpass" Type="int16">
+									<ValueList>
+										<Value>44</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>410</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="156215__asovang__squirrel" ID="{818F87D6-4A81-424E-B66D-ECC0F716D868}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.272611198325484"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.148697017268446"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\156215__asovang__squirrel.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="808924269"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="156215__asovang__squirrel" ID="{818F87D6-4A81-424E-B66D-ECC0F716D868}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="565995__milliistewart15__ddd-singing" ID="{E62C13D8-9EC6-4297-B2C2-6D590DCD9218}" ShortID="860856967">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="565995__milliistewart15__ddd-singing" ID="{9CAB8806-EBDF-4698-A4DC-35601F996387}">
+									<Language>SFX</Language>
+									<AudioFile>audio\565995__milliistewart15__ddd-singing.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="593709479"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="565995__milliistewart15__ddd-singing" ID="{9CAB8806-EBDF-4698-A4DC-35601F996387}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>
