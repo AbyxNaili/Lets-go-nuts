@@ -1,6 +1,607 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}" SchemaVersion="110">
 	<AudioObjects>
-		<WorkUnit Name="Default Work Unit" ID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}" PersistMode="Standalone">
+			<ChildrenList>
+				<Folder Name="audio" ID="{0AC9BAA3-3975-4BAB-B960-FA0B8BAD24F8}" ShortID="258197818">
+					<ChildrenList>
+						<Sound Name="shoot" ID="{CE07EFDC-50F3-4C3D-BDD0-58E53A9E013C}" ShortID="17709967">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="350579__lambich__small_pulse_cannon_fire" ID="{5D95327B-73B8-473C-B3BE-1DE92710EE40}">
+									<Language>SFX</Language>
+									<AudioFile>audio\350579__lambich__small_pulse_cannon_fire.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="107945583"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="350579__lambich__small_pulse_cannon_fire" ID="{5D95327B-73B8-473C-B3BE-1DE92710EE40}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="rocket" ID="{412914D2-3651-405C-AE2B-0B0D2AB2D7DD}" ShortID="340905971">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="361487__funwithsound__wind-whipping-by" ID="{3C81008A-DC2B-4D2F-A5FF-E68D11D71CC7}">
+									<Language>SFX</Language>
+									<AudioFile>audio\361487__funwithsound__wind-whipping-by.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="502056273"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="361487__funwithsound__wind-whipping-by" ID="{3C81008A-DC2B-4D2F-A5FF-E68D11D71CC7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="land" ID="{CBBC5F27-4220-45AA-99FA-2D82E09CC5D8}" ShortID="224856150">
+							<PropertyList>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{44BE7733-36DD-40B1-8F60-B7ECC65F90A7}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Min" Type="Real64" Value="-480"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-8</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="422752__kierankeegan__landing_forest_2" ID="{75493377-56AD-476C-BE2C-39BA36A9E2D1}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.298957696661007"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\422752__kierankeegan__landing_forest_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="773354806"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="422752__kierankeegan__landing_forest_2" ID="{75493377-56AD-476C-BE2C-39BA36A9E2D1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="turn" ID="{52DA488E-346C-4310-B077-DA6B90EDCBE2}" ShortID="62269068">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="429205__michaelgillighan__06-mecanismo-sube" ID="{1E38EE47-4788-47A9-9F0C-8E5D85F50BF0}">
+									<Language>SFX</Language>
+									<AudioFile>audio\429205__michaelgillighan__06-mecanismo-sube.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="348439362"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="429205__michaelgillighan__06-mecanismo-sube" ID="{1E38EE47-4788-47A9-9F0C-8E5D85F50BF0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="noidea" ID="{8B8DDB93-645F-4BF6-B654-4A152ECD86F0}" ShortID="325621026">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="429215__michaelgillighan__14-polea" ID="{1071F805-C282-4E0E-8424-6B2E9197F2F5}">
+									<Language>SFX</Language>
+									<AudioFile>audio\429215__michaelgillighan__14-polea.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="12076236"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="429215__michaelgillighan__14-polea" ID="{1071F805-C282-4E0E-8424-6B2E9197F2F5}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="511318__onehugeeye__landing-on-grass" ID="{3A9BBAE4-175C-4543-BA47-76BE1528B336}" ShortID="776923162">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="511318__onehugeeye__landing-on-grass" ID="{CE3903DB-346B-414A-BDBF-E7C591C341C4}">
+									<Language>SFX</Language>
+									<AudioFile>audio\511318__onehugeeye__landing-on-grass.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="863874646"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="511318__onehugeeye__landing-on-grass" ID="{CE3903DB-346B-414A-BDBF-E7C591C341C4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="540838__szegvari__storm-noise" ID="{F617AB53-0CE2-4C42-BD89-29E224E95C90}" ShortID="689493003">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="540838__szegvari__storm-noise" ID="{88043CE9-0552-45B9-8AA5-58B47AAF0430}">
+									<Language>SFX</Language>
+									<AudioFile>audio\540838__szegvari__storm-noise.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="695660468"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="540838__szegvari__storm-noise" ID="{88043CE9-0552-45B9-8AA5-58B47AAF0430}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="lightSteps" ID="{02557159-AEEF-42B2-B0C5-B9872121A506}" ShortID="769045893">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="658429__ienba__animal-footsteps" ID="{4BA983EF-DF07-4B0A-83F1-9727DA4CB504}">
+									<Language>SFX</Language>
+									<AudioFile>audio\658429__ienba__animal-footsteps.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="391317327"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="658429__ienba__animal-footsteps" ID="{4BA983EF-DF07-4B0A-83F1-9727DA4CB504}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="wind" ID="{99C9EE3D-3EC6-483A-B48A-F3BD34576446}" ShortID="353119406">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="683433__sholecoltis__wave_wind_1" ID="{0B934CCD-771F-481F-9153-ECFAB6CCEBF5}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.0888233024691358"/>
+										<Property Name="LoopEnd" Type="Real64" Value="3.49500385802469"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\683433__sholecoltis__wave_wind_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="796586419"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="683433__sholecoltis__wave_wind_1" ID="{0B934CCD-771F-481F-9153-ECFAB6CCEBF5}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="steps" ID="{5C25A363-6228-477E-A55B-3B6D3E422ACE}" ShortID="983992845">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+								<Property Name="Pitch" Type="int32">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{B02D3C4F-A831-44DF-AB79-B8DF18D87C22}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="379"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="3"/>
+								<Property Name="Volume" Type="Real64">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{FA2D08E3-6944-4974-86FF-FAA356A34913}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="6"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="step" ID="{B5192061-383D-453E-9CE1-CD61C06D60A3}" ShortID="434460372">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{3C253E0B-4AF3-4671-9A2F-D56B8C53AF11}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.547307052914544"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="894463547"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{3C253E0B-4AF3-4671-9A2F-D56B8C53AF11}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_01" ID="{B295E859-347F-4B9D-B78D-07B2E5C6F6AD}" ShortID="929058898">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{E417D822-CD2D-479E-9936-6770B255505A}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.980126832855748"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.3784087532893"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="636627473"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{E417D822-CD2D-479E-9936-6770B255505A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_02" ID="{5DF15C5D-E7FA-4BDD-89E5-A9F1ECAEC623}" ShortID="423302046">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{D61934F9-8E9A-4FD0-BC96-CDCF78A9618B}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="1.85689294127617"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.21945809442089"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="236137648"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{D61934F9-8E9A-4FD0-BC96-CDCF78A9618B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_03" ID="{BE9C93B2-972A-46DD-BDE7-FC51BD9BEC1E}" ShortID="697266330">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{D23FB362-B6ED-481D-9304-1C2070167A39}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.60525156464912"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.00735470556593"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="806671755"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{D23FB362-B6ED-481D-9304-1C2070167A39}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_05" ID="{2092076D-075E-48AC-A65D-294A466EEECD}" ShortID="1026750919">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{84531A77-E367-4C7E-8902-9F7BC6C66ADE}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="2.61642109634126"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.04086330064233"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1047080245"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{84531A77-E367-4C7E-8902-9F7BC6C66ADE}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_06" ID="{8BF20BC2-C46D-4C8E-A092-B49D490A3432}" ShortID="179987983">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{07AB7096-020A-4967-827B-CCC520E5120B}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="3.44296644155914"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.80039145570741"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="322442718"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{07AB7096-020A-4967-827B-CCC520E5120B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_08" ID="{0B9ED6AA-9A6A-47ED-AE8D-4DF63B4B614B}" ShortID="713010186">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{C9FDED19-A47C-452A-B2A2-191CD69F6B61}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="4.53758054738823"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.9955313467657"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="152683896"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{C9FDED19-A47C-452A-B2A2-191CD69F6B61}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_09" ID="{91EB3B51-0C7F-4017-A131-B07C8FF91B6F}" ShortID="567813468">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{305915F3-26D7-4510-AF84-4E83D9BAA5DF}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="5.47582120952745"/>
+												<Property Name="TrimEnd" Type="Real64" Value="5.85558528705999"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="973953135"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{305915F3-26D7-4510-AF84-4E83D9BAA5DF}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_10" ID="{60458A3B-6AA6-4AB1-A79C-A16B2A2D27C3}" ShortID="48477134">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{0AF9459F-68F6-4081-8D11-4BF22C0D82AD}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="6.2576884279768"/>
+												<Property Name="TrimEnd" Type="Real64" Value="6.63745250550934"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="759249471"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{0AF9459F-68F6-4081-8D11-4BF22C0D82AD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_07" ID="{19EEE4A1-3CE0-41B2-87D6-078DEEBB1565}" ShortID="651357826">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{3FBD88B8-45C1-45E9-9F45-AC50E59BE97F}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0859980936819174"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="7.10333634918232"/>
+												<Property Name="TrimEnd" Type="Real64" Value="7.56199284881921"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="258202380"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{3FBD88B8-45C1-45E9-9F45-AC50E59BE97F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="step_11" ID="{84F4D6CF-0CF8-4035-80AC-54C3296AB670}" ShortID="211236497">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{570F625D-66A9-4619-AAAF-ED1F74F7BEA2}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="7.97765030161514"/>
+												<Property Name="TrimEnd" Type="Real64" Value="8.33597569195646"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\496420__nox_sound__footsteps_leaves_stereo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1034181137"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="496420__nox_sound__footsteps_leaves_stereo" ID="{570F625D-66A9-4619-AAAF-ED1F74F7BEA2}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
 	</AudioObjects>
 </WwiseDocument>

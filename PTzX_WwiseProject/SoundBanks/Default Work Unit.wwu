@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{D44297BB-981C-48FA-88C5-267512A5E893}" SchemaVersion="110">
 	<SoundBanks>
-		<WorkUnit Name="Default Work Unit" ID="{D44297BB-981C-48FA-88C5-267512A5E893}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{D44297BB-981C-48FA-88C5-267512A5E893}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{939703BA-6E43-4ABC-BCBF-157CC698B3F0}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_wind" ID="{33824398-6A26-4080-B5CE-2A937A7FF622}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_steps" ID="{46FAC13B-1279-42F6-A36E-A388F8D345CD}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_land" ID="{F285374D-2125-4635-8010-43B7E1CD71E7}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundBanks>
 </WwiseDocument>

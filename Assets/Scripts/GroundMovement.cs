@@ -36,6 +36,8 @@ public class GroundMovement : AbstractMovement
         transform.localRotation = Quaternion.Euler(0, 0, 0);
     }
 
+    bool inAir = false;
+
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
         // move
@@ -46,6 +48,7 @@ public class GroundMovement : AbstractMovement
         if (jumpInput)
         {
             fallingVelocity.y += JumpForce;
+            inAir = true;
         }
 
         // gravity
@@ -56,6 +59,13 @@ public class GroundMovement : AbstractMovement
             if (fallingVelocity.y < 0) // sometimes false when standing on ground!
             {
                 fallingVelocity.y = 0;
+
+                if(inAir)
+                {
+                    playerController.postWwiseEvent.eventName = "Play_land";
+                    playerController.postWwiseEvent.Play();
+                    inAir = false;
+                }
             }
             lastSavePosition = transform.position;
         }

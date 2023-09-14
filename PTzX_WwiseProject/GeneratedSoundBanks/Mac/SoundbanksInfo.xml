@@ -22,6 +22,91 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{2C02B2B0-28E8-EEC9-440C-B2ABB61E54F4}">
+			<ShortName>Main</ShortName>
+			<Path>Main.bnk</Path>
+			<Media>
+				<File Id="152683896" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_E3A3BB7F.wem</CachePath>
+				</File>
+				<File Id="236137648" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_202934D5.wem</CachePath>
+				</File>
+				<File Id="258202380" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_DBE38064.wem</CachePath>
+				</File>
+				<File Id="322442718" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_7E304A10.wem</CachePath>
+				</File>
+				<File Id="636627473" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_2F3E38A7.wem</CachePath>
+				</File>
+				<File Id="759249471" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_CE58ABDA.wem</CachePath>
+				</File>
+				<File Id="773354806" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\422752__kierankeegan__landing_forest_2.wav</ShortName>
+					<CachePath>SFX/audio/422752__kierankeegan__landing_forest_2_C014D3EA.wem</CachePath>
+				</File>
+				<File Id="796586419" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\683433__sholecoltis__wave_wind_1.wav</ShortName>
+					<CachePath>SFX/audio/683433__sholecoltis__wave_wind_1_F24970AB.wem</CachePath>
+				</File>
+				<File Id="806671755" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_B1E9210C.wem</CachePath>
+				</File>
+				<File Id="894463547" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_C10632EE.wem</CachePath>
+				</File>
+				<File Id="973953135" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_18D136FA.wem</CachePath>
+				</File>
+				<File Id="1034181137" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_7F881DB1.wem</CachePath>
+				</File>
+				<File Id="1047080245" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_D213AB42.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="4285282925" Name="Play_land" DurationType="OneShot" DurationMin="0.2989577" DurationMax="0.39447707">
+					<MediaRefs>
+						<MediaRef Id="773354806"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2600469463" Name="Play_steps" DurationType="OneShot" DurationMin="0.2871505" DurationMax="0.5473071">
+					<MediaRefs>
+						<MediaRef Id="152683896"/>
+						<MediaRef Id="236137648"/>
+						<MediaRef Id="258202380"/>
+						<MediaRef Id="322442718"/>
+						<MediaRef Id="636627473"/>
+						<MediaRef Id="759249471"/>
+						<MediaRef Id="806671755"/>
+						<MediaRef Id="894463547"/>
+						<MediaRef Id="973953135"/>
+						<MediaRef Id="1034181137"/>
+						<MediaRef Id="1047080245"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1020223172" Name="Play_wind" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="796586419"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
 	</SoundBanks>
-	<FileHash>{85FB997E-979E-429B-B6F1-CF88BB808457}</FileHash>
+	<FileHash>{FB5CD970-F082-412B-0D5C-CA688FB1AC8F}</FileHash>
 </SoundBanksInfo>

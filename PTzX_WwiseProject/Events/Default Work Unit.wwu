@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" SchemaVersion="110">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_steps" ID="{46FAC13B-1279-42F6-A36E-A388F8D345CD}">
+					<ChildrenList>
+						<Action Name="" ID="{094A4C61-D793-4795-845C-0E1A7ED27235}" ShortID="184649106">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="steps" ID="{5C25A363-6228-477E-A55B-3B6D3E422ACE}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_wind" ID="{33824398-6A26-4080-B5CE-2A937A7FF622}">
+					<ChildrenList>
+						<Action Name="" ID="{054D5F81-51C6-47E6-96F8-20563DD9ED6C}" ShortID="647322985">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="wind" ID="{99C9EE3D-3EC6-483A-B48A-F3BD34576446}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_land" ID="{F285374D-2125-4635-8010-43B7E1CD71E7}">
+					<ChildrenList>
+						<Action Name="" ID="{28105FD3-6CE3-48C5-977F-1C39F14E4764}" ShortID="772361595">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="land" ID="{CBBC5F27-4220-45AA-99FA-2D82E09CC5D8}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>

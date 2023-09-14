@@ -31,6 +31,9 @@ public class PlayerController : MonoBehaviour
     [field: SerializeField]
     public float GravityAcceleration { get; private set; }
 
+    [SerializeField]
+    public PostWwiseEvent postWwiseEvent;
+
 
     [SerializeField]
     public GroundMovement groundMovement;

@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{A9E8B46F-7E5E-4F06-BEF6-EC0C4C8C5FB0}" SchemaVersion="110">
 	<ControlSurfaceSessions>
-		<WorkUnit Name="Default Work Unit" ID="{A9E8B46F-7E5E-4F06-BEF6-EC0C4C8C5FB0}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{A9E8B46F-7E5E-4F06-BEF6-EC0C4C8C5FB0}" PersistMode="Standalone">
+			<ChildrenList>
+				<ControlSurfaceSession Name="Default Control Surface Session" ID="{2451DD2E-A7B2-45E6-B93B-6F49B9B887AD}">
+					<ChildrenList>
+						<ControlSurfaceBindingGroup Name="Global" ID="{13DF793B-8369-42E3-8FFE-91BB89BB6AE2}"/>
+						<ControlSurfaceBindingGroup Name="Current Selection" ID="{A2E4C033-1600-442D-B2CC-FFA2102EC329}">
+							<PropertyList>
+								<Property Name="GroupType" Type="int16" Value="4"/>
+							</PropertyList>
+							<ChildrenList>
+								<ControlSurfaceBinding Name="Binding" ID="{010472D5-7664-4222-BA5B-53381698BCB9}">
+									<PropertyList>
+										<Property Name="TargetName" Type="string" Value="PassMidiNote"/>
+										<Property Name="TargetType" Type="int16" Value="1"/>
+									</PropertyList>
+								</ControlSurfaceBinding>
+							</ChildrenList>
+						</ControlSurfaceBindingGroup>
+						<ControlSurfaceBindingGroup Name="View Groups" ID="{2A15E7B7-7472-4B29-BD1F-F5025E1F936A}">
+							<PropertyList>
+								<Property Name="GroupType" Type="int16" Value="3"/>
+							</PropertyList>
+						</ControlSurfaceBindingGroup>
+					</ChildrenList>
+				</ControlSurfaceSession>
+			</ChildrenList>
+		</WorkUnit>
 	</ControlSurfaceSessions>
 </WwiseDocument>

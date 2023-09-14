@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{30CC176D-15AE-4F88-9854-5D810577CFC3}" SchemaVersion="110">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{30CC176D-15AE-4F88-9854-5D810577CFC3}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{30CC176D-15AE-4F88-9854-5D810577CFC3}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{90978142-A0B1-4CB5-8D3D-F7492409F587}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_wind" ID="{33824398-6A26-4080-B5CE-2A937A7FF622}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_steps" ID="{46FAC13B-1279-42F6-A36E-A388F8D345CD}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>
