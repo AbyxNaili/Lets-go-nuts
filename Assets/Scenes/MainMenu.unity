@@ -327,7 +327,7 @@ PrefabInstance:
     - target: {fileID: 3253111776480392620, guid: 8a52e11c8295ac74e8ca97cf545368a2,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3495963120370502303, guid: 8a52e11c8295ac74e8ca97cf545368a2,
         type: 3}
