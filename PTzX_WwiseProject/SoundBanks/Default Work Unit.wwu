@@ -8,7 +8,6 @@
 						<ObjectRef Name="Play_wind" ID="{33824398-6A26-4080-B5CE-2A937A7FF622}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_eat" ID="{D74B7B3C-3C47-4198-9507-BE0CB8905086}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_steps" ID="{46FAC13B-1279-42F6-A36E-A388F8D345CD}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Play_countdown" ID="{C974BE53-ECFD-43A9-91D0-F4BF0DF02EA5}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_land" ID="{F285374D-2125-4635-8010-43B7E1CD71E7}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_turn" ID="{F6D65CE6-D08B-4830-A4FE-0BFA96CDC6E9}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Play_sing" ID="{BEDC4E38-6983-487A-BB08-A324A9650D4C}" WorkUnitID="{F14B0B89-47B3-4377-B0FF-72E1B7412FEE}" Origin="Manual" Filter="7"/>

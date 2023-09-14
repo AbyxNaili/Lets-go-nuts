@@ -1,6 +1,5 @@
 Event	ID	Name			Wwise Object Path	Notes
 	1020223172	Play_wind			\Default Work Unit\Play_wind	
-	2175797879	Play_countdown			\Default Work Unit\Play_countdown	
 	2489068396	Play_eat			\Default Work Unit\Play_eat	
 	2600469463	Play_steps			\Default Work Unit\Play_steps	
 	3206947759	Play_turn			\Default Work Unit\Play_turn	
@@ -9,7 +8,6 @@ Event	ID	Name			Wwise Object Path	Notes
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	152683896	step_08	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_9689E0A7.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_08		88020
-	180689792	countdown	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\412018__sorrentix__countdown-3-2-1-jump_E1379F47.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\countdown		677436
 	236137648	step_02	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_DE9DA6B6.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_02		69708
 	258202380	step_07	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_E934BE9A.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_07		88160
 	322442718	step_06	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_06		68724
