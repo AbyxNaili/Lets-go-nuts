@@ -22,7 +22,7 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{B8497D1F-4AD8-002D-EFEC-4676212B7783}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{24802302-DFF3-9E29-8FD4-3D36FCFCFEAF}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -66,6 +66,10 @@
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_1A0A8431.wem</CachePath>
 				</File>
+				<File Id="808924269" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\156215__asovang__squirrel.wav</ShortName>
+					<CachePath>SFX/audio/156215__asovang__squirrel_471ECDC2.wem</CachePath>
+				</File>
 				<File Id="863874646" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\511318__onehugeeye__landing-on-grass.wav</ShortName>
 					<CachePath>SFX/audio/511318__onehugeeye__landing-on-grass_93F8DBFE.wem</CachePath>
@@ -88,6 +92,11 @@
 				</File>
 			</Media>
 			<Events>
+				<Event Id="2489068396" Name="Play_eat" DurationType="OneShot" DurationMin="1.4080939" DurationMax="1.4080939">
+					<MediaRefs>
+						<MediaRef Id="808924269"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="4285282925" Name="Play_land" DurationType="OneShot" DurationMin="0.13216637" DurationMax="0.34765673">
 					<MediaRefs>
 						<MediaRef Id="773354806"/>
@@ -122,5 +131,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{FBC08659-121D-85F2-DCF0-5F8D4E504971}</FileHash>
+	<FileHash>{B3BEED88-D886-78FF-9877-229C822A7BF3}</FileHash>
 </SoundBanksInfo>
