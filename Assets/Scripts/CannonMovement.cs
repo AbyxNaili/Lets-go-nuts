@@ -32,13 +32,36 @@ public class CannonMovement : AbstractMovement
 
     public override void Interact()
     {
-         transform.position += Vector3.left * 2;
+        playerController.postWwiseEvent.Stop("Play_turn");
+        transform.position += Vector3.left * 2;
          playerController.SwitchMode(PlayerController.Mode.Ground);
         
     }
 
+    uint framesNotTurnedByLook = 0;
+    bool turnedByMove = false;
+
+    bool isTurning()
+    {
+        return framesNotTurnedByLook < 5 || turnedByMove;
+    }
+
     public override void Look(Vector2 lookInput)
     {
+        if(lookInput.sqrMagnitude < float.Epsilon)
+        {
+            framesNotTurnedByLook++;
+            print("Not looking");
+            if (!isTurning())
+            {
+                playerController.postWwiseEvent.Stop("Play_turn");
+            }
+            return;
+        }
+
+        framesNotTurnedByLook = 0;
+        playerController.postWwiseEvent.PlayIfNotPlaying("Play_turn");
+
         // right-left
         transform.Rotate(Vector3.up * (lookInput.x * Time.deltaTime), Space.World);
 
@@ -69,8 +92,24 @@ public class CannonMovement : AbstractMovement
 
         if (jumpInput)
         {
+            playerController.postWwiseEvent.Stop("Play_turn");
             cannon.Fire(playerController);
         }
+
+
+        if (moveInput.sqrMagnitude < float.Epsilon)
+        {
+            turnedByMove = false;
+            if (!isTurning())
+            {
+                playerController.postWwiseEvent.Stop("Play_turn");
+            }
+            return;
+        }
+
+        turnedByMove = true;
+
+        playerController.postWwiseEvent.PlayIfNotPlaying("Play_turn");
 
         // right-left
         transform.Rotate(Vector3.up * (moveInput.x * Time.deltaTime), Space.World);

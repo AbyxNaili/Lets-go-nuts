@@ -69,6 +69,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_turn" ID="{F6D65CE6-D08B-4830-A4FE-0BFA96CDC6E9}">
+					<ChildrenList>
+						<Action Name="" ID="{FA41AC8F-A728-433F-A3F3-26133C7238F6}" ShortID="504423739">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="turn" ID="{52DA488E-346C-4310-B077-DA6B90EDCBE2}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

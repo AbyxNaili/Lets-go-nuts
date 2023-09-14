@@ -33,7 +33,7 @@ public class FlyingMovement : AbstractMovement
         playerController.CharacterController.enabled = false;
 
         IsGliding = false;
-        playerController.postWwiseEvent.Play("Play_wind");
+        playerController.postWwiseEvent.PlayOverride("Play_wind");
     }
 
     public void Shoot(Vector3 impulse)
@@ -57,7 +57,7 @@ public class FlyingMovement : AbstractMovement
             }
             else
             {
-                playerController.postWwiseEvent.Play("Play_wind");
+                playerController.postWwiseEvent.PlayOverride("Play_wind");
             }
         }
 

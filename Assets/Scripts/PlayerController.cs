@@ -184,7 +184,7 @@ public class PlayerController : MonoBehaviour
             AddNut();
             other.GetComponentInParent<Nut>().gameObject.SetActive(false);
 
-            postWwiseEvent.Play("Play_eat");
+            postWwiseEvent.PlayOverride("Play_eat");
         }
         else if (other.gameObject.CompareTag("Deadly"))
         {

@@ -3,6 +3,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	2175797879	Play_countdown			\Default Work Unit\Play_countdown	
 	2489068396	Play_eat			\Default Work Unit\Play_eat	
 	2600469463	Play_steps			\Default Work Unit\Play_steps	
+	3206947759	Play_turn			\Default Work Unit\Play_turn	
 	4010112739	Play_sing			\Default Work Unit\Play_sing	
 	4285282925	Play_land			\Default Work Unit\Play_land	
 
@@ -12,6 +13,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	236137648	step_02	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_DE9DA6B6.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_02		69708
 	258202380	step_07	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_E934BE9A.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_07		88160
 	322442718	step_06	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_06		68724
+	348439362	turn	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\429205__michaelgillighan__06-mecanismo-sube_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\turn		585300
 	593709479	sing	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\565995__milliistewart15__ddd-singing_B4682E79.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\sing		2072446
 	636627473	step_01	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_3B1B4ECF.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_01		76568
 	759249471	step_10	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Windows\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_676991E1.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_10		73012

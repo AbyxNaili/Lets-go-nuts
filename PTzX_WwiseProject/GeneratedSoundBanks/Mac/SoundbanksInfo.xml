@@ -22,7 +22,7 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{EA58B379-A682-92D9-F2FC-2C2D04EAC93F}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{F84A3CEA-3EAB-28FE-8ACD-41BD1B76452C}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
@@ -45,6 +45,10 @@
 				<File Id="322442718" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
 					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem</CachePath>
+				</File>
+				<File Id="348439362" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>audio\429205__michaelgillighan__06-mecanismo-sube.wav</ShortName>
+					<CachePath>SFX/audio/429205__michaelgillighan__06-mecanismo-sube_10C4C929.wem</CachePath>
 				</File>
 				<File Id="593709479" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\565995__milliistewart15__ddd-singing.wav</ShortName>
@@ -132,6 +136,11 @@
 						<MediaRef Id="1047080245"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="3206947759" Name="Play_turn" DurationType="OneShot" DurationMin="4.5844727" DurationMax="4.5844727">
+					<MediaRefs>
+						<MediaRef Id="348439362"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="1020223172" Name="Play_wind" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="796586419"/>
@@ -140,5 +149,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{D4A043DC-4A64-69E9-2A2D-1B54732205D4}</FileHash>
+	<FileHash>{68C0DCEF-5786-3E31-8CC0-A468D245DA6C}</FileHash>
 </SoundBanksInfo>

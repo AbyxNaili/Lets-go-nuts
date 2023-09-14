@@ -30,7 +30,7 @@ public class MainMenuUI : MonoBehaviour
     public void StartGame()
     {
         SceneManager.LoadScene("IslandTest");
-        postWwiseEvent.Play("Play_countdown");
+        postWwiseEvent.PlayOverride("Play_countdown");
     }
     
 
