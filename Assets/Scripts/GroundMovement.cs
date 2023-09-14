@@ -67,6 +67,7 @@ public class GroundMovement : AbstractMovement
                 if (inAir)
                 {
                     playerController.postWwiseEvent.Play("Play_land");
+                    print("Landed");
                     inAir = false;
                 }
             }

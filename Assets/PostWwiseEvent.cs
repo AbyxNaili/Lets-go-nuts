@@ -9,6 +9,7 @@ public class PostWwiseEvent : MonoBehaviour
     [SerializeField] public string _eventName { get; set; }
 
     private uint stopID;
+    private Dictionary<string, uint> playingSounds = new Dictionary<string, uint>();
 
 
     public void Play(string eventName)
@@ -19,11 +20,22 @@ public class PostWwiseEvent : MonoBehaviour
 
     public void Play()
     {
+        Stop();
         uint stopID = AkSoundEngine.PostEvent(_eventName, gameObject);
+        playingSounds.Add(_eventName, stopID);
     }
 
     public void Stop()
     {
-        AkSoundEngine.StopPlayingID(stopID);
+        Stop(_eventName);
     }
+    public void Stop(string eventName)
+    {
+        playingSounds.TryGetValue(eventName, out stopID);
+        playingSounds.Remove(eventName);
+        try { AkSoundEngine.StopPlayingID(stopID); }
+        catch { }
+    }
+
+
 }

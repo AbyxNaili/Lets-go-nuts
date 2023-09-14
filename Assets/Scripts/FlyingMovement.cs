@@ -49,9 +49,15 @@ public class FlyingMovement : AbstractMovement
             IsGliding = !IsGliding;
 
         if (IsGliding)
+        {
             Glide(moveInput);
+            playerController.postWwiseEvent.Stop("Play_wind");
+        }
         else
+        {
             Fly(moveInput);
+            playerController.postWwiseEvent.Play("Play_wind");
+        }
     }
 
     void Fly(Vector2 moveInput)
@@ -91,5 +97,6 @@ public class FlyingMovement : AbstractMovement
     private void OnCollisionEnter(Collision collisino)
     {
         playerController.SwitchMode(PlayerController.Mode.Ground);
+        playerController.postWwiseEvent.Stop("Play_wind");
     }
 }
