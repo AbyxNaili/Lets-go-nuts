@@ -14,7 +14,7 @@ public class PauseMenu : MonoBehaviour
     //         PauseGame();
     //     }
     // }
-    private void PauseGame()
+    public void PauseGame()
     {
         Time.timeScale = 0;
         pauseMenu.SetActive(true);
