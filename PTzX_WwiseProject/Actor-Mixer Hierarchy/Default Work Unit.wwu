@@ -5,50 +5,6 @@
 			<ChildrenList>
 				<Folder Name="audio" ID="{0AC9BAA3-3975-4BAB-B960-FA0B8BAD24F8}" ShortID="258197818">
 					<ChildrenList>
-						<Sound Name="shoot" ID="{CE07EFDC-50F3-4C3D-BDD0-58E53A9E013C}" ShortID="17709967">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="350579__lambich__small_pulse_cannon_fire" ID="{5D95327B-73B8-473C-B3BE-1DE92710EE40}">
-									<Language>SFX</Language>
-									<AudioFile>audio\350579__lambich__small_pulse_cannon_fire.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="107945583"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="350579__lambich__small_pulse_cannon_fire" ID="{5D95327B-73B8-473C-B3BE-1DE92710EE40}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="rocket" ID="{412914D2-3651-405C-AE2B-0B0D2AB2D7DD}" ShortID="340905971">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="361487__funwithsound__wind-whipping-by" ID="{3C81008A-DC2B-4D2F-A5FF-E68D11D71CC7}">
-									<Language>SFX</Language>
-									<AudioFile>audio\361487__funwithsound__wind-whipping-by.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="502056273"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="361487__funwithsound__wind-whipping-by" ID="{3C81008A-DC2B-4D2F-A5FF-E68D11D71CC7}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
 						<Sound Name="turn" ID="{52DA488E-346C-4310-B077-DA6B90EDCBE2}" ShortID="62269068">
 							<PropertyList>
 								<Property Name="Highpass" Type="int16">
@@ -81,93 +37,6 @@
 							</ChildrenList>
 							<ActiveSourceList>
 								<ActiveSource Name="429205__michaelgillighan__06-mecanismo-sube" ID="{1E38EE47-4788-47A9-9F0C-8E5D85F50BF0}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="noidea" ID="{8B8DDB93-645F-4BF6-B654-4A152ECD86F0}" ShortID="325621026">
-							<PropertyList>
-								<Property Name="Inclusion" Type="bool">
-									<ValueList>
-										<Value>False</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="429215__michaelgillighan__14-polea" ID="{1071F805-C282-4E0E-8424-6B2E9197F2F5}">
-									<Language>SFX</Language>
-									<AudioFile>audio\429215__michaelgillighan__14-polea.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="12076236"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="429215__michaelgillighan__14-polea" ID="{1071F805-C282-4E0E-8424-6B2E9197F2F5}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="540838__szegvari__storm-noise" ID="{F617AB53-0CE2-4C42-BD89-29E224E95C90}" ShortID="689493003">
-							<PropertyList>
-								<Property Name="Inclusion" Type="bool">
-									<ValueList>
-										<Value>False</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="540838__szegvari__storm-noise" ID="{88043CE9-0552-45B9-8AA5-58B47AAF0430}">
-									<Language>SFX</Language>
-									<AudioFile>audio\540838__szegvari__storm-noise.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="695660468"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="540838__szegvari__storm-noise" ID="{88043CE9-0552-45B9-8AA5-58B47AAF0430}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="lightSteps" ID="{02557159-AEEF-42B2-B0C5-B9872121A506}" ShortID="769045893">
-							<PropertyList>
-								<Property Name="Inclusion" Type="bool">
-									<ValueList>
-										<Value>False</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="658429__ienba__animal-footsteps" ID="{4BA983EF-DF07-4B0A-83F1-9727DA4CB504}">
-									<Language>SFX</Language>
-									<AudioFile>audio\658429__ienba__animal-footsteps.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="391317327"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="658429__ienba__animal-footsteps" ID="{4BA983EF-DF07-4B0A-83F1-9727DA4CB504}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="wind" ID="{99C9EE3D-3EC6-483A-B48A-F3BD34576446}" ShortID="353119406">
@@ -547,45 +416,6 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
-						<Sound Name="sing" ID="{E62C13D8-9EC6-4297-B2C2-6D590DCD9218}" ShortID="860856967">
-							<PropertyList>
-								<Property Name="Highpass" Type="int16">
-									<ValueList>
-										<Value>38</Value>
-									</ValueList>
-								</Property>
-								<Property Name="Pitch" Type="int32">
-									<ValueList>
-										<Value>730</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="565995__milliistewart15__ddd-singing" ID="{9CAB8806-EBDF-4698-A4DC-35601F996387}">
-									<PropertyList>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="0.701818126548417"/>
-										<Property Name="TrimEnd" Type="Real64" Value="24.1978423236515"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>audio\565995__milliistewart15__ddd-singing.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="593709479"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="565995__milliistewart15__ddd-singing" ID="{9CAB8806-EBDF-4698-A4DC-35601F996387}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
 						<RandomSequenceContainer Name="land" ID="{9275B9DF-0F69-46ED-95B6-3AC16EF195E1}" ShortID="418456165">
 							<PropertyList>
 								<Property Name="Highpass" Type="int16">
@@ -721,6 +551,749 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="eat" ID="{F0DD89F1-5C94-49E3-A8AA-77C3EAC2D211}" ShortID="918605478">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="eat" ID="{98973319-AA5D-49B3-9E0B-E3AB5B06C066}" ShortID="910710283">
+									<PropertyList>
+										<Property Name="Highpass" Type="int16">
+											<ValueList>
+												<Value>27</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Lowpass" Type="int16">
+											<ValueList>
+												<Value>44</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>410</Value>
+											</ValueList>
+										</Property>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="156215__asovang__squirrel" ID="{818F87D6-4A81-424E-B66D-ECC0F716D868}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.272611198325484"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.148697017268446"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\156215__asovang__squirrel.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="808924269"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="156215__asovang__squirrel" ID="{818F87D6-4A81-424E-B66D-ECC0F716D868}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="countdown" ID="{A7F06312-DDF8-4D17-82C9-BEB4EAE89303}" ShortID="81732127">
+							<PropertyList>
+								<Property Name="NormalOrShuffle" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="countdown" ID="{2E95A72E-EE1A-4C5F-A844-52C209EE41E4}" ShortID="208050821">
+									<PropertyList>
+										<Property Name="Inclusion" Type="bool">
+											<ValueList>
+												<Value>False</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="412018__sorrentix__countdown-3-2-1-jump" ID="{69140157-93AE-46E5-A868-A1108CA5EAB5}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.54195386796694"/>
+												<Property Name="TrimEnd" Type="Real64" Value="4.38175467717951"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\412018__sorrentix__countdown-3-2-1-jump.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="180689792"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="412018__sorrentix__countdown-3-2-1-jump" ID="{69140157-93AE-46E5-A868-A1108CA5EAB5}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<RandomSequenceContainer Name="german" ID="{162B1562-390C-4539-AD59-134D4EA83874}" ShortID="262249840">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>1040</Value>
+											</ValueList>
+										</Property>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{5EA734E7-5459-4DA6-9BCE-5A939A11B163}" ShortID="405928023">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{CD71D078-75F8-43AD-9DB4-05A18C58DFE4}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0455987875303769"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.93651132876736"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.46233452664036"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>audio\0_434086__tedski__1234-german__121bpm_4-4.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="126003871"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{CD71D078-75F8-43AD-9DB4-05A18C58DFE4}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="0_434086__tedski__1234-german__121bpm_4-4_01" ID="{E08B6277-17B5-4F84-9930-8510EAB26105}" ShortID="195112112">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{E4C4EB17-D341-466B-AAF0-30D5499F0AC7}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0455987875303769"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="2.42289839575805"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.93208485651393"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>audio\0_434086__tedski__1234-german__121bpm_4-4.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="342511265"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{E4C4EB17-D341-466B-AAF0-30D5499F0AC7}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="0_434086__tedski__1234-german__121bpm_4-4_02" ID="{5A0ED869-ABB7-40D7-A2EC-AFDE71B1C610}" ShortID="922244636">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{8BF69B8E-9E1D-4DC1-A707-BAE1DCC5869D}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0455987875303769"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="2.91688526067047"/>
+														<Property Name="TrimEnd" Type="Real64" Value="3.42607172142635"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>audio\0_434086__tedski__1234-german__121bpm_4-4.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="517200318"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{8BF69B8E-9E1D-4DC1-A707-BAE1DCC5869D}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<Playlist>
+										<ItemRef Name="0_434086__tedski__1234-german__121bpm_4-4_02" ID="{5A0ED869-ABB7-40D7-A2EC-AFDE71B1C610}"/>
+										<ItemRef Name="0_434086__tedski__1234-german__121bpm_4-4_01" ID="{E08B6277-17B5-4F84-9930-8510EAB26105}"/>
+										<ItemRef Name="0_434086__tedski__1234-german__121bpm_4-4" ID="{5EA734E7-5459-4DA6-9BCE-5A939A11B163}"/>
+									</Playlist>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="jap" ID="{2C717A59-D9BE-4FCA-9968-A42E35B59D82}" ShortID="264328324">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>830</Value>
+											</ValueList>
+										</Property>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="0_235106__reitanna__japanese-numbers-0-100" ID="{2A13477F-03FC-4500-9C71-6B514C633E84}" ShortID="182628584">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0_235106__reitanna__japanese-numbers-0-100" ID="{208C0BCE-8EE7-4BF4-A263-3CE575C7335B}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.31310040637074"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.78984139725547"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>audio\0_235106__reitanna__japanese-numbers-0-100.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="466555052"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0_235106__reitanna__japanese-numbers-0-100" ID="{208C0BCE-8EE7-4BF4-A263-3CE575C7335B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="0_235106__reitanna__japanese-numbers-0-100_01" ID="{0BB0F059-FBC4-4CE7-9A28-F292977E444F}" ShortID="423817195">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0_235106__reitanna__japanese-numbers-0-100" ID="{C656DFB0-5DA7-49AA-B2C2-93E50F8CEA6A}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="2.12628970849499"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.5452054095893"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>audio\0_235106__reitanna__japanese-numbers-0-100.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="237780613"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0_235106__reitanna__japanese-numbers-0-100" ID="{C656DFB0-5DA7-49AA-B2C2-93E50F8CEA6A}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="0_235106__reitanna__japanese-numbers-0-100_02" ID="{3DA7E348-8AB2-48B2-8847-3F4CE1964AFA}" ShortID="1011361600">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="0_235106__reitanna__japanese-numbers-0-100" ID="{8ADFAA91-0C1E-4CD5-80B6-A02172B50053}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="2.99459987577726"/>
+														<Property Name="TrimEnd" Type="Real64" Value="3.49198142790982"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>audio\0_235106__reitanna__japanese-numbers-0-100.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="146905609"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="0_235106__reitanna__japanese-numbers-0-100" ID="{8ADFAA91-0C1E-4CD5-80B6-A02172B50053}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<Playlist>
+										<ItemRef Name="0_235106__reitanna__japanese-numbers-0-100_02" ID="{3DA7E348-8AB2-48B2-8847-3F4CE1964AFA}"/>
+										<ItemRef Name="0_235106__reitanna__japanese-numbers-0-100_01" ID="{0BB0F059-FBC4-4CE7-9A28-F292977E444F}"/>
+										<ItemRef Name="0_235106__reitanna__japanese-numbers-0-100" ID="{2A13477F-03FC-4500-9C71-6B514C633E84}"/>
+									</Playlist>
+								</RandomSequenceContainer>
+								<Sound Name="0_627798__leonardmedianl__3-2-1-liftoff" ID="{4A690CEA-DA72-4BCE-839B-3E15F2545361}" ShortID="712988201">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>1210</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="0_627798__leonardmedianl__3-2-1-liftoff" ID="{685238B3-589D-4CA2-A692-52B94C1933F3}">
+											<PropertyList>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="3.17803644377085"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\0_627798__leonardmedianl__3-2-1-liftoff.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="470274487"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="0_627798__leonardmedianl__3-2-1-liftoff" ID="{685238B3-589D-4CA2-A692-52B94C1933F3}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="three-two-one-fight-deep-voice-38382" ID="{25E0735E-089A-4891-8002-7F3DA871EC1E}" ShortID="226163489">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ValueList>
+												<Value>1690</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="three-two-one-fight-deep-voice-38382" ID="{4B4B74A3-27A7-47A4-BD1E-FCAAFCFCE76A}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.182842509603073"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0365685019206146"/>
+												<Property Name="TrimEnd" Type="Real64" Value="2.87428425096031"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>audio\three-two-one-fight-deep-voice-38382.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="898262837"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="three-two-one-fight-deep-voice-38382" ID="{4B4B74A3-27A7-47A4-BD1E-FCAAFCFCE76A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="unused" ID="{45C5F459-64B3-4A51-BEC4-E485B4794739}" ShortID="1018115328">
+					<ChildrenList>
+						<Sound Name="yourtimehascome" ID="{595CA096-764C-4644-BD95-5B8674DCD1A8}" ShortID="941016845">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="646974__huw2k8__yourtimehascome" ID="{EEC8D32B-3859-4681-AB3D-74A53DC27773}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.28655604623411"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\646974__huw2k8__yourtimehascome.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="482436549"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="646974__huw2k8__yourtimehascome" ID="{EEC8D32B-3859-4681-AB3D-74A53DC27773}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Spring" ID="{054E0FB7-3892-4D29-B583-4C560AE3BC96}" ShortID="612606715">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="663831__efindlay__springy-jump" ID="{F68657B3-11C1-4FEE-BE99-5DB7ECA876AE}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.157549917107262"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\663831__efindlay__springy-jump.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="998930647"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="663831__efindlay__springy-jump" ID="{F68657B3-11C1-4FEE-BE99-5DB7ECA876AE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="sing" ID="{E62C13D8-9EC6-4297-B2C2-6D590DCD9218}" ShortID="860856967">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>38</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>730</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="565995__milliistewart15__ddd-singing" ID="{9CAB8806-EBDF-4698-A4DC-35601F996387}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.701818126548417"/>
+										<Property Name="TrimEnd" Type="Real64" Value="24.1978423236515"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\565995__milliistewart15__ddd-singing.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="593709479"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="565995__milliistewart15__ddd-singing" ID="{9CAB8806-EBDF-4698-A4DC-35601F996387}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="shoot" ID="{CE07EFDC-50F3-4C3D-BDD0-58E53A9E013C}" ShortID="17709967">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="350579__lambich__small_pulse_cannon_fire" ID="{5D95327B-73B8-473C-B3BE-1DE92710EE40}">
+									<Language>SFX</Language>
+									<AudioFile>audio\350579__lambich__small_pulse_cannon_fire.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="107945583"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="350579__lambich__small_pulse_cannon_fire" ID="{5D95327B-73B8-473C-B3BE-1DE92710EE40}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="rocket" ID="{412914D2-3651-405C-AE2B-0B0D2AB2D7DD}" ShortID="340905971">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="361487__funwithsound__wind-whipping-by" ID="{3C81008A-DC2B-4D2F-A5FF-E68D11D71CC7}">
+									<Language>SFX</Language>
+									<AudioFile>audio\361487__funwithsound__wind-whipping-by.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="502056273"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="361487__funwithsound__wind-whipping-by" ID="{3C81008A-DC2B-4D2F-A5FF-E68D11D71CC7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="lightSteps" ID="{02557159-AEEF-42B2-B0C5-B9872121A506}" ShortID="769045893">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="658429__ienba__animal-footsteps" ID="{4BA983EF-DF07-4B0A-83F1-9727DA4CB504}">
+									<Language>SFX</Language>
+									<AudioFile>audio\658429__ienba__animal-footsteps.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="391317327"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="658429__ienba__animal-footsteps" ID="{4BA983EF-DF07-4B0A-83F1-9727DA4CB504}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="noidea" ID="{8B8DDB93-645F-4BF6-B654-4A152ECD86F0}" ShortID="325621026">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="429215__michaelgillighan__14-polea" ID="{1071F805-C282-4E0E-8424-6B2E9197F2F5}">
+									<Language>SFX</Language>
+									<AudioFile>audio\429215__michaelgillighan__14-polea.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="12076236"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="429215__michaelgillighan__14-polea" ID="{1071F805-C282-4E0E-8424-6B2E9197F2F5}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="HopWithEcho" ID="{DA033280-B400-4A42-A7F9-3C371B6EF2A1}" ShortID="1033957488">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="509410__jburunet__jumping-hop-sound" ID="{D0A1890D-72C4-4CAD-B733-450F6722436D}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0508403755868544"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.831985838779956"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.10677015250545"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\509410__jburunet__jumping-hop-sound.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="666198943"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="509410__jburunet__jumping-hop-sound" ID="{D0A1890D-72C4-4CAD-B733-450F6722436D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="540838__szegvari__storm-noise" ID="{F617AB53-0CE2-4C42-BD89-29E224E95C90}" ShortID="689493003">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="540838__szegvari__storm-noise" ID="{88043CE9-0552-45B9-8AA5-58B47AAF0430}">
+									<Language>SFX</Language>
+									<AudioFile>audio\540838__szegvari__storm-noise.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="695660468"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="540838__szegvari__storm-noise" ID="{88043CE9-0552-45B9-8AA5-58B47AAF0430}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="0_557325__mesophierose__hanadeulset" ID="{F9A24909-4340-46F2-8F15-9602E74BF775}" ShortID="626928151">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="0_557325__mesophierose__hanadeulset" ID="{7773A3FA-9C4D-406B-8103-CAFABE20F420}">
+									<Language>SFX</Language>
+									<AudioFile>audio\0_557325__mesophierose__hanadeulset.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="34243446"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="0_557325__mesophierose__hanadeulset" ID="{7773A3FA-9C4D-406B-8103-CAFABE20F420}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="0_499634__iceofdoom__uno-dos-tres-cuatro-counting-male-spanish" ID="{CAABAA44-40B6-4E4E-8AFB-870C66F64A19}" ShortID="275505777">
+							<PropertyList>
+								<Property Name="Inclusion" Type="bool">
+									<ValueList>
+										<Value>False</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="0_499634__iceofdoom__uno-dos-tres-cuatro-counting-male-spanish" ID="{5FC69D78-7681-44BC-90D3-F17E04D4EEB1}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="2.4313661971831"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="2.4313661971831"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>audio\0_499634__iceofdoom__uno-dos-tres-cuatro-counting-male-spanish.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="386297555"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="0_499634__iceofdoom__uno-dos-tres-cuatro-counting-male-spanish" ID="{5FC69D78-7681-44BC-90D3-F17E04D4EEB1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="HitAndDie" ID="{554077E8-61F4-46A9-93C2-145B8AE83854}" ShortID="886591364">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-10</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="457439__queijocheedar__splash-death-splash" ID="{1E43D373-46A0-471D-B5D1-2F41C79D7A17}">
+									<Language>SFX</Language>
+									<AudioFile>audio\457439__queijocheedar__splash-death-splash.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="270178272"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="457439__queijocheedar__splash-death-splash" ID="{1E43D373-46A0-471D-B5D1-2F41C79D7A17}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
 						<Sound Name="brokenScream" ID="{093D63DB-8F2D-4142-A640-6462D06EBFB1}" ShortID="874802203">
 							<PropertyList>
 								<Property Name="Inclusion" Type="bool">
@@ -799,7 +1372,7 @@
 								<ActiveSource Name="249813__spookymodem__goblin-death" ID="{139633D1-F4F3-4C18-B1E2-3433CA7525D0}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="Countdown" ID="{2E95A72E-EE1A-4C5F-A844-52C209EE41E4}" ShortID="208050821">
+						<Sound Name="DrowningDeath" ID="{36664DC0-59F5-4BC8-B571-46F7C1955CD3}" ShortID="1041994428">
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
@@ -809,78 +1382,16 @@
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="412018__sorrentix__countdown-3-2-1-jump" ID="{69140157-93AE-46E5-A868-A1108CA5EAB5}">
-									<PropertyList>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="0.54195386796694"/>
-										<Property Name="TrimEnd" Type="Real64" Value="4.38175467717951"/>
-									</PropertyList>
+								<AudioFileSource Name="657930__matrixxx__cartoon-drowning-02" ID="{CF972368-B185-4C46-AEAC-3BCD7E670537}">
 									<Language>SFX</Language>
-									<AudioFile>audio\412018__sorrentix__countdown-3-2-1-jump.wav</AudioFile>
+									<AudioFile>audio\657930__matrixxx__cartoon-drowning-02.wav</AudioFile>
 									<MediaIDList>
-										<MediaID ID="180689792"/>
+										<MediaID ID="54931867"/>
 									</MediaIDList>
 								</AudioFileSource>
 							</ChildrenList>
 							<ActiveSourceList>
-								<ActiveSource Name="412018__sorrentix__countdown-3-2-1-jump" ID="{69140157-93AE-46E5-A868-A1108CA5EAB5}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="HitAndDie" ID="{554077E8-61F4-46A9-93C2-145B8AE83854}" ShortID="886591364">
-							<PropertyList>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>-10</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="457439__queijocheedar__splash-death-splash" ID="{1E43D373-46A0-471D-B5D1-2F41C79D7A17}">
-									<Language>SFX</Language>
-									<AudioFile>audio\457439__queijocheedar__splash-death-splash.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="270178272"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="457439__queijocheedar__splash-death-splash" ID="{1E43D373-46A0-471D-B5D1-2F41C79D7A17}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="HopWithEcho" ID="{DA033280-B400-4A42-A7F9-3C371B6EF2A1}" ShortID="1033957488">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="509410__jburunet__jumping-hop-sound" ID="{D0A1890D-72C4-4CAD-B733-450F6722436D}">
-									<PropertyList>
-										<Property Name="FadeOutDuration" Type="Real64" Value="0.0508403755868544"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimBegin" Type="Real64" Value="0.831985838779956"/>
-										<Property Name="TrimEnd" Type="Real64" Value="1.10677015250545"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>audio\509410__jburunet__jumping-hop-sound.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="666198943"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="509410__jburunet__jumping-hop-sound" ID="{D0A1890D-72C4-4CAD-B733-450F6722436D}" Platform="Linked"/>
+								<ActiveSource Name="657930__matrixxx__cartoon-drowning-02" ID="{CF972368-B185-4C46-AEAC-3BCD7E670537}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="grimReaper" ID="{9DF8BAA5-0303-4B1C-A720-CC9589A8FBAC}" ShortID="477785763">
@@ -917,143 +1428,6 @@
 								<ActiveSource Name="533011__matrixxx__a-visit-from-grim-reaper-awaken" ID="{31F7B7B1-65DE-419F-88C1-D8E71A1C8368}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="yourtimehascome" ID="{595CA096-764C-4644-BD95-5B8674DCD1A8}" ShortID="941016845">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="646974__huw2k8__yourtimehascome" ID="{EEC8D32B-3859-4681-AB3D-74A53DC27773}">
-									<PropertyList>
-										<Property Name="LoopBegin" Type="Real64" Value="0"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimEnd" Type="Real64" Value="2.28655604623411"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>audio\646974__huw2k8__yourtimehascome.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="482436549"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="646974__huw2k8__yourtimehascome" ID="{EEC8D32B-3859-4681-AB3D-74A53DC27773}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="DrowningDeath" ID="{36664DC0-59F5-4BC8-B571-46F7C1955CD3}" ShortID="1041994428">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="657930__matrixxx__cartoon-drowning-02" ID="{CF972368-B185-4C46-AEAC-3BCD7E670537}">
-									<Language>SFX</Language>
-									<AudioFile>audio\657930__matrixxx__cartoon-drowning-02.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="54931867"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="657930__matrixxx__cartoon-drowning-02" ID="{CF972368-B185-4C46-AEAC-3BCD7E670537}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Spring" ID="{054E0FB7-3892-4D29-B583-4C560AE3BC96}" ShortID="612606715">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="663831__efindlay__springy-jump" ID="{F68657B3-11C1-4FEE-BE99-5DB7ECA876AE}">
-									<PropertyList>
-										<Property Name="LoopBegin" Type="Real64" Value="0"/>
-										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-										<Property Name="TrimEnd" Type="Real64" Value="0.157549917107262"/>
-									</PropertyList>
-									<Language>SFX</Language>
-									<AudioFile>audio\663831__efindlay__springy-jump.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="998930647"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="663831__efindlay__springy-jump" ID="{F68657B3-11C1-4FEE-BE99-5DB7ECA876AE}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<RandomSequenceContainer Name="eat" ID="{F0DD89F1-5C94-49E3-A8AA-77C3EAC2D211}" ShortID="918605478">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<Sound Name="eat" ID="{98973319-AA5D-49B3-9E0B-E3AB5B06C066}" ShortID="910710283">
-									<PropertyList>
-										<Property Name="Highpass" Type="int16">
-											<ValueList>
-												<Value>27</Value>
-											</ValueList>
-										</Property>
-										<Property Name="Lowpass" Type="int16">
-											<ValueList>
-												<Value>44</Value>
-											</ValueList>
-										</Property>
-										<Property Name="Pitch" Type="int32">
-											<ValueList>
-												<Value>410</Value>
-											</ValueList>
-										</Property>
-										<Property Name="Volume" Type="Real64">
-											<ValueList>
-												<Value>-5</Value>
-											</ValueList>
-										</Property>
-									</PropertyList>
-									<ReferenceList>
-										<Reference Name="Conversion">
-											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
-										</Reference>
-										<Reference Name="OutputBus">
-											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{7A12ABF9-E24B-4BC3-B32E-F243323DB0EF}"/>
-										</Reference>
-									</ReferenceList>
-									<ChildrenList>
-										<AudioFileSource Name="156215__asovang__squirrel" ID="{818F87D6-4A81-424E-B66D-ECC0F716D868}">
-											<PropertyList>
-												<Property Name="FadeOutDuration" Type="Real64" Value="0.272611198325484"/>
-												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-												<Property Name="TrimBegin" Type="Real64" Value="0.148697017268446"/>
-											</PropertyList>
-											<Language>SFX</Language>
-											<AudioFile>audio\156215__asovang__squirrel.wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="808924269"/>
-											</MediaIDList>
-										</AudioFileSource>
-									</ChildrenList>
-									<ActiveSourceList>
-										<ActiveSource Name="156215__asovang__squirrel" ID="{818F87D6-4A81-424E-B66D-ECC0F716D868}" Platform="Linked"/>
-									</ActiveSourceList>
-								</Sound>
-							</ChildrenList>
-						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

@@ -7,6 +7,7 @@
 				<Property Name="Event Action List\{33824398-6A26-4080-B5CE-2A937A7FF622}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{46FAC13B-1279-42F6-A36E-A388F8D345CD}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{BEDC4E38-6983-487A-BB08-A324A9650D4C}\x64_Expand States" Type="string" Value=""/>
+				<Property Name="Event Action List\{C974BE53-ECFD-43A9-91D0-F4BF0DF02EA5}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="Event Action List\{F285374D-2125-4635-8010-43B7E1CD71E7}\x64_Expand States" Type="string" Value=""/>
 				<Property Name="EventView\FilterMode2" Type="int32" Value="2"/>
 				<Property Name="ExternalSourcesInputPath" Type="string">
