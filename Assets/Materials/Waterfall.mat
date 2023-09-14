@@ -115,7 +115,7 @@ Material:
     - _Metallic: 0
     - _NoiseHeightScale: 0.08
     - _NoiseScale: 1.5
-    - _NoiseStartHeight: 3
+    - _NoiseStartHeight: 210.47
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueControl: 0
