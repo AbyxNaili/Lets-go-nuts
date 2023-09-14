@@ -22,65 +22,65 @@
 				<Bus Id="3803692087" Name="Master Audio Bus"/>
 			</Busses>
 		</SoundBank>
-		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{431E0A4F-3833-7317-3778-2121B2694757}">
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{7FDD2135-97D3-3A7C-BAEC-B6A74F9B7987}">
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
 			<Media>
 				<File Id="152683896" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_E3A3BB7F.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_9689E0A7.wem</CachePath>
 				</File>
 				<File Id="236137648" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_202934D5.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_DE9DA6B6.wem</CachePath>
 				</File>
 				<File Id="258202380" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_DBE38064.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_E934BE9A.wem</CachePath>
 				</File>
 				<File Id="322442718" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_7E304A10.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem</CachePath>
 				</File>
 				<File Id="636627473" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_2F3E38A7.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_3B1B4ECF.wem</CachePath>
 				</File>
 				<File Id="759249471" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_CE58ABDA.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_676991E1.wem</CachePath>
 				</File>
 				<File Id="773354806" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\422752__kierankeegan__landing_forest_2.wav</ShortName>
-					<CachePath>SFX/audio/422752__kierankeegan__landing_forest_2_5C29843F.wem</CachePath>
+					<CachePath>SFX/audio/422752__kierankeegan__landing_forest_2_C3F9BCB4.wem</CachePath>
 				</File>
 				<File Id="796586419" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\683433__sholecoltis__wave_wind_1.wav</ShortName>
-					<CachePath>SFX/audio/683433__sholecoltis__wave_wind_1_F24970AB.wem</CachePath>
+					<CachePath>SFX/audio/683433__sholecoltis__wave_wind_1_ADC9F7CE.wem</CachePath>
 				</File>
 				<File Id="806671755" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_B1E9210C.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_1A0A8431.wem</CachePath>
 				</File>
 				<File Id="863874646" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\511318__onehugeeye__landing-on-grass.wav</ShortName>
-					<CachePath>SFX/audio/511318__onehugeeye__landing-on-grass_9E530823.wem</CachePath>
+					<CachePath>SFX/audio/511318__onehugeeye__landing-on-grass_93F8DBFE.wem</CachePath>
 				</File>
 				<File Id="894463547" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_C10632EE.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_4E34FBD2.wem</CachePath>
 				</File>
 				<File Id="973953135" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_18D136FA.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_87DA7E9A.wem</CachePath>
 				</File>
 				<File Id="1034181137" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_7F881DB1.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_7337519B.wem</CachePath>
 				</File>
 				<File Id="1047080245" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>audio\496420__nox_sound__footsteps_leaves_stereo.wav</ShortName>
-					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_D213AB42.wem</CachePath>
+					<CachePath>SFX/audio/496420__nox_sound__footsteps_leaves_stereo_A56CAD68.wem</CachePath>
 				</File>
 			</Media>
 			<Events>
@@ -113,5 +113,5 @@
 			</Events>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{604E8950-8F3C-3274-D240-3D80EB89E346}</FileHash>
+	<FileHash>{63442BA1-6AEC-DC08-C75B-BDBD1B45E847}</FileHash>
 </SoundBanksInfo>

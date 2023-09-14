@@ -50,6 +50,18 @@
 							</ActiveSourceList>
 						</Sound>
 						<Sound Name="turn" ID="{52DA488E-346C-4310-B077-DA6B90EDCBE2}" ShortID="62269068">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>55</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>-560</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
@@ -525,7 +537,7 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
-						<Sound Name="Eat" ID="{98973319-AA5D-49B3-9E0B-E3AB5B06C066}" ShortID="910710283">
+						<Sound Name="eat" ID="{98973319-AA5D-49B3-9E0B-E3AB5B06C066}" ShortID="910710283">
 							<PropertyList>
 								<Property Name="Highpass" Type="int16">
 									<ValueList>
@@ -574,7 +586,19 @@
 								<ActiveSource Name="156215__asovang__squirrel" ID="{818F87D6-4A81-424E-B66D-ECC0F716D868}" Platform="Linked"/>
 							</ActiveSourceList>
 						</Sound>
-						<Sound Name="565995__milliistewart15__ddd-singing" ID="{E62C13D8-9EC6-4297-B2C2-6D590DCD9218}" ShortID="860856967">
+						<Sound Name="sing" ID="{E62C13D8-9EC6-4297-B2C2-6D590DCD9218}" ShortID="860856967">
+							<PropertyList>
+								<Property Name="Highpass" Type="int16">
+									<ValueList>
+										<Value>38</Value>
+									</ValueList>
+								</Property>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>730</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{B25D1A0F-9E48-4F60-B0B4-4526FBCAF6F6}"/>
@@ -585,6 +609,11 @@
 							</ReferenceList>
 							<ChildrenList>
 								<AudioFileSource Name="565995__milliistewart15__ddd-singing" ID="{9CAB8806-EBDF-4698-A4DC-35601F996387}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.701818126548417"/>
+										<Property Name="TrimEnd" Type="Real64" Value="24.1978423236515"/>
+									</PropertyList>
 									<Language>SFX</Language>
 									<AudioFile>audio\565995__milliistewart15__ddd-singing.wav</AudioFile>
 									<MediaIDList>

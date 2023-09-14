@@ -4,18 +4,18 @@ Event	ID	Name			Wwise Object Path	Notes
 	4285282925	Play_land			\Default Work Unit\Play_land	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
-	152683896	step_08	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_E3A3BB7F.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_08		88020
-	236137648	step_02	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_202934D5.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_02		69708
-	258202380	step_07	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_DBE38064.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_07		88160
-	322442718	step_06	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_7E304A10.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_06		68724
-	636627473	step_01	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_2F3E38A7.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_01		76568
-	759249471	step_10	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_CE58ABDA.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_10		73012
-	773354806	land	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\422752__kierankeegan__landing_forest_2_5C29843F.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\land\land		31684
-	796586419	wind	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\683433__sholecoltis__wave_wind_1_F24970AB.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\wind		680824
-	806671755	step_03	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_B1E9210C.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_03		77300
-	863874646	land2	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\511318__onehugeeye__landing-on-grass_9E530823.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\land\land2		63980
-	894463547	step	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_C10632EE.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step		105180
-	973953135	step_09	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_18D136FA.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_09		73012
-	1034181137	step_11	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_7F881DB1.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_11		68896
-	1047080245	step_05	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_D213AB42.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_05		81588
+	152683896	step_08	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_9689E0A7.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_08		88020
+	236137648	step_02	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_DE9DA6B6.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_02		69708
+	258202380	step_07	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_E934BE9A.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_07		88160
+	322442718	step_06	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_CD3604B3.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_06		68724
+	636627473	step_01	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_3B1B4ECF.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_01		76568
+	759249471	step_10	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_676991E1.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_10		73012
+	773354806	land	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\422752__kierankeegan__landing_forest_2_C3F9BCB4.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\land\land		31684
+	796586419	wind	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\683433__sholecoltis__wave_wind_1_ADC9F7CE.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\wind		680824
+	806671755	step_03	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_1A0A8431.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_03		77300
+	863874646	land2	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\511318__onehugeeye__landing-on-grass_93F8DBFE.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\land\land2		63980
+	894463547	step	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_4E34FBD2.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step		105180
+	973953135	step_09	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_87DA7E9A.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_09		73012
+	1034181137	step_11	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_7337519B.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_11		68896
+	1047080245	step_05	C:\Users\micro\Desktop\git\PTzX\PTzX_WwiseProject\.cache\Mac\SFX\audio\496420__nox_sound__footsteps_leaves_stereo_A56CAD68.wem		\Actor-Mixer Hierarchy\Default Work Unit\audio\steps\step_05		81588
 

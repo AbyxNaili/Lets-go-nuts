@@ -36,6 +36,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_sing" ID="{BEDC4E38-6983-487A-BB08-A324A9650D4C}">
+					<ChildrenList>
+						<Action Name="" ID="{19EA7BF9-FF72-4834-A597-58B1D2EB04D5}" ShortID="747248729">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="sing" ID="{E62C13D8-9EC6-4297-B2C2-6D590DCD9218}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
