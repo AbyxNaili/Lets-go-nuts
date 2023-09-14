@@ -6,6 +6,7 @@ public class MainMenuUI : MonoBehaviour
     [SerializeField] private GameObject creditsUI;
     [SerializeField] private GameObject menuButtons;
     [SerializeField] private GameObject textTransform;
+    [SerializeField] private GameObject story;
     [SerializeField] private int boundary;
     [SerializeField] private float speed;
     [SerializeField] private PostWwiseEvent postWwiseEvent;
@@ -43,7 +44,20 @@ public class MainMenuUI : MonoBehaviour
     {
         menuButtons.SetActive(false);
         creditsUI.SetActive(true);
+        story.SetActive(false);
         textTransform.transform.localPosition = new Vector3(0, -450, 0);
+    }
+    
+    public void Story()
+    {
+        if (story.activeSelf)
+        {
+            story.SetActive(false);
+        }
+        else
+        {
+            story.SetActive(true);
+        }
     }
 
 }
