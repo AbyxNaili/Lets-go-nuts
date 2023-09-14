@@ -77,6 +77,8 @@ public class FlyingMovement : AbstractMovement
         horizontalSpeedDelta *= speedBlend;
 
         horizontalVelocity.Normalize();
+        if (horizontalVelocity.magnitude == 0)
+            horizontalVelocity = transform.forward;
         Vector3 acceleration = new Vector3(horizontalVelocity.x * horizontalSpeedDelta, verticalSpeedDelta, horizontalVelocity.z * horizontalSpeedDelta) * Time.fixedDeltaTime;
         playerController.Rigidbody.AddForce(acceleration, ForceMode.VelocityChange);
 
