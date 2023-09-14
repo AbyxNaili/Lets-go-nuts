@@ -118,6 +118,16 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Nut
       objectReference: {fileID: 0}
+    - target: {fileID: 6317578925029434746, guid: 3a184d9255379ee44a09913f6f45011f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 02a56294d79ee9b4ba1d9d53e7aedc8d, type: 2}
+    - target: {fileID: 8100320773420232829, guid: 3a184d9255379ee44a09913f6f45011f,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 1a51eb03b6dc9414aa5d51ae57d104ab, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
