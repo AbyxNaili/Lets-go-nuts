@@ -553,6 +553,7 @@ MonoBehaviour:
   <DownAngleLimit>k__BackingField: 90
   <UpAngleLimit>k__BackingField: 90
   <JumpBuffer>k__BackingField: 0.2
+  <FallTimeToGlide>k__BackingField: 1
   KeyboardPopUp: {fileID: 8312205641576108033}
   GamepadPopUp: {fileID: 772056371664531817}
   lastSavePosition: {x: 0, y: 0, z: 0}
@@ -590,6 +591,7 @@ MonoBehaviour:
   glideSpeedDown: 1
   speedBlend: 5
   turnForce: 150
+  cameraSpeed: 2
 --- !u!114 &8640318109269870560
 MonoBehaviour:
   m_ObjectHideFlags: 0
