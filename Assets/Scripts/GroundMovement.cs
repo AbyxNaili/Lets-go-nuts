@@ -19,6 +19,8 @@ public class GroundMovement : AbstractMovement
     public float UpAngleLimit { get; set; } = 90;
     [field: SerializeField]
     public float JumpBuffer { get; private set; } = .1f;
+    [field: SerializeField]
+    public float FallTimeToGlide { get; private set; } = 1f;
 
     private GameObject popUp;
 
@@ -47,12 +49,25 @@ public class GroundMovement : AbstractMovement
         Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
         playerController.CharacterController.Move(transform.forward * moveVector.y + transform.right * moveVector.x);
 
-        // jump
-        if (jumpInput && Time.time - lastGroundedTime < JumpBuffer)
+        // jump and air time
+        float groundedDelta = Time.time - lastGroundedTime;
+        if (groundedDelta < JumpBuffer)
         {
-            lastGroundedTime = 0;
-            fallingVelocity.y += JumpForce;
+            if (jumpInput && !inAir)
+            {
+                fallingVelocity.y += JumpForce;
+                inAir = true;
+            }
+        }
+        else
+        {
             inAir = true;
+
+            if (jumpInput && groundedDelta > FallTimeToGlide)
+            {
+                playerController.SwitchMode(PlayerController.Mode.Flying);
+                playerController.flyingMovement.IsGliding = true;
+            }
         }
 
         // gravity
