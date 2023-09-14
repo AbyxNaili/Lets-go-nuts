@@ -11,7 +11,7 @@ public class PopUpController : MonoBehaviour
     [SerializeField] private TextMeshProUGUI pop1;
     [SerializeField] private Image image0;
     [SerializeField] private Image image1;
-    [SerializeField] public PlayerController PlayerController { get; private set; }
+    [SerializeField] public PlayerController PlayerController;
     [SerializeField] private Sprite enterCannonKeyboard;
     [SerializeField] private Sprite enterCannonController;
     [SerializeField] private Sprite glideKeyboard;
@@ -44,7 +44,8 @@ public class PopUpController : MonoBehaviour
 
     private void Display(Sprite image, string action)
     {
-        switch (popCounter) {
+        switch (popCounter)
+        {
             case 0:
                 DisplayPop0(image, action);
                 break;
@@ -96,8 +97,9 @@ public class PopUpController : MonoBehaviour
         Display((PlayerController.ControlSchemeIsKeyboard) ? fallKeyboard : fallController, "fall");
     }
 
-    private void HideAll()
+    public void HideAll()
     {
+        Debug.Log("Hide");
         DisablePop0();
         DisablePop1();
         popCounter = 0;

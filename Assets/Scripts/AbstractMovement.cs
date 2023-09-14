@@ -8,4 +8,5 @@ public abstract class AbstractMovement : MonoBehaviour
     public abstract void Look(Vector2 lookInput);
     public abstract void Interact();
     public abstract void Initialize();
+    public abstract void CustomUpdate();
 }

@@ -31,6 +31,10 @@ public class FlyingMovement : AbstractMovement
         get => !playerController.Rigidbody.useGravity;
         set
         {
+            if (value)
+                playerController.popUpController.Fall();
+            else
+                playerController.popUpController.Glide();
             playerController.Rigidbody.useGravity = !value;
             playerController.postWwiseEvent.ShouldPlay("Play_wind", !value);
         }
@@ -136,5 +140,10 @@ public class FlyingMovement : AbstractMovement
     {
         playerController.SwitchMode(PlayerController.Mode.Ground);
         playerController.postWwiseEvent.Stop("Play_wind");
+    }
+
+    public override void CustomUpdate()
+    {
+
     }
 }

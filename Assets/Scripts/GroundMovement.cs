@@ -22,11 +22,6 @@ public class GroundMovement : AbstractMovement
     [field: SerializeField]
     public float FallTimeToGlide { get; private set; } = 1f;
 
-    private GameObject popUp;
-
-    [SerializeField] private GameObject KeyboardPopUp;
-    [SerializeField] private GameObject GamepadPopUp;
-
     Vector3 fallingVelocity;
     float lastGroundedTime;
     public Vector3 lastSavePosition;
@@ -36,9 +31,9 @@ public class GroundMovement : AbstractMovement
         playerController.Rigidbody.isKinematic = true;
         playerController.Rigidbody.detectCollisions = false;
         playerController.CharacterController.enabled = true;
-        popUp = KeyboardPopUp;
         playerController.Camera.localRotation = Quaternion.Euler(0, 0, 0);
         transform.localRotation = Quaternion.Euler(0, 0, 0);
+        playerController.popUpController.HideAll();
     }
 
     bool inAir = false;
@@ -46,13 +41,21 @@ public class GroundMovement : AbstractMovement
     float steplength = 2;
     [SerializeField]
     float stepTimer = 0;
+
+    private bool canonPopup = false;
+    private bool glidePopup = false;
+
     public override void Move(Vector2 moveInput, bool jumpInput)
     {
         // move
         Vector3 moveVector = moveInput * WalkingSpeed * Time.fixedDeltaTime;
         playerController.CharacterController.Move(transform.forward * moveVector.y + transform.right * moveVector.x);
 
-        
+        if (glidePopup)
+        {
+            glidePopup = false;
+            playerController.popUpController.HideAll();
+        }
 
         // jump and air time
         float groundedDelta = Time.time - lastGroundedTime;
@@ -68,14 +71,19 @@ public class GroundMovement : AbstractMovement
         {
             inAir = true;
 
-            if (jumpInput && groundedDelta > FallTimeToGlide)
+            if (groundedDelta > FallTimeToGlide)
             {
-                playerController.SwitchMode(PlayerController.Mode.Flying);
-                playerController.flyingMovement.IsGliding = true;
+                playerController.popUpController.Glide();
+                glidePopup = true;
+                if (jumpInput && groundedDelta > FallTimeToGlide)
+                {
+                    playerController.SwitchMode(PlayerController.Mode.Flying);
+                    playerController.flyingMovement.IsGliding = true;
+                }
             }
         }
 
-        if(!inAir)
+        if (!inAir)
         {
             float speed = moveInput.magnitude;
             if (speed > float.Epsilon)
@@ -130,16 +138,17 @@ public class GroundMovement : AbstractMovement
         playerController.Camera.localRotation = Quaternion.Euler(newXRot, 0, 0);
     }
 
-    public void Update()
+    public override void CustomUpdate()
     {
         if (playerController.IsLookingAt("Cannon"))
         {
-            if (!popUp.activeSelf) InteractPopUp();
-
+            playerController.popUpController.EnterCannon();
+            canonPopup = true;
         }
-        else
+        else if (canonPopup)
         {
-            if (popUp.activeSelf) popUp.SetActive(false);
+            canonPopup = false;
+            playerController.popUpController.HideAll();
         }
     }
 
@@ -151,23 +160,5 @@ public class GroundMovement : AbstractMovement
             playerController.cannonMovement.cannon = cannon;
             playerController.SwitchMode(PlayerController.Mode.Cannon);
         }
-    }
-
-
-    private void InteractPopUp()
-    {
-        if (playerController.PlayerInput.currentControlScheme == "Keyboard&Mouse")
-        {
-            popUp = KeyboardPopUp;
-        }
-        else if (playerController.PlayerInput.currentControlScheme == "Gamepad")
-        {
-            popUp = GamepadPopUp;
-        }
-        else
-        {
-            Debug.LogError("Unrecognized controll scheme: " + playerController.PlayerInput.currentControlScheme);
-        }
-        popUp.SetActive(true);
     }
 }

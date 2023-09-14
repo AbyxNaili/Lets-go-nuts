@@ -63,6 +63,9 @@ public class PlayerController : MonoBehaviour
     public bool JumpPressed { get; private set; }
     public bool InteractPressed { get; private set; }
 
+    [SerializeField]
+    public PopUpController popUpController;
+
     public int nuts { get; private set; }
 
     public bool ControlSchemeIsKeyboard => PlayerInput.currentControlScheme == "Keyboard&Mouse";
@@ -76,6 +79,7 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         movement.Look(LookInput);
+        movement.CustomUpdate();
 
         if (InteractPressed)
         {

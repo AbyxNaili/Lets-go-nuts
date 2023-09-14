@@ -25,17 +25,18 @@ public class CannonMovement : AbstractMovement
         playerController.Rigidbody.detectCollisions = false;
         playerController.CharacterController.enabled = false;
 
-        transform.eulerAngles = new Vector3(cannon.cylinder.eulerAngles.x-270,cannon.stand.eulerAngles.y,0);
+        transform.eulerAngles = new Vector3(cannon.cylinder.eulerAngles.x - 270, cannon.stand.eulerAngles.y, 0);
         transform.position = cannon.cylinder.transform.position;
         playerController.Camera.localRotation = Quaternion.Euler(-90, 0, 0);
+        playerController.popUpController.InCannon();
     }
 
     public override void Interact()
     {
         playerController.postWwiseEvent.Stop("Play_turn");
         transform.position += Vector3.left * 2;
-         playerController.SwitchMode(PlayerController.Mode.Ground);
-        
+        playerController.SwitchMode(PlayerController.Mode.Ground);
+        playerController.popUpController.HideAll();
     }
 
     uint framesNotTurnedByLook = 0;
@@ -48,10 +49,10 @@ public class CannonMovement : AbstractMovement
 
     public override void Look(Vector2 lookInput)
     {
-        if(lookInput.sqrMagnitude < float.Epsilon)
+        if (lookInput.sqrMagnitude < float.Epsilon)
         {
             framesNotTurnedByLook++;
-            print("Not looking");
+            // print("Not looking");
             if (!isTurning())
             {
                 playerController.postWwiseEvent.Stop("Play_turn");
@@ -82,7 +83,7 @@ public class CannonMovement : AbstractMovement
         //if(transform.rotation.eulerAngles.x > UpAngleLimit) {
         //    transform.rotation
         //}
-        
+
         cannon.RotateVec(playerController.Camera.forward);
     }
 
@@ -138,6 +139,9 @@ public class CannonMovement : AbstractMovement
         return;
     }
 
-	
+    public override void CustomUpdate()
+    {
+
+    }
 
 }
