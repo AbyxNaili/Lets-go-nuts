@@ -19,19 +19,23 @@ public class PostWwiseEvent : MonoBehaviour
             return;
         }
         _eventName = eventName;
-        Play();
+        PlayAndRemember();
     }
 
     public void PlayOverride(string eventName)
     {
         _eventName = eventName;
         Stop();
-        Play();
+        PlayAndRemember();
+    }
+    public void PlayAndForget(string eventName)
+    {
+        AkSoundEngine.PostEvent(eventName, gameObject);
     }
 
-    private void Play()
+    private void PlayAndRemember()
     {
-        uint stopID = AkSoundEngine.PostEvent(_eventName, gameObject);
+        PlayAndForget(_eventName);
         playingSounds.Add(_eventName, stopID);
     }
 
