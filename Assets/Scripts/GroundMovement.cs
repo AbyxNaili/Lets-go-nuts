@@ -17,6 +17,8 @@ public class GroundMovement : AbstractMovement
     public float DownAngleLimit { get; set; } = 90;
     [field: SerializeField]
     public float UpAngleLimit { get; set; } = 90;
+    [field: SerializeField]
+    public float JumpBuffer { get; private set; } = .1f;
 
     private GameObject popUp;
 
@@ -24,6 +26,7 @@ public class GroundMovement : AbstractMovement
     [SerializeField] private GameObject GamepadPopUp;
 
     Vector3 fallingVelocity;
+    float lastGroundedTime;
     public Vector3 lastSavePosition;
 
     public override void Initialize()
@@ -45,8 +48,9 @@ public class GroundMovement : AbstractMovement
         playerController.CharacterController.Move(transform.forward * moveVector.y + transform.right * moveVector.x);
 
         // jump
-        if (jumpInput)
+        if (jumpInput && Time.time - lastGroundedTime < JumpBuffer)
         {
+            lastGroundedTime = 0;
             fallingVelocity.y += JumpForce;
             inAir = true;
         }
@@ -60,13 +64,14 @@ public class GroundMovement : AbstractMovement
             {
                 fallingVelocity.y = 0;
 
-                if(inAir)
+                if (inAir)
                 {
-                    playerController.postWwiseEvent.eventName = "Play_land";
-                    playerController.postWwiseEvent.Play();
+                    playerController.postWwiseEvent.Play("Play_land");
                     inAir = false;
                 }
             }
+
+            lastGroundedTime = Time.time;
             lastSavePosition = transform.position;
         }
     }
@@ -94,7 +99,7 @@ public class GroundMovement : AbstractMovement
         if (playerController.IsLookingAt("Cannon"))
         {
             if (!popUp.activeSelf) InteractPopUp();
-            
+
         }
         else
         {
@@ -104,7 +109,8 @@ public class GroundMovement : AbstractMovement
 
     public override void Interact()
     {
-        if(playerController.IsLookingAt("Cannon", out RaycastHit hit)){
+        if (playerController.IsLookingAt("Cannon", out RaycastHit hit))
+        {
             CannonControl cannon = hit.collider.gameObject.GetComponentInParent<CannonControl>();
             playerController.cannonMovement.cannon = cannon;
             playerController.SwitchMode(PlayerController.Mode.Cannon);

@@ -63,7 +63,6 @@ public class PlayerController : MonoBehaviour
     {
         movement.Look(LookInput);
 
-        RaycastHit hit;
         if (InteractPressed)
         {
             movement.Interact();
@@ -184,6 +183,8 @@ public class PlayerController : MonoBehaviour
         if (other.gameObject.CompareTag("Nut")){
             AddNut();
             other.gameObject.SetActive(false);
+
+            postWwiseEvent.Play("Play_eat");
         }
         else if (other.gameObject.CompareTag("Deadly"))
         {

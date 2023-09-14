@@ -30,7 +30,18 @@
 						<Action Name="" ID="{28105FD3-6CE3-48C5-977F-1C39F14E4764}" ShortID="772361595">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="land" ID="{CBBC5F27-4220-45AA-99FA-2D82E09CC5D8}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
+									<ObjectRef Name="land" ID="{9275B9DF-0F69-46ED-95B6-3AC16EF195E1}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_sing" ID="{BEDC4E38-6983-487A-BB08-A324A9650D4C}">
+					<ChildrenList>
+						<Action Name="" ID="{19EA7BF9-FF72-4834-A597-58B1D2EB04D5}" ShortID="747248729">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="sing" ID="{E62C13D8-9EC6-4297-B2C2-6D590DCD9218}" WorkUnitID="{7E9407C0-BC56-429F-9AF8-04D3A2B3EADE}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
