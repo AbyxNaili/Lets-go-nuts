@@ -40,6 +40,10 @@ public class PlayerController : MonoBehaviour
     public CannonMovement cannonMovement;
     [SerializeField]
     public FlyingMovement flyingMovement;
+    [SerializeField]
+    public GameObject flyingSquirrel;
+    [SerializeField]
+    public GameObject walkingSquirrel;
 
     private AbstractMovement movement;
 
@@ -102,12 +106,18 @@ public class PlayerController : MonoBehaviour
         {
             case Mode.Ground:
                 movement = groundMovement;
+                walkingSquirrel.SetActive(true);
+                flyingSquirrel.SetActive(false);
                 break;
             case Mode.Cannon:
                 movement = cannonMovement;
+                flyingSquirrel.SetActive(true);
+                walkingSquirrel.SetActive(false);
                 break;
             case Mode.Flying:
                 movement = flyingMovement;
+                flyingSquirrel.SetActive(true);
+                walkingSquirrel.SetActive(false);
                 break;
         }
 
