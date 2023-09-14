@@ -63,7 +63,6 @@ public class PlayerController : MonoBehaviour
     {
         movement.Look(LookInput);
 
-        RaycastHit hit;
         if (InteractPressed)
         {
             movement.Interact();
